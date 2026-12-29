@@ -1,0 +1,27 @@
+{
+  "n_rows": 2938,
+  "n_columns": 22,
+  "target_columns": [
+    "Life expectancy "
+  ],
+  "profiling_status": "provided by caller",
+  "embedding_status": "majentik/harrier-oss-v1-0.6b-MLX-4bit: 114 new texts embedded, 79 served from cache",
+  "columns_by_kind": {
+    "numeric": 19,
+    "name_like": 1,
+    "categorical": 1
+  },
+  "columns_changed": 1,
+  "cells_changed": 32,
+  "audit_rows": 3,
+  "pending_reviews": 0,
+  "auto_resolve_policy": null,
+  "mlx_memory_after_run": {
+    "active_gb": 0.48,
+    "peak_gb": 2.4
+  },
+  "llm_reviewed": 6,
+  "llm_verdicts": {
+    "keep_separate": 6
+  }
+}

@@ -1,0 +1,7 @@
+review_id,column,original_value,candidate_value,occurrences,matcher_method,verdict,decided_by,why
+1228,Country,Ethiopia,Eritrea,16,semantic_low,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.02 p(different)=0.98
+1229,Country,Lithuania,Latvia,16,semantic_low,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.03 p(different)=0.97
+1230,Country,Mauritius,Mauritania,16,semantic_low,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.00 p(different)=1.00
+1231,Country,Republic of Korea,Democratic People's Republic of Korea,16,semantic_low,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.16 p(different)=0.84
+1232,Country,Sudan,South Sudan,16,semantic_low,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.13 p(different)=0.86
+1233,Country,Venezuela (Bolivarian Republic of),Bolivia (Plurinational State of),16,semantic_low,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.02 p(different)=0.98

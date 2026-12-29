@@ -1,0 +1,8 @@
+{
+  "mode": "supervised",
+  "objective": "prediction",
+  "confidence": 1.0,
+  "target_column_candidate": "Literacy",
+  "target_confidence": 1.0,
+  "reasoning": "The task prompt explicitly states 'predict the literacy', and the dataset contains a column named 'Literacy' with numeric values representing literacy rates. This indicates a supervised prediction task where the target is the literacy rate."
+}

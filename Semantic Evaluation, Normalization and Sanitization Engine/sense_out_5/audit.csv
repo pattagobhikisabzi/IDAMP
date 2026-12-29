@@ -1,0 +1,4 @@
+stage,column,operation,original_value,new_value,occurrences,confidence,method,detail
+target_guard,Literacy,target_protection_guard,ALL_VALUES,UNTOUCHED,610,1.0,verified_equal,
+normalization,Population,dtype_coercion,numbers stored as text,int64,610,1.0,rule,
+normalization,Growth,dtype_coercion,numbers stored as text,float64,610,1.0,rule,

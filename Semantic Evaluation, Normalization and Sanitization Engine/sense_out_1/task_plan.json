@@ -1,0 +1,8 @@
+{
+  "mode": "supervised",
+  "objective": "prediction",
+  "confidence": 0.95,
+  "target_column_candidate": "Life expectancy ",
+  "target_confidence": 0.95,
+  "reasoning": "The task is to predict life expectancy, which is a known outcome based on labeled examples. The dataset contains a single numeric column named 'Life expectancy ', which is used as the target column. The other columns are either categorical or numerical but do not represent a target for prediction."
+}

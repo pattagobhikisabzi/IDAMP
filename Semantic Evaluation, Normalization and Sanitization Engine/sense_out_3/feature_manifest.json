@@ -1,0 +1,43 @@
+{
+  "numerical": [
+    "duration",
+    "days_left"
+  ],
+  "ordinal": [],
+  "one_hot": [
+    "airline_AirAsia",
+    "airline_Air_India",
+    "airline_GO_FIRST",
+    "airline_Indigo",
+    "airline_SpiceJet",
+    "airline_Vistara",
+    "source_city_Bangalore",
+    "source_city_Chennai",
+    "source_city_Delhi",
+    "source_city_Hyderabad",
+    "source_city_Kolkata",
+    "source_city_Mumbai",
+    "departure_time_Afternoon",
+    "departure_time_Early_Morning",
+    "departure_time_Evening",
+    "departure_time_Late_Night",
+    "departure_time_Morning",
+    "departure_time_Night",
+    "stops_one",
+    "stops_two_or_more",
+    "stops_zero",
+    "destination_city_Bangalore",
+    "destination_city_Chennai",
+    "destination_city_Delhi",
+    "destination_city_Hyderabad",
+    "destination_city_Kolkata",
+    "destination_city_Mumbai",
+    "class_Business",
+    "class_Economy"
+  ],
+  "deferred": [
+    "Unnamed: 0",
+    "flight",
+    "arrival_time"
+  ]
+}

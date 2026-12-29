@@ -1,0 +1,32 @@
+{
+  "n_rows": 27940,
+  "n_columns": 18,
+  "target_columns": [],
+  "profiling_status": "auto-run profiling.semantic_profiler",
+  "embedding_status": "majentik/harrier-oss-v1-0.6b-MLX-4bit: 0 new texts embedded, 1347 served from cache",
+  "columns_by_kind": {
+    "categorical": 8,
+    "name_like": 2,
+    "free_text": 2,
+    "datetime_string": 1,
+    "code": 1,
+    "numeric_string": 1,
+    "numeric": 1,
+    "identifier": 1,
+    "ordinal": 1
+  },
+  "columns_changed": 9,
+  "cells_changed": 45803,
+  "audit_rows": 9059,
+  "pending_reviews": 0,
+  "auto_resolve_policy": null,
+  "mlx_memory_after_run": {
+    "active_gb": 0.0,
+    "peak_gb": 1.93
+  },
+  "llm_reviewed": 99,
+  "llm_verdicts": {
+    "keep_separate": 90,
+    "merge": 9
+  }
+}

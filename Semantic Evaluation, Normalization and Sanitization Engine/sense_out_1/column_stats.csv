@@ -1,0 +1,3 @@
+column,kind,n_nonnull,n_unique_before,fuzzy_matching,n_embedded,used_embeddings,top1_cosine_p50_p90_p99,n_unique_after,values_merged,rows_changed,pending_reviews,kept_separate_pairs
+Country,name_like,2938,193,True,193.0,True,"[0.776, 0.818, 0.858]",191,2,32,6,2
+Status,categorical,2938,2,False,,False,,2,0,0,0,0

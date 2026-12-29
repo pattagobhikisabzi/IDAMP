@@ -1,0 +1,26 @@
+{
+  "n_rows": 610,
+  "n_columns": 7,
+  "target_columns": [
+    "Literacy"
+  ],
+  "profiling_status": "provided by caller",
+  "embedding_status": "majentik/harrier-oss-v1-0.6b-MLX-4bit: 0 new texts embedded, 35 served from cache",
+  "columns_by_kind": {
+    "numeric": 2,
+    "numeric_string": 2,
+    "identifier": 1,
+    "categorical": 1
+  },
+  "columns_changed": 2,
+  "cells_changed": 1220,
+  "audit_rows": 3,
+  "pending_reviews": 0,
+  "auto_resolve_policy": null,
+  "mlx_memory_after_run": {
+    "active_gb": 1.13,
+    "peak_gb": 3.05
+  },
+  "llm_reviewed": 0,
+  "llm_verdicts": {}
+}

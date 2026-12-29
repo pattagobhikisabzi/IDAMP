@@ -1,0 +1,8 @@
+{
+  "mode": "supervised",
+  "objective": "prediction",
+  "confidence": 0.95,
+  "target_column_candidate": "Literacy",
+  "target_confidence": 0.95,
+  "reasoning": "The task is to predict a known outcome (literacy rate) using labelled examples. The dataset contains a single numeric column 'Literacy' which is the target column. The other columns are features or metadata, not the target. The mode is supervised, and the target column is 'Literacy'."
+}

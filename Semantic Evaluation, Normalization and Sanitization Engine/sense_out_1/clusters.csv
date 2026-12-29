@@ -1,0 +1,3 @@
+column,canonical,canonical_rows,n_variants_merged,variants,rows_affected,min_confidence,methods
+Country,Gambia,16,1,Zambia (16),16,0.8333,typo_edit_distance
+Country,Iceland,16,1,Ireland (16),16,0.8571,typo_edit_distance

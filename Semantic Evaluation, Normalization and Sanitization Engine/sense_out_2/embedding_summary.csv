@@ -1,0 +1,2 @@
+column,unique_values,candidate_pairs,auto_mappings,llm_mappings,status
+State,35,0,0,0,embeddings_and_lexical

@@ -1,0 +1,1 @@
+Some categorical/unsupported predictors were preserved outside X_train/X_test: Unnamed: 0: unsupported_representation_or_scale:numeric/nominal; flight: nominal_cardinality_1560_exceeds_onehot_limit_500; arrival_time: unsupported_representation_or_scale:datetime/nominal

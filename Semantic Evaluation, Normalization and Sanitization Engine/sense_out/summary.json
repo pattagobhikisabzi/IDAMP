@@ -1,0 +1,31 @@
+{
+  "n_rows": 27940,
+  "n_columns": 18,
+  "target_columns": [
+    "What is your annual salary? (You'll indicate the currency in a later question. If you are part-time or hourly, please enter an annualized equivalent -- what you would earn if you worked the job 40 hours a week, 52 weeks a year.)"
+  ],
+  "profiling_status": "provided by caller",
+  "embedding_status": "majentik/harrier-oss-v1-0.6b-MLX-4bit: 0 new texts embedded, 1331 served from cache",
+  "columns_by_kind": {
+    "categorical": 7,
+    "numeric_string": 3,
+    "identifier": 3,
+    "name_like": 2,
+    "datetime_string": 1,
+    "numeric": 1
+  },
+  "columns_changed": 8,
+  "cells_changed": 17759,
+  "audit_rows": 9045,
+  "pending_reviews": 0,
+  "auto_resolve_policy": null,
+  "mlx_memory_after_run": {
+    "active_gb": 0.48,
+    "peak_gb": 1.83
+  },
+  "llm_reviewed": 97,
+  "llm_verdicts": {
+    "keep_separate": 88,
+    "merge": 9
+  }
+}

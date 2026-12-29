@@ -1,0 +1,2 @@
+column,kind,n_nonnull,n_unique_before,fuzzy_matching,n_embedded,used_embeddings,top1_cosine_p50_p90_p99,n_unique_after,values_merged,rows_changed,pending_reviews,kept_separate_pairs
+State,categorical,610,35,True,35,True,"[0.756, 0.804, 0.837]",35,0,0,0,14

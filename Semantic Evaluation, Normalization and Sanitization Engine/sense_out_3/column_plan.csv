@@ -1,0 +1,12 @@
+column,kind,normalize,coerce,coerce_threshold,force_coerce,resolve_entities,use_embeddings,reason,decided_by,profiler_role,n_rows,null_rate,n_nonnull,n_unique,unique_ratio,n_unique_keys,cells_changed
+Unnamed: 0,numeric,False,,1.0,False,False,False,native numeric dtype - untouched,value_analysis,annual_compensation,300153,0.0,,,,,0
+airline,categorical,True,,1.0,False,True,True,"semantic profile (representation=categorical_string, scale=nominal, role=feature): 6 distinct values",semantic_profile,airline,300153,0.0,300153.0,6.0,0.0,6.0,0
+flight,categorical,True,,1.0,False,True,True,"semantic profile (representation=categorical_string, scale=nominal, role=feature): 1561 distinct values",semantic_profile,flight,300153,0.0,300153.0,1561.0,0.0052,1561.0,0
+source_city,categorical,True,,1.0,False,True,True,"semantic profile (representation=categorical_string, scale=nominal, role=feature): 6 distinct values",semantic_profile,categorical_attribute,300153,0.0,300153.0,6.0,0.0,6.0,0
+departure_time,categorical,True,,1.0,False,True,True,"semantic profile (representation=categorical_string, scale=nominal, role=feature): 6 distinct values",semantic_profile,categorical_attribute,300153,0.0,300153.0,6.0,0.0,6.0,0
+stops,categorical,True,,1.0,False,True,True,"semantic profile (representation=categorical_string, scale=nominal, role=feature): 3 distinct values",semantic_profile,categorical_attribute,300153,0.0,300153.0,3.0,0.0,3.0,0
+arrival_time,datetime_string,True,datetime,0.8,True,False,False,"semantic profile (representation=datetime, scale=nominal, role=feature): dates stored as text",semantic_profile,arrival_time,300153,0.0,300153.0,6.0,0.0,,0
+destination_city,categorical,True,,1.0,False,True,True,"semantic profile (representation=categorical_string, scale=nominal, role=feature): 6 distinct values",semantic_profile,destination_city,300153,0.0,300153.0,6.0,0.0,6.0,0
+class,categorical,True,,1.0,False,True,True,"semantic profile (representation=categorical_string, scale=nominal, role=feature): 2 distinct values",semantic_profile,class,300153,0.0,300153.0,2.0,0.0,2.0,0
+duration,numeric,False,,1.0,False,False,False,native numeric dtype - untouched,value_analysis,duration,300153,0.0,,,,,0
+days_left,numeric,False,,1.0,False,False,False,native numeric dtype - untouched,value_analysis,days_left,300153,0.0,,,,,0

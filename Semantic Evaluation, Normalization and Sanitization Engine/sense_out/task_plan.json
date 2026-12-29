@@ -1,0 +1,8 @@
+{
+  "mode": "supervised",
+  "objective": "prediction",
+  "confidence": 0.95,
+  "target_column_candidate": "What is your annual salary? (You'll indicate the currency in a later question. If you are part-time or hourly, please enter an annualized equivalent -- what you would earn if you worked the job 40 hours a week, 52 weeks a year.)",
+  "target_confidence": 0.95,
+  "reasoning": "The task is to predict annual salary using available features. The dataset contains numerical features such as 'How many years of professional work experience do you have overall?' and 'What is your annual salary? (You'll indicate the currency in a later question. If you are part-time or hourly, please enter an annualized equivalent -- what you would earn if you worked the job 40 hours a week, 52 weeks a year.)', which are used for the supervised prediction. The target column is explicitly provided as 'What is your annual salary?'."
+}

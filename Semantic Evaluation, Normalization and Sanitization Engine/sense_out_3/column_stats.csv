@@ -1,0 +1,8 @@
+column,kind,n_nonnull,n_unique_before,fuzzy_matching,used_embeddings,n_unique_after,values_merged,rows_changed,pending_reviews,kept_separate_pairs,n_embedded,top1_cosine_p50_p90_p99
+airline,categorical,300153,6,False,False,6,0,0,0,0,,
+flight,categorical,300153,1561,True,True,1561,0,0,0,0,1561.0,"[0.942, 0.961, 0.97]"
+source_city,categorical,300153,6,False,False,6,0,0,0,0,,
+departure_time,categorical,300153,6,True,True,6,0,0,0,4,6.0,"[0.816, 0.827, 0.834]"
+stops,categorical,300153,3,False,False,3,0,0,0,0,,
+destination_city,categorical,300153,6,False,False,6,0,0,0,0,,
+class,categorical,300153,2,False,False,2,0,0,0,0,,

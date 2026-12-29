@@ -1,0 +1,10 @@
+column,unique_values,candidate_pairs,auto_mappings,llm_mappings,status
+What industry do you work in?,1104,52,84,5,embeddings_and_lexical
+Job title,13319,3,1147,0,lexical_only
+Please indicate the currency,11,0,0,0,embeddings_and_lexical
+What country do you work in?,295,11,48,3,embeddings_and_lexical
+"If you're in the U.S., what state do you work in?",128,0,2,0,embeddings_and_lexical
+What city do you work in?,4147,30,288,1,lexical_only
+What is your highest level of education completed?,6,0,0,0,closed_vocabulary_case_spacing_only
+What is your gender?,5,1,0,0,embeddings_and_lexical
+What is your race? (Choose all that apply.),12,0,0,0,embeddings_and_lexical

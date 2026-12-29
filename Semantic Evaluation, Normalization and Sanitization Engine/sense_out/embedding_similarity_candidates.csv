@@ -1,0 +1,1667 @@
+column,source,canonical,similarity,method,reviewed_by_llm,decision
+What industry do you work in?,Pharmaceuticals,Pharmaceutical,0.9333,typo_edit_distance,False,auto_mapping
+What industry do you work in?,pharmaceuticals,Pharmaceutical,0.9333,typo_edit_distance,False,auto_mapping
+What industry do you work in?,Museums,Museum,0.8571,typo_edit_distance,False,auto_mapping
+What industry do you work in?,Librarian,Libraries,0.7778,typo_edit_distance,False,auto_mapping
+What industry do you work in?,Medical Research,Biomedical Research,0.8421,typo_edit_distance,False,auto_mapping
+What industry do you work in?,Medical research,Biomedical Research,0.8421,typo_edit_distance,False,auto_mapping
+What industry do you work in?,medical research,Biomedical Research,0.8421,typo_edit_distance,False,auto_mapping
+What industry do you work in?,Government Contracting,Government contractor,0.8636,typo_edit_distance,False,auto_mapping
+What industry do you work in?,Government contracting,Government contractor,0.8636,typo_edit_distance,False,auto_mapping
+What industry do you work in?,Environment,Environmental,0.8462,typo_edit_distance,False,auto_mapping
+What industry do you work in?,Research Science,Science research,0.98,token_reorder,False,auto_mapping
+What industry do you work in?,Research science,Science research,0.98,token_reorder,False,auto_mapping
+What industry do you work in?,biological research,Biomedical Research,0.8421,typo_edit_distance,False,auto_mapping
+What industry do you work in?,Medical Device,Medical Devices,0.9333,typo_edit_distance,False,auto_mapping
+What industry do you work in?,Child care,Childcare,0.9,typo_edit_distance,False,auto_mapping
+What industry do you work in?,project management,Product Management,0.8889,typo_edit_distance,False,auto_mapping
+What industry do you work in?,Research (health),Health Research,0.98,token_reorder,False,auto_mapping
+What industry do you work in?,Research - academic,Academic research,0.98,token_reorder,False,auto_mapping
+What industry do you work in?,Government contract,Government contractor,0.9048,typo_edit_distance,False,auto_mapping
+What industry do you work in?,Research/Academia,Academia / Research,0.98,token_reorder,False,auto_mapping
+What industry do you work in?,Government Relation,Government Relations,0.95,typo_edit_distance,False,auto_mapping
+What industry do you work in?,Libraries/Archives,Archives/Libraries,0.98,token_reorder,False,auto_mapping
+What industry do you work in?,Games development,Game Development,0.9412,typo_edit_distance,False,auto_mapping
+What industry do you work in?,Consumer Products design,consumer product design,0.9583,typo_edit_distance,False,auto_mapping
+What industry do you work in?,FMCG development,Drug development,0.8125,typo_edit_distance,False,auto_mapping
+What industry do you work in?,Healthcare Information Technology,Healthcare IT,0.9319,semantic+lexical,False,auto_mapping
+What industry do you work in?,Administrative,Administration,0.8571,typo_edit_distance,False,auto_mapping
+What industry do you work in?,Preclinical Research,Clinical Research,0.85,typo_edit_distance,False,auto_mapping
+What industry do you work in?,Food manufacturers,Food manufacturing,0.8333,typo_edit_distance,False,auto_mapping
+What industry do you work in?,Government Contractor (R&D),Government Contracting R&D,0.9,typo_edit_distance,False,auto_mapping
+What industry do you work in?,Online learning,Online education,0.9348,semantic+lexical,False,auto_mapping
+What industry do you work in?,Enviromental,Environmental,0.9231,typo_edit_distance,False,auto_mapping
+What industry do you work in?,Environmental Consultanting,Environmental Consulting,0.8889,typo_edit_distance,False,auto_mapping
+What industry do you work in?,Ecommerce,E-commerce,0.9,typo_edit_distance,False,auto_mapping
+What industry do you work in?,ECommerce,E-commerce,0.9,typo_edit_distance,False,auto_mapping
+What industry do you work in?,Bitech,Biotech,0.8571,typo_edit_distance,False,auto_mapping
+What industry do you work in?,Funeral services,Funeral Service,0.9375,typo_edit_distance,False,auto_mapping
+What industry do you work in?,funeral services,Funeral Service,0.9375,typo_edit_distance,False,auto_mapping
+What industry do you work in?,Edtech,Ed Tech,0.8571,typo_edit_distance,False,auto_mapping
+What industry do you work in?,EdTech,Ed Tech,0.8571,typo_edit_distance,False,auto_mapping
+What industry do you work in?,Political Research,Clinical Research,0.8333,typo_edit_distance,False,auto_mapping
+What industry do you work in?,Environmnetal,Environmental,0.9231,typo_edit_distance,False,auto_mapping
+What industry do you work in?,Pharmaceuticals / Biotech,Biotech/pharmaceuticals,0.98,token_reorder,False,auto_mapping
+What industry do you work in?,Sciences,Science,0.875,typo_edit_distance,False,auto_mapping
+What industry do you work in?,Non-profit Theatre,Non Profit Theater,0.9444,typo_edit_distance,False,auto_mapping
+What industry do you work in?,Pharmaceitical manufacturing,Pharmaceutical Manufacturing,0.9643,typo_edit_distance,False,auto_mapping
+What industry do you work in?,Information technology (IT),Information Technology,0.88,typo_edit_distance,False,auto_mapping
+What industry do you work in?,Publishibg,Publishing,0.9,typo_edit_distance,False,auto_mapping
+What industry do you work in?,Chemicals,Chemical,0.8889,typo_edit_distance,False,auto_mapping
+What industry do you work in?,Foodservice,Food service,0.9167,typo_edit_distance,False,auto_mapping
+What industry do you work in?,political campaign,Political Campaigns,0.9474,typo_edit_distance,False,auto_mapping
+What industry do you work in?,Trade Associations,Trade Association,0.9444,typo_edit_distance,False,auto_mapping
+What industry do you work in?,Research - Public Health,Public Health Research,0.98,token_reorder,False,auto_mapping
+What industry do you work in?,Office Administration,Office Admin,0.9457,semantic+lexical,False,auto_mapping
+What industry do you work in?,Publishing (book),Book Publishing,0.98,token_reorder,False,auto_mapping
+What industry do you work in?,Pharmacuticals,Pharmaceutical,0.8571,typo_edit_distance,False,auto_mapping
+What industry do you work in?,Education Publishing,Educational Publishing,0.9091,typo_edit_distance,False,auto_mapping
+What industry do you work in?,Bio tech,Biotech,0.875,typo_edit_distance,False,auto_mapping
+What industry do you work in?,Public Librarian,Public Libraries,0.875,typo_edit_distance,False,auto_mapping
+What industry do you work in?,Political Campaigning,Political Campaigns,0.8571,typo_edit_distance,False,auto_mapping
+What industry do you work in?,Pharmaceuticals R&D,Pharmaceutical R&D,0.9565,typo_edit_distance,False,auto_mapping
+What industry do you work in?,Religious institution,Religious institute,0.8571,typo_edit_distance,False,auto_mapping
+What industry do you work in?,Environmental sciences,Environmental Science,0.9545,typo_edit_distance,False,auto_mapping
+What industry do you work in?,Environmental Sciences,Environmental Science,0.9545,typo_edit_distance,False,auto_mapping
+What industry do you work in?,Automtive Repair,Automotive Repair,0.9412,typo_edit_distance,False,auto_mapping
+What industry do you work in?,Veterinarian,Veterinary,0.9394,semantic+lexical,False,auto_mapping
+What industry do you work in?,Food & Beverages,Food & Beverage,0.9444,typo_edit_distance,False,auto_mapping
+What industry do you work in?,Counselling,Counseling,0.9091,typo_edit_distance,False,auto_mapping
+What industry do you work in?,CBD Manufacturing,Food manufacturing,0.8333,typo_edit_distance,False,auto_mapping
+What industry do you work in?,Food Manufacture,Food manufacturing,0.8333,typo_edit_distance,False,auto_mapping
+What industry do you work in?,Gas & Oil,Oil & Gas,0.98,token_reorder,False,auto_mapping
+What industry do you work in?,Defense Contractor,Defense Contracting,0.8421,typo_edit_distance,False,auto_mapping
+What industry do you work in?,Libraries (Public),Public Libraries,0.98,token_reorder,False,auto_mapping
+What industry do you work in?,Libraries (public),Public Libraries,0.98,token_reorder,False,auto_mapping
+What industry do you work in?,Consultant,Consulting,0.8,typo_edit_distance,False,auto_mapping
+What industry do you work in?,Pharma/Biotech,Biotech/Pharma,0.98,token_reorder,False,auto_mapping
+What industry do you work in?,Pharma/biotech,Biotech/Pharma,0.98,token_reorder,False,auto_mapping
+What industry do you work in?,Museums: Nonprofit,Museum - Nonprofit,0.9412,typo_edit_distance,False,auto_mapping
+What industry do you work in?,Big Pharma,Biopharma,0.8,typo_edit_distance,False,auto_mapping
+What industry do you work in?,Real estate services,Real estate servicea,0.95,typo_edit_distance,False,auto_mapping
+What industry do you work in?,Library--public,Public Library,0.98,token_reorder,False,auto_mapping
+What industry do you work in?,Geologist,Biologist,0.7778,typo_edit_distance,False,auto_mapping
+What industry do you work in?,Education (early childhood),Early Childhood Education,0.98,token_reorder,False,auto_mapping
+What industry do you work in?,Publishing (academic),Academic publishing,0.98,token_reorder,False,auto_mapping
+Job title,Product Manager,Project Manager,0.8667,typo_edit_distance,False,auto_mapping
+Job title,Product manager,Project Manager,0.8667,typo_edit_distance,False,auto_mapping
+Job title,product manager,Project Manager,0.8667,typo_edit_distance,False,auto_mapping
+Job title,Senior Product Manager,Senior Project Manager,0.9091,typo_edit_distance,False,auto_mapping
+Job title,Senior product manager,Senior Project Manager,0.9091,typo_edit_distance,False,auto_mapping
+Job title,Senior Product manager,Senior Project Manager,0.9091,typo_edit_distance,False,auto_mapping
+Job title,Software Engineer II,Software Engineer,0.85,typo_edit_distance,False,auto_mapping
+Job title,Software engineer II,Software Engineer,0.85,typo_edit_distance,False,auto_mapping
+Job title,Process Engineer,Project Engineer,0.8125,typo_edit_distance,False,auto_mapping
+Job title,Process engineer,Project Engineer,0.8125,typo_edit_distance,False,auto_mapping
+Job title,process engineer,Project Engineer,0.8125,typo_edit_distance,False,auto_mapping
+Job title,Team Leader,Team Lead,0.8182,typo_edit_distance,False,auto_mapping
+Job title,IT Director,Art Director,0.8333,typo_edit_distance,False,auto_mapping
+Job title,IT DIRECTOR,Art Director,0.8333,typo_edit_distance,False,auto_mapping
+Job title,I.T. Director,Art Director,0.8333,typo_edit_distance,False,auto_mapping
+Job title,Solutions Architect,Solution Architect,0.9474,typo_edit_distance,False,auto_mapping
+Job title,Solutions architect,Solution Architect,0.9474,typo_edit_distance,False,auto_mapping
+Job title,solutions architect,Solution Architect,0.9474,typo_edit_distance,False,auto_mapping
+Job title,Brand Manager,Branch Manager,0.8571,typo_edit_distance,False,auto_mapping
+Job title,Brand manager,Branch Manager,0.8571,typo_edit_distance,False,auto_mapping
+Job title,brand manager,Branch Manager,0.8571,typo_edit_distance,False,auto_mapping
+Job title,Administration,Administrator,0.8571,typo_edit_distance,False,auto_mapping
+Job title,Human Resource Manager,Human Resources Manager,0.9565,typo_edit_distance,False,auto_mapping
+Job title,Human resource manager,Human Resources Manager,0.9565,typo_edit_distance,False,auto_mapping
+Job title,Tech Lead,Team Lead,0.7778,typo_edit_distance,False,auto_mapping
+Job title,Tech lead,Team Lead,0.7778,typo_edit_distance,False,auto_mapping
+Job title,Biologist,Geologist,0.7778,typo_edit_distance,False,auto_mapping
+Job title,Contract Specialist,Content Specialist,0.8421,typo_edit_distance,False,auto_mapping
+Job title,contract specialist,Content Specialist,0.8421,typo_edit_distance,False,auto_mapping
+Job title,Senior Auditor,Senior Editor,0.8571,typo_edit_distance,False,auto_mapping
+Job title,Senior auditor,Senior Editor,0.8571,typo_edit_distance,False,auto_mapping
+Job title,Programme Manager,Program Manager,0.8824,typo_edit_distance,False,auto_mapping
+Job title,Contract Manager,Contracts Manager,0.9412,typo_edit_distance,False,auto_mapping
+Job title,Contract manager,Contracts Manager,0.9412,typo_edit_distance,False,auto_mapping
+Job title,contract manager,Contracts Manager,0.9412,typo_edit_distance,False,auto_mapping
+Job title,HRIS Analyst,GIS Analyst,0.8333,typo_edit_distance,False,auto_mapping
+Job title,Sr. Software Engineer,Software Engineer,0.85,typo_edit_distance,False,auto_mapping
+Job title,Sr Software Engineer,Software Engineer,0.85,typo_edit_distance,False,auto_mapping
+Job title,Sr software engineer,Software Engineer,0.85,typo_edit_distance,False,auto_mapping
+Job title,Training Specialist,Learning Specialist,0.8421,typo_edit_distance,False,auto_mapping
+Job title,Training specialist,Learning Specialist,0.8421,typo_edit_distance,False,auto_mapping
+Job title,Technical Editor,Technical Writer,0.8125,typo_edit_distance,False,auto_mapping
+Job title,Technical editor,Technical Writer,0.8125,typo_edit_distance,False,auto_mapping
+Job title,technical editor,Technical Writer,0.8125,typo_edit_distance,False,auto_mapping
+Job title,Associate Project Manager,Associate Product Manager,0.92,typo_edit_distance,False,auto_mapping
+Job title,Sr Business Analyst,Business Analyst,0.8421,typo_edit_distance,False,auto_mapping
+Job title,Sr. Business Analyst,Business Analyst,0.8421,typo_edit_distance,False,auto_mapping
+Job title,Sr business analyst,Business Analyst,0.8421,typo_edit_distance,False,auto_mapping
+Job title,Sr. Operations Manager,Operations Manager,0.8571,typo_edit_distance,False,auto_mapping
+Job title,Junior Software Developer,Senior Software Developer,0.92,typo_edit_distance,False,auto_mapping
+Job title,System Administrator,Systems Administrator,0.9524,typo_edit_distance,False,auto_mapping
+Job title,System administrator,Systems Administrator,0.9524,typo_edit_distance,False,auto_mapping
+Job title,system administrator,Systems Administrator,0.9524,typo_edit_distance,False,auto_mapping
+Job title,System Analyst,Systems Analyst,0.9333,typo_edit_distance,False,auto_mapping
+Job title,System analyst,Systems Analyst,0.9333,typo_edit_distance,False,auto_mapping
+Job title,Front End Engineer,Frontend Engineer,0.9444,typo_edit_distance,False,auto_mapping
+Job title,GIS Technician,IT Technician,0.8571,typo_edit_distance,False,auto_mapping
+Job title,Technical Product Manager,Technical Project Manager,0.92,typo_edit_distance,False,auto_mapping
+Job title,Solutions Consultant,Solution Consultant,0.95,typo_edit_distance,False,auto_mapping
+Job title,IT Business Analyst,Business Analyst,0.8421,typo_edit_distance,False,auto_mapping
+Job title,IT business analyst,Business Analyst,0.8421,typo_edit_distance,False,auto_mapping
+Job title,Planning Manager,Training Manager,0.8125,typo_edit_distance,False,auto_mapping
+Job title,Administrative Assistant II,Administrative Assistant,0.8889,typo_edit_distance,False,auto_mapping
+Job title,administrative assistant II,Administrative Assistant,0.8889,typo_edit_distance,False,auto_mapping
+Job title,Senior UX Researcher,Senior Researcher,0.85,typo_edit_distance,False,auto_mapping
+Job title,Grant Manager,Grants Manager,0.9286,typo_edit_distance,False,auto_mapping
+Job title,UX Manager,Tax Manager,0.8182,typo_edit_distance,False,auto_mapping
+Job title,Sr. Project Engineer,Project Engineer,0.8421,typo_edit_distance,False,auto_mapping
+Job title,Sr Project Engineer,Project Engineer,0.8421,typo_edit_distance,False,auto_mapping
+Job title,Communication Specialist,Communications Specialist,0.96,typo_edit_distance,False,auto_mapping
+Job title,Communication specialist,Communications Specialist,0.96,typo_edit_distance,False,auto_mapping
+Job title,Senior IT Project Manager,Senior Project Manager,0.88,typo_edit_distance,False,auto_mapping
+Job title,Grant Administrator,Grants Administrator,0.95,typo_edit_distance,False,auto_mapping
+Job title,Mechanical Engineer II,Mechanical Engineer,0.8636,typo_edit_distance,False,auto_mapping
+Job title,Software Developer II,Software Developer,0.8571,typo_edit_distance,False,auto_mapping
+Job title,Copyeditor,Copy editor,0.9091,typo_edit_distance,False,auto_mapping
+Job title,copyeditor,Copy editor,0.9091,typo_edit_distance,False,auto_mapping
+Job title,Production Specialist,Product Specialist,0.8571,typo_edit_distance,False,auto_mapping
+Job title,Senior QA Engineer,Senior Data Engineer,0.85,typo_edit_distance,False,auto_mapping
+Job title,Junior Software Engineer,Senior Software Engineer,0.9167,typo_edit_distance,False,auto_mapping
+Job title,Senior Accounting Manager,Senior Account Manager,0.88,typo_edit_distance,False,auto_mapping
+Job title,Senior Tax Analyst,Senior Data Analyst,0.8421,typo_edit_distance,False,auto_mapping
+Job title,Scientist I,Scientist,0.8182,typo_edit_distance,False,auto_mapping
+Job title,Director of Communication,Director of Communications,0.9615,typo_edit_distance,False,auto_mapping
+Job title,Events Coordinator,Event Coordinator,0.9444,typo_edit_distance,False,auto_mapping
+Job title,Staff Accountant II,Staff Accountant,0.8421,typo_edit_distance,False,auto_mapping
+Job title,Chief Operations Officer,Chief Operating Officer,0.9167,typo_edit_distance,False,auto_mapping
+Job title,Software Engineer IV,Software Engineer III,0.9048,typo_edit_distance,False,auto_mapping
+Job title,Client Services Manager,Client Service Manager,0.9565,typo_edit_distance,False,auto_mapping
+Job title,R&D Engineer II,R&D Engineer,0.8421,typo_edit_distance,False,auto_mapping
+Job title,Sr. Financial Analyst,Financial Analyst,0.85,typo_edit_distance,False,auto_mapping
+Job title,Sr Financial Analyst,Financial Analyst,0.85,typo_edit_distance,False,auto_mapping
+Job title,Senior Policy Adviser,Senior Policy Advisor,0.9524,typo_edit_distance,False,auto_mapping
+Job title,Systems Architect,System Architect,0.9412,typo_edit_distance,False,auto_mapping
+Job title,Systems architect,System Architect,0.9412,typo_edit_distance,False,auto_mapping
+Job title,Librarian I,Librarian,0.8182,typo_edit_distance,False,auto_mapping
+Job title,Technical Writer II,Technical Writer,0.8421,typo_edit_distance,False,auto_mapping
+Job title,Technical writer II,Technical Writer,0.8421,typo_edit_distance,False,auto_mapping
+Job title,Facility Manager,Facilities Manager,0.8333,typo_edit_distance,False,auto_mapping
+Job title,Senior Process Engineer,Senior Project Engineer,0.8696,typo_edit_distance,False,auto_mapping
+Job title,Senior process engineer,Senior Project Engineer,0.8696,typo_edit_distance,False,auto_mapping
+Job title,Library Assistant I,Library Assistant,0.8947,typo_edit_distance,False,auto_mapping
+Job title,IT Systems Administrator,Systems Administrator,0.875,typo_edit_distance,False,auto_mapping
+Job title,Senior Property Manager,Senior Project Manager,0.8696,typo_edit_distance,False,auto_mapping
+Job title,Product Director,Project Director,0.875,typo_edit_distance,False,auto_mapping
+Job title,Programme Officer,Program Officer,0.8824,typo_edit_distance,False,auto_mapping
+Job title,Graphic Design,Graphic Designer,0.875,typo_edit_distance,False,auto_mapping
+Job title,graphic design,Graphic Designer,0.875,typo_edit_distance,False,auto_mapping
+Job title,Director HR,HR Director,0.98,token_reorder,False,auto_mapping
+Job title,"Director, HR",HR Director,0.98,token_reorder,False,auto_mapping
+Job title,Regional HR Manager,Regional Manager,0.8421,typo_edit_distance,False,auto_mapping
+Job title,Sr. Systems Engineer,Systems Engineer,0.8421,typo_edit_distance,False,auto_mapping
+Job title,Accounting Supervisor,Account Supervisor,0.8571,typo_edit_distance,False,auto_mapping
+Job title,Accounting supervisor,Account Supervisor,0.8571,typo_edit_distance,False,auto_mapping
+Job title,Product Analyst,Project Analyst,0.8667,typo_edit_distance,False,auto_mapping
+Job title,Communications & Marketing Manager,Marketing and Communications Manager,0.98,token_reorder,False,auto_mapping
+Job title,Communications and Marketing Manager,Marketing and Communications Manager,0.98,token_reorder,False,auto_mapping
+Job title,Research Associate II,Research Associate,0.8571,typo_edit_distance,False,auto_mapping
+Job title,Digital Project Manager,Digital Product Manager,0.913,typo_edit_distance,False,auto_mapping
+Job title,Events Manager,Event Manager,0.9286,typo_edit_distance,False,auto_mapping
+Job title,Events manager,Event Manager,0.9286,typo_edit_distance,False,auto_mapping
+Job title,Project Specialist,Product Specialist,0.8889,typo_edit_distance,False,auto_mapping
+Job title,Project specialist,Product Specialist,0.8889,typo_edit_distance,False,auto_mapping
+Job title,Sr. Executive Assistant,Executive Assistant,0.8636,typo_edit_distance,False,auto_mapping
+Job title,Sr Executive Assistant,Executive Assistant,0.8636,typo_edit_distance,False,auto_mapping
+Job title,Assistant Director of Admissions,Assistant Director of Admission,0.9688,typo_edit_distance,False,auto_mapping
+Job title,Assistant Property Manager,Assistant Project Manager,0.8846,typo_edit_distance,False,auto_mapping
+Job title,Assistant property manager,Assistant Project Manager,0.8846,typo_edit_distance,False,auto_mapping
+Job title,Project Leader,Project Lead,0.8571,typo_edit_distance,False,auto_mapping
+Job title,Communication manager,Communications Manager,0.9545,typo_edit_distance,False,auto_mapping
+Job title,Communication Manager,Communications Manager,0.9545,typo_edit_distance,False,auto_mapping
+Job title,communication manager,Communications Manager,0.9545,typo_edit_distance,False,auto_mapping
+Job title,IT Support Specialist,Support Specialist,0.8571,typo_edit_distance,False,auto_mapping
+Job title,IT Support Engineer,Support Engineer,0.8421,typo_edit_distance,False,auto_mapping
+Job title,It support engineer,Support Engineer,0.8421,typo_edit_distance,False,auto_mapping
+Job title,Senior Scientist II,Senior Scientist,0.8421,typo_edit_distance,False,auto_mapping
+Job title,Investment Manager,Investment Banker,0.8333,typo_edit_distance,False,auto_mapping
+Job title,Enablement manager,Engagement Manager,0.8333,typo_edit_distance,False,auto_mapping
+Job title,Medical Technologist II,Medical Technologist,0.8696,typo_edit_distance,False,auto_mapping
+Job title,Nonclinical Manager,Clinical manager,0.8421,typo_edit_distance,False,auto_mapping
+Job title,LMS Administrator,Sales Administrator,0.8421,typo_edit_distance,False,auto_mapping
+Job title,Resident,President,0.8889,typo_edit_distance,False,auto_mapping
+Job title,Technical Trainer,Technical Writer,0.8235,typo_edit_distance,False,auto_mapping
+Job title,Zoo keeper,Bookkeeper,0.8,typo_edit_distance,False,auto_mapping
+Job title,Zoo Keeper,Bookkeeper,0.8,typo_edit_distance,False,auto_mapping
+Job title,Senior Finance Analyst,Senior Financial Analyst,0.875,typo_edit_distance,False,auto_mapping
+Job title,Senior finance analyst,Senior Financial Analyst,0.875,typo_edit_distance,False,auto_mapping
+Job title,Sr. Research associate,Research Associate,0.8571,typo_edit_distance,False,auto_mapping
+Job title,Sr Research Associate,Research Associate,0.8571,typo_edit_distance,False,auto_mapping
+Job title,Engineer Manager,Engineering Manager,0.8421,typo_edit_distance,False,auto_mapping
+Job title,Junior Data Scientist,Senior Data Scientist,0.9048,typo_edit_distance,False,auto_mapping
+Job title,Library Assistant Director,Assistant Library Director,0.98,token_reorder,False,auto_mapping
+Job title,Senior Archivist,Senior Architect,0.8125,typo_edit_distance,False,auto_mapping
+Job title,Senior Taxonomist,Senior economist,0.8235,typo_edit_distance,False,auto_mapping
+Job title,Human Resource Generalist,Human Resources Generalist,0.9615,typo_edit_distance,False,auto_mapping
+Job title,Software Engineer I,Software Engineer III,0.9048,typo_edit_distance,False,auto_mapping
+Job title,Senior Frontend Developer,Senior Front End Developer,0.9615,typo_edit_distance,False,auto_mapping
+Job title,Senior frontend developer,Senior Front End Developer,0.9615,typo_edit_distance,False,auto_mapping
+Job title,Grants Specialist,Events Specialist,0.8235,typo_edit_distance,False,auto_mapping
+Job title,Talent Consultant,Sales Consultant,0.8235,typo_edit_distance,False,auto_mapping
+Job title,Asst. Manager,Asset Manager,0.9231,typo_edit_distance,False,auto_mapping
+Job title,Asst Manager,Asset Manager,0.9231,typo_edit_distance,False,auto_mapping
+Job title,Library Technician I,Library Technician,0.9,typo_edit_distance,False,auto_mapping
+Job title,Senior Solution Architect,Senior Solutions Architect,0.9615,typo_edit_distance,False,auto_mapping
+Job title,Collections Manager,Collection Manager,0.9474,typo_edit_distance,False,auto_mapping
+Job title,Research Scientist I,Research Scientist,0.9,typo_edit_distance,False,auto_mapping
+Job title,Product Design,Product Designer,0.875,typo_edit_distance,False,auto_mapping
+Job title,Product design,Product Designer,0.875,typo_edit_distance,False,auto_mapping
+Job title,Senior Software Engineer II,Senior Software Engineer,0.8889,typo_edit_distance,False,auto_mapping
+Job title,Associate Director HR,Associate Director,0.8571,typo_edit_distance,False,auto_mapping
+Job title,"Associate Director, HR",Associate Director,0.8571,typo_edit_distance,False,auto_mapping
+Job title,Senior HR Analyst,Senior GIS Analyst,0.8333,typo_edit_distance,False,auto_mapping
+Job title,Executive Assistant & Office Manager,Office Manager and Executive Assistant,0.98,token_reorder,False,auto_mapping
+Job title,Account Specialist,Accounting Specialist,0.8571,typo_edit_distance,False,auto_mapping
+Job title,Projects Coordinator,Project Coordinator,0.95,typo_edit_distance,False,auto_mapping
+Job title,Research assistant II,Research Assistant,0.8571,typo_edit_distance,False,auto_mapping
+Job title,Research Assistant II,Research Assistant,0.8571,typo_edit_distance,False,auto_mapping
+Job title,Business partner,HR Business Partner,0.8421,typo_edit_distance,False,auto_mapping
+Job title,Associate Director of Admission,Associate Director of Admissions,0.9688,typo_edit_distance,False,auto_mapping
+Job title,SOC Analyst,QC Analyst,0.8182,typo_edit_distance,False,auto_mapping
+Job title,Senior Systems Engineer II,Senior Systems Engineer,0.8846,typo_edit_distance,False,auto_mapping
+Job title,Strategy Analyst,Strategic Analyst,0.8824,typo_edit_distance,False,auto_mapping
+Job title,Engineer III,Engineer II,0.9167,typo_edit_distance,False,auto_mapping
+Job title,Director of Project Management,Director of Product Management,0.9333,typo_edit_distance,False,auto_mapping
+Job title,Sr. Administrative Assistant,Administrative Assistant,0.8889,typo_edit_distance,False,auto_mapping
+Job title,Project manager senior,Senior Project Manager,0.98,token_reorder,False,auto_mapping
+Job title,Global Project Manager,Global Product Manager,0.9091,typo_edit_distance,False,auto_mapping
+Job title,Sr. Instructional Designer,Instructional Designer,0.88,typo_edit_distance,False,auto_mapping
+Job title,Client Specialist,Content Specialist,0.8333,typo_edit_distance,False,auto_mapping
+Job title,Administrative Assistant IV,Administrative Assistant,0.8889,typo_edit_distance,False,auto_mapping
+Job title,Senior IT Security Analyst,Senior Security Analyst,0.8846,typo_edit_distance,False,auto_mapping
+Job title,"Manager, Operations",Operations Manager,0.98,token_reorder,False,auto_mapping
+Job title,Manager Operations,Operations Manager,0.98,token_reorder,False,auto_mapping
+Job title,"Manager, operations",Operations Manager,0.98,token_reorder,False,auto_mapping
+Job title,Senior Content Writer,Senior Content Editor,0.8571,typo_edit_distance,False,auto_mapping
+Job title,Assistant Brand Manager,Assistant Branch Manager,0.9167,typo_edit_distance,False,auto_mapping
+Job title,Associate Scientist II,Associate Scientist,0.8636,typo_edit_distance,False,auto_mapping
+Job title,Sr Logistics Manager,Logistics Manager,0.85,typo_edit_distance,False,auto_mapping
+Job title,Shift Leader,Shift Lead,0.8333,typo_edit_distance,False,auto_mapping
+Job title,Production Designer,Product Designer,0.8421,typo_edit_distance,False,auto_mapping
+Job title,Production designer,Product Designer,0.8421,typo_edit_distance,False,auto_mapping
+Job title,Project Support,Product Support,0.8667,typo_edit_distance,False,auto_mapping
+Job title,Junior architect,Senior Architect,0.875,typo_edit_distance,False,auto_mapping
+Job title,Programs Manager,Program Manager,0.9375,typo_edit_distance,False,auto_mapping
+Job title,Programs manager,Program Manager,0.9375,typo_edit_distance,False,auto_mapping
+Job title,Caseworker,Case worker,0.9091,typo_edit_distance,False,auto_mapping
+Job title,IT Systems Engineer,Systems Engineer,0.8421,typo_edit_distance,False,auto_mapping
+Job title,Program Coordinator II,Program Coordinator,0.8636,typo_edit_distance,False,auto_mapping
+Job title,Sr. Customer Success Manager,Customer Success Manager,0.8889,typo_edit_distance,False,auto_mapping
+Job title,Sr Customer Success Manager,Customer Success Manager,0.8889,typo_edit_distance,False,auto_mapping
+Job title,Librarian III,Librarian II,0.9231,typo_edit_distance,False,auto_mapping
+Job title,Pricing coordinator,Training Coordinator,0.85,typo_edit_distance,False,auto_mapping
+Job title,Programs Coordinator,Program Coordinator,0.95,typo_edit_distance,False,auto_mapping
+Job title,Programs coordinator,Program Coordinator,0.95,typo_edit_distance,False,auto_mapping
+Job title,HR Adviser,HR Advisor,0.9,typo_edit_distance,False,auto_mapping
+Job title,Senior Research Associate II,Senior Research Associate,0.8929,typo_edit_distance,False,auto_mapping
+Job title,Sr. HR Business Partner,HR Business Partner,0.8636,typo_edit_distance,False,auto_mapping
+Job title,Senior IT Consultant,Senior Consultant,0.85,typo_edit_distance,False,auto_mapping
+Job title,Product Coordinator,Project Coordinator,0.8947,typo_edit_distance,False,auto_mapping
+Job title,Clinical Research Coordinator II,Clinical Research Coordinator,0.9062,typo_edit_distance,False,auto_mapping
+Job title,Junior Project Manager,Senior Project Manager,0.9091,typo_edit_distance,False,auto_mapping
+Job title,Junior project manager,Senior Project Manager,0.9091,typo_edit_distance,False,auto_mapping
+Job title,ESOL Teacher,ESL Teacher,0.9167,typo_edit_distance,False,auto_mapping
+Job title,eLearning Specialist,Learning Specialist,0.95,typo_edit_distance,False,auto_mapping
+Job title,Senior HRIS Analyst,Senior GIS Analyst,0.8947,typo_edit_distance,False,auto_mapping
+Job title,Software Development Engineer II,Software Development Engineer,0.9062,typo_edit_distance,False,auto_mapping
+Job title,Administration Manager,Administrative Manager,0.9091,typo_edit_distance,False,auto_mapping
+Job title,Administration manager,Administrative Manager,0.9091,typo_edit_distance,False,auto_mapping
+Job title,HR Operations Manager,Operations Manager,0.8571,typo_edit_distance,False,auto_mapping
+Job title,Systems Engineer II,Systems Engineer,0.8421,typo_edit_distance,False,auto_mapping
+Job title,Program Manager III,Program Manager II,0.9474,typo_edit_distance,False,auto_mapping
+Job title,Junior Underwriter,Senior Underwriter,0.8889,typo_edit_distance,False,auto_mapping
+Job title,Financial Analyst II,Financial Analyst,0.85,typo_edit_distance,False,auto_mapping
+Job title,Freelance Editor,Freelance writer,0.8125,typo_edit_distance,False,auto_mapping
+Job title,CRO Manager,CRM Manager,0.9091,typo_edit_distance,False,auto_mapping
+Job title,UX Research Manager,Research Manager,0.8421,typo_edit_distance,False,auto_mapping
+Job title,Director of Grants,Director of Events,0.8333,typo_edit_distance,False,auto_mapping
+Job title,Junior Accountant,Senior Accountant,0.8824,typo_edit_distance,False,auto_mapping
+Job title,Accounting Coordinator,Account Coordinator,0.8636,typo_edit_distance,False,auto_mapping
+Job title,Senior Statistician,Senior Biostatistician,0.8636,typo_edit_distance,False,auto_mapping
+Job title,Marketing Content Manager,Content Marketing Manager,0.98,token_reorder,False,auto_mapping
+Job title,Programme Administrator,Program Administrator,0.913,typo_edit_distance,False,auto_mapping
+Job title,Junior Developer,Senior Developer,0.875,typo_edit_distance,False,auto_mapping
+Job title,System Engineer,Systems Engineer,0.9375,typo_edit_distance,False,auto_mapping
+Job title,Facilities Coordinator,Activities Coordinator,0.8636,typo_edit_distance,False,auto_mapping
+Job title,Programme Coordinator,Program Coordinator,0.9048,typo_edit_distance,False,auto_mapping
+Job title,Senior BI Analyst,Senior GIS Analyst,0.8889,typo_edit_distance,False,auto_mapping
+Job title,Graduate Research Assitant,Graduate Research Assistant,0.963,typo_edit_distance,False,auto_mapping
+Job title,Contracts Administrator,Contract Administrator,0.9565,typo_edit_distance,False,auto_mapping
+Job title,Finance Senior Manager,Senior Finance Manager,0.98,token_reorder,False,auto_mapping
+Job title,IT Security Analyst,Security Analyst,0.8421,typo_edit_distance,False,auto_mapping
+Job title,Civil Engineer I,Civil Engineer,0.875,typo_edit_distance,False,auto_mapping
+Job title,Client Services Representative,Client Service Representative,0.9667,typo_edit_distance,False,auto_mapping
+Job title,Product Engineer,Project Engineer,0.875,typo_edit_distance,False,auto_mapping
+Job title,Senior Director Development,Senior Director of Development,0.9,typo_edit_distance,False,auto_mapping
+Job title,Senior Policy Official,Senior policy officer,0.8636,typo_edit_distance,False,auto_mapping
+Job title,Area Coordinator,Data Coordinator,0.8125,typo_edit_distance,False,auto_mapping
+Job title,Clinical Lab Associate,Clinical Care Associate,0.8696,typo_edit_distance,False,auto_mapping
+Job title,Softrawe Developer,Software Developer,0.8889,typo_edit_distance,False,auto_mapping
+Job title,Nursery practitioner,Nurse Practitioner,0.9,typo_edit_distance,False,auto_mapping
+Job title,Senior Manager Human Resources,Senior Human Resources Manager,0.98,token_reorder,False,auto_mapping
+Job title,Information security VP,Information security,0.8696,typo_edit_distance,False,auto_mapping
+Job title,Desktop Supporter,Desktop Support,0.8824,typo_edit_distance,False,auto_mapping
+Job title,Quality Engineer II,Quality Engineer,0.8421,typo_edit_distance,False,auto_mapping
+Job title,UX consultant,Tax Consultant,0.8571,typo_edit_distance,False,auto_mapping
+Job title,EVP Product,VP Product,0.9091,typo_edit_distance,False,auto_mapping
+Job title,Director Product Design,Director of Product Design,0.8846,typo_edit_distance,False,auto_mapping
+Job title,Manager of communications and public relation,Manager of Communication & Public Relations,0.9556,typo_edit_distance,False,auto_mapping
+Job title,Manager Talent Acquisition,Talent Acquisition Manager,0.98,token_reorder,False,auto_mapping
+Job title,Development Team Lead,Developer Team Lead,0.8571,typo_edit_distance,False,auto_mapping
+Job title,Computer Technician I,Computer Technician,0.9048,typo_edit_distance,False,auto_mapping
+Job title,Applications Specialist,Application Specialist,0.9565,typo_edit_distance,False,auto_mapping
+Job title,Environmental Health Specialist IV,Environmental Health Specialist,0.9118,typo_edit_distance,False,auto_mapping
+Job title,Sysadmin,Sys Admin,0.8889,typo_edit_distance,False,auto_mapping
+Job title,SysAdmin,Sys Admin,0.8889,typo_edit_distance,False,auto_mapping
+Job title,Scrummaster,Scrum Master,0.9167,typo_edit_distance,False,auto_mapping
+Job title,Sr. Compensation Analyst,Compensation Analyst,0.8696,typo_edit_distance,False,auto_mapping
+Job title,Optical assistant,Medical assistant,0.8235,typo_edit_distance,False,auto_mapping
+Job title,Venue manager,Revenue Manager,0.8667,typo_edit_distance,False,auto_mapping
+Job title,Sr. Product Marketing Manager,Product Marketing Manager,0.8929,typo_edit_distance,False,auto_mapping
+Job title,IT Management Consultant,Data Management Consultant,0.8846,typo_edit_distance,False,auto_mapping
+Job title,Director of Revenue,Director of Events,0.8421,typo_edit_distance,False,auto_mapping
+Job title,EHS Specialist,GIS Specialist,0.8571,typo_edit_distance,False,auto_mapping
+Job title,Support Technician,IT Support Technician,0.8571,typo_edit_distance,False,auto_mapping
+Job title,Compliance Senior Manager,Senior Compliance Manager,0.98,token_reorder,False,auto_mapping
+Job title,Programme Director,Program Director,0.8889,typo_edit_distance,False,auto_mapping
+Job title,C# developer,Developer,0.8182,typo_edit_distance,False,auto_mapping
+Job title,Clinical Research Coordinattor,Clinical Research Coordinator,0.9667,typo_edit_distance,False,auto_mapping
+Job title,Budgets analyst,Budget Analyst,0.9333,typo_edit_distance,False,auto_mapping
+Job title,Senior UX Developer,Senior Web Developer,0.85,typo_edit_distance,False,auto_mapping
+Job title,Security Research,Security Researcher,0.8947,typo_edit_distance,False,auto_mapping
+Job title,Park Ranger,Park Manager,0.8333,typo_edit_distance,False,auto_mapping
+Job title,Pricing associate,Training Associate,0.8333,typo_edit_distance,False,auto_mapping
+Job title,Sr. Graphic Designer,Graphic Designer,0.8421,typo_edit_distance,False,auto_mapping
+Job title,Software Senior Engineer,Senior Software Engineer,0.98,token_reorder,False,auto_mapping
+Job title,Project Management Director,Product Management Director,0.9259,typo_edit_distance,False,auto_mapping
+Job title,Assistant Research Professor,Research Assistant Professor,0.98,token_reorder,False,auto_mapping
+Job title,Sr Payroll Specialist,Payroll Specialist,0.8571,typo_edit_distance,False,auto_mapping
+Job title,Sr. Payroll Specialist,Payroll Specialist,0.8571,typo_edit_distance,False,auto_mapping
+Job title,HR Senior Specialist,Senior Specialist,0.85,typo_edit_distance,False,auto_mapping
+Job title,Manager Software Development,Software Development Manager,0.98,token_reorder,False,auto_mapping
+Job title,Content Strategy,Content Strategist,0.8333,typo_edit_distance,False,auto_mapping
+Job title,Attorney Adviser,Attorney Advisor,0.9375,typo_edit_distance,False,auto_mapping
+Job title,Tax Senior Manager,Senior Manager - Tax,0.98,token_reorder,False,auto_mapping
+Job title,Client Development Manager,Content Development Manager,0.8889,typo_edit_distance,False,auto_mapping
+Job title,HR Managet,HR Manager,0.9,typo_edit_distance,False,auto_mapping
+Job title,Sr IT Project Manager,IT Project Manager,0.8571,typo_edit_distance,False,auto_mapping
+Job title,Sr IT project manager,IT Project Manager,0.8571,typo_edit_distance,False,auto_mapping
+Job title,Principal project manager,Principal Product Manager,0.92,typo_edit_distance,False,auto_mapping
+Job title,Principal Project Manager,Principal Product Manager,0.92,typo_edit_distance,False,auto_mapping
+Job title,Contracts negotiator,Contract Negotiator,0.95,typo_edit_distance,False,auto_mapping
+Job title,Office Administation,Office Administrator,0.85,typo_edit_distance,False,auto_mapping
+Job title,Accessibility Engineer II,Accessibility Engineer,0.88,typo_edit_distance,False,auto_mapping
+Job title,HR Operations Specialist,Operations Specialist,0.875,typo_edit_distance,False,auto_mapping
+Job title,Associate Production Manager,Associate Product Manager,0.8929,typo_edit_distance,False,auto_mapping
+Job title,Web & Content Specialist,Brand content specialist,0.8846,typo_edit_distance,False,auto_mapping
+Job title,Director Product,Director of Product,0.8421,typo_edit_distance,False,auto_mapping
+Job title,Director - Product,Director of Product,0.8421,typo_edit_distance,False,auto_mapping
+Job title,Librarian Department Head,Library Department Head,0.88,typo_edit_distance,False,auto_mapping
+Job title,HRIS Consultant,HR Consultant,0.8667,typo_edit_distance,False,auto_mapping
+Job title,Sr. Regional Sales Manager,Regional Sales Manager,0.88,typo_edit_distance,False,auto_mapping
+Job title,Benefits & Compensation Manager,Compensation & Benefits Manager,0.98,token_reorder,False,auto_mapping
+Job title,Account Payable,Accounts Payable,0.9375,typo_edit_distance,False,auto_mapping
+Job title,Cyber Security Analyst,Cybersecurity Analyst,0.9545,typo_edit_distance,False,auto_mapping
+Job title,Financial Data Specialist,Financial Aid Specialist,0.88,typo_edit_distance,False,auto_mapping
+Job title,Interior Design,Interior Designer,0.8824,typo_edit_distance,False,auto_mapping
+Job title,Engineering Team Leader,Engineering Team Lead,0.913,typo_edit_distance,False,auto_mapping
+Job title,Specialst,Specialist,0.9,typo_edit_distance,False,auto_mapping
+Job title,Care Worker,Case worker,0.9091,typo_edit_distance,False,auto_mapping
+Job title,Junior Product Owner,Senior Product Owner,0.9,typo_edit_distance,False,auto_mapping
+Job title,Lead Software QA Engineer,Lead Software Engineer,0.88,typo_edit_distance,False,auto_mapping
+Job title,Sr Financial Planner,Financial Planner,0.85,typo_edit_distance,False,auto_mapping
+Job title,Acquisition Editor,Acquisitions Editor,0.9474,typo_edit_distance,False,auto_mapping
+Job title,Post Doctoral Research Associate,Postdoctoral Research Associate,0.9688,typo_edit_distance,False,auto_mapping
+Job title,Case Investigator,AML Investigator,0.8235,typo_edit_distance,False,auto_mapping
+Job title,Senior Audit Manager,Audit Senior Manager,0.98,token_reorder,False,auto_mapping
+Job title,Transportation Engineer II,Transportation Engineer,0.8846,typo_edit_distance,False,auto_mapping
+Job title,Junior Designer,Senior Designer,0.8667,typo_edit_distance,False,auto_mapping
+Job title,Senior Operations Financial Analyst,Senior Financial Operations Analyst,0.98,token_reorder,False,auto_mapping
+Job title,Human Resource Associate,Human Resources Associate,0.96,typo_edit_distance,False,auto_mapping
+Job title,Research Associate I,Research Associate,0.9,typo_edit_distance,False,auto_mapping
+Job title,Clinical Trials Manager,Clinical Trial Manager,0.9565,typo_edit_distance,False,auto_mapping
+Job title,Communications Specialist I,Communications Specialist,0.9259,typo_edit_distance,False,auto_mapping
+Job title,Frontend Web Developer,Front End Web Developer,0.9565,typo_edit_distance,False,auto_mapping
+Job title,Frontend web developer,Front End Web Developer,0.9565,typo_edit_distance,False,auto_mapping
+Job title,Product Support Manager,Manager Product Support,0.98,token_reorder,False,auto_mapping
+Job title,Project Manaager,Project Manager,0.9375,typo_edit_distance,False,auto_mapping
+Job title,Scholarly communications librarian,Scholarly Communication Librarian,0.9706,typo_edit_distance,False,auto_mapping
+Job title,Sr. Marketing Specialist,Marketing Specialist,0.8696,typo_edit_distance,False,auto_mapping
+Job title,Jr. Systems Engineer,Systems Engineer,0.8421,typo_edit_distance,False,auto_mapping
+Job title,Principle Engineer,Principal Engineer,0.8889,typo_edit_distance,False,auto_mapping
+Job title,SOC Engineer,Mac Engineer,0.8333,typo_edit_distance,False,auto_mapping
+Job title,Software Development Engineer I,Software Development Engineer,0.9355,typo_edit_distance,False,auto_mapping
+Job title,Resources Coordinator,Resource Coordinator,0.9524,typo_edit_distance,False,auto_mapping
+Job title,Jr. Member of Technical Staff,Member of Technical Staff,0.8929,typo_edit_distance,False,auto_mapping
+Job title,VP Product Management,VP of Product Management,0.875,typo_edit_distance,False,auto_mapping
+Job title,Admission Counselor,Admissions Counselor,0.95,typo_edit_distance,False,auto_mapping
+Job title,Director rehabilitation,Director of Rehabilitation,0.8846,typo_edit_distance,False,auto_mapping
+Job title,Program specialist II,Program Specialist,0.8571,typo_edit_distance,False,auto_mapping
+Job title,Junior Copywriter,Senior Copywriter,0.8824,typo_edit_distance,False,auto_mapping
+Job title,Program Office,Program Officer,0.9333,typo_edit_distance,False,auto_mapping
+Job title,GIS Team Lead,IT Team Lead,0.8462,typo_edit_distance,False,auto_mapping
+Job title,Administrative Analyst,Administrative Analyst II,0.88,typo_edit_distance,False,auto_mapping
+Job title,Snr Data Engineer,Senior Data Engineer,0.85,typo_edit_distance,False,auto_mapping
+Job title,EL kindergarten teacher,Kindergarten Teacher,0.8696,typo_edit_distance,False,auto_mapping
+Job title,Sr Technical Program Manager,Technical Program Manager,0.8929,typo_edit_distance,False,auto_mapping
+Job title,Client Marketing Manager,Content Marketing Manager,0.88,typo_edit_distance,False,auto_mapping
+Job title,Senior iOS Developer,Senior Web Developer,0.85,typo_edit_distance,False,auto_mapping
+Job title,Para-educator,Paraeducator,0.9231,typo_edit_distance,False,auto_mapping
+Job title,Assistant Public Defender II,Assistant Public Defender,0.8929,typo_edit_distance,False,auto_mapping
+Job title,Tech Support Lead,Support Tech Lead,0.98,token_reorder,False,auto_mapping
+Job title,Sr. Technical Project Manager,Technical Project Manager,0.8929,typo_edit_distance,False,auto_mapping
+Job title,Web Services Librarian,Teen Services Librarian,0.8696,typo_edit_distance,False,auto_mapping
+Job title,Credit Supervisor,Media Supervisor,0.8235,typo_edit_distance,False,auto_mapping
+Job title,Sr. Security Engineer,Security Engineer,0.85,typo_edit_distance,False,auto_mapping
+Job title,Promotions Producer,Promotion Producer,0.9474,typo_edit_distance,False,auto_mapping
+Job title,structural engineer II,Structural Engineer,0.8636,typo_edit_distance,False,auto_mapping
+Job title,Lead librarian,Head Librarian,0.9286,typo_edit_distance,False,auto_mapping
+Job title,Multi Media Designer,Multimedia Designer,0.95,typo_edit_distance,False,auto_mapping
+Job title,KYC analyst,QC Analyst,0.8182,typo_edit_distance,False,auto_mapping
+Job title,Senior Grants Manager,Senior Events Manager,0.8571,typo_edit_distance,False,auto_mapping
+Job title,Teacher -High School,High School Teacher,0.98,token_reorder,False,auto_mapping
+Job title,teacher (high school),High School Teacher,0.98,token_reorder,False,auto_mapping
+Job title,Teacher - high school,High School Teacher,0.98,token_reorder,False,auto_mapping
+Job title,Senior Audit Associate,Audit Senior Associate,0.98,token_reorder,False,auto_mapping
+Job title,Director of Program,Director of Programs,0.95,typo_edit_distance,False,auto_mapping
+Job title,Senior Principle Software Engineer,Senior Principal Software Engineer,0.9412,typo_edit_distance,False,auto_mapping
+Job title,Analytics Manager Sr,Analytics Manager,0.85,typo_edit_distance,False,auto_mapping
+Job title,Director of medical affairs,Director of Federal Affairs,0.8889,typo_edit_distance,False,auto_mapping
+Job title,Associate Director - Operations,Associate Director of Operations,0.9062,typo_edit_distance,False,auto_mapping
+Job title,Reporting & Data Analyst,Data and Reporting Analyst,0.98,token_reorder,False,auto_mapping
+Job title,Research project manager II,Research Project Manager,0.8889,typo_edit_distance,False,auto_mapping
+Job title,Student adviser,Student Advisor,0.9333,typo_edit_distance,False,auto_mapping
+Job title,Software Development Team Lead,Software Developer - Team Lead,0.9,typo_edit_distance,False,auto_mapping
+Job title,SEM Specialist,SEO Specialist,0.9286,typo_edit_distance,False,auto_mapping
+Job title,Lead Project Analyst,Lead Process Analyst,0.85,typo_edit_distance,False,auto_mapping
+Job title,Director Design,Design Director,0.98,token_reorder,False,auto_mapping
+Job title,Group Marketing Manager,Growth Marketing Manager,0.875,typo_edit_distance,False,auto_mapping
+Job title,Associate Dorector,Associate Director,0.9444,typo_edit_distance,False,auto_mapping
+Job title,Field Geologist,Field Ecologist,0.8667,typo_edit_distance,False,auto_mapping
+Job title,Executive Producer,Co-Executive Producer,0.8571,typo_edit_distance,False,auto_mapping
+Job title,Security engineer ii,Security Engineer,0.85,typo_edit_distance,False,auto_mapping
+Job title,Lead Editor,Lead Auditor,0.8333,typo_edit_distance,False,auto_mapping
+Job title,Assistant Professor of Biology,Assistant Professor (Biology),0.9,typo_edit_distance,False,auto_mapping
+Job title,Manager media relations,Media Relations Manager,0.98,token_reorder,False,auto_mapping
+Job title,Legal director,Director - Legal,0.98,token_reorder,False,auto_mapping
+Job title,Customer services coordinator,Customer Service Coordinator,0.9655,typo_edit_distance,False,auto_mapping
+Job title,Senior IT analyst,Senior GIS Analyst,0.8889,typo_edit_distance,False,auto_mapping
+Job title,Senior IT Analyst,Senior GIS Analyst,0.8889,typo_edit_distance,False,auto_mapping
+Job title,Senior Software Designer,junior software designer,0.9167,typo_edit_distance,False,auto_mapping
+Job title,Narrative Designer,Creative Designer,0.8333,typo_edit_distance,False,auto_mapping
+Job title,Elementary ESL teacher,Elementary Art Teacher,0.8636,typo_edit_distance,False,auto_mapping
+Job title,Technical Support Rep,Sr Technical Support Rep,0.875,typo_edit_distance,False,auto_mapping
+Job title,IT Technology Specialist,Technology Specialist,0.875,typo_edit_distance,False,auto_mapping
+Job title,Devlopment Manager,Development Manager,0.9474,typo_edit_distance,False,auto_mapping
+Job title,HR Diversity Manager,Diversity Manager,0.85,typo_edit_distance,False,auto_mapping
+Job title,Grants Administration,Grants Administrator,0.9048,typo_edit_distance,False,auto_mapping
+Job title,Principal Web Developer,Principal SQL Developer,0.8696,typo_edit_distance,False,auto_mapping
+Job title,Clinical Director,Clinic Director,0.8824,typo_edit_distance,False,auto_mapping
+Job title,Engineering Mamager,Engineering Manager,0.9474,typo_edit_distance,False,auto_mapping
+Job title,Libraran,Librarian,0.8889,typo_edit_distance,False,auto_mapping
+Job title,network engingeer,Network Engineer,0.9412,typo_edit_distance,False,auto_mapping
+Job title,Sr principal engineer,Principal Engineer,0.8571,typo_edit_distance,False,auto_mapping
+Job title,Sr. Principal Engineer,Principal Engineer,0.8571,typo_edit_distance,False,auto_mapping
+Job title,Application Support Specialist II,Application Support Specialist,0.9091,typo_edit_distance,False,auto_mapping
+Job title,Senior Risk Analyst,Senior GIS Analyst,0.8947,typo_edit_distance,False,auto_mapping
+Job title,Strategic planning,Strategic Planner,0.8333,typo_edit_distance,False,auto_mapping
+Job title,Maangement Consultant,Management consultant,0.9524,typo_edit_distance,False,auto_mapping
+Job title,IT Service Delivery Manager,Service Delivery Manager,0.8889,typo_edit_distance,False,auto_mapping
+Job title,Technical writing manager,Manager (Technical Writing),0.98,token_reorder,False,auto_mapping
+Job title,Administration Director,Administrative Director,0.913,typo_edit_distance,False,auto_mapping
+Job title,Sr Software Engineering Manager,Software Engineering Manager,0.9032,typo_edit_distance,False,auto_mapping
+Job title,Software Engineer senior principal,Senior Principal Software Engineer,0.98,token_reorder,False,auto_mapping
+Job title,Senior brand writer,Senior Brand Editor,0.8421,typo_edit_distance,False,auto_mapping
+Job title,Supervisory IT Specialist,Supervisor (HR specialist),0.88,typo_edit_distance,False,auto_mapping
+Job title,Biostatistician I,Biostatistician,0.8824,typo_edit_distance,False,auto_mapping
+Job title,Systems Engineer I,Systems Engineer,0.8889,typo_edit_distance,False,auto_mapping
+Job title,Revenue Specialist,Events Specialist,0.8333,typo_edit_distance,False,auto_mapping
+Job title,Scheduling Officsd,Scheduling Officer,0.8889,typo_edit_distance,False,auto_mapping
+Job title,Sales Leader,Sales Lead,0.8333,typo_edit_distance,False,auto_mapping
+Job title,Lead Administrator,Lease Administrator,0.8947,typo_edit_distance,False,auto_mapping
+Job title,Contracting manager,Contracts Manager,0.8421,typo_edit_distance,False,auto_mapping
+Job title,Vice President Engineering,Vice President of Engineering,0.8966,typo_edit_distance,False,auto_mapping
+Job title,Sr Support Engineer,Support Engineer,0.8421,typo_edit_distance,False,auto_mapping
+Job title,Sr Manager of Business Development,Manager of Business Development,0.9118,typo_edit_distance,False,auto_mapping
+Job title,Development Engineer II,Development Engineer,0.8696,typo_edit_distance,False,auto_mapping
+Job title,Sr. Technical account manager,Technical Account Manager,0.8929,typo_edit_distance,False,auto_mapping
+Job title,Senior Front-End Engineer,Senior Frontend Engineer,0.96,typo_edit_distance,False,auto_mapping
+Job title,Digital pr director,Digital Director,0.8421,typo_edit_distance,False,auto_mapping
+Job title,Arts Director,Art Director,0.9231,typo_edit_distance,False,auto_mapping
+Job title,Senior Staff Writer,Junior Staff Writer,0.8947,typo_edit_distance,False,auto_mapping
+Job title,Junior Digital Marketing Manager,Senior Digital Marketing Manager,0.9375,typo_edit_distance,False,auto_mapping
+Job title,Senior Contract Manager,Senior Content Manager,0.8696,typo_edit_distance,False,auto_mapping
+Job title,Systems Admininistrator,Systems Administrator,0.913,typo_edit_distance,False,auto_mapping
+Job title,Environmental health specialist II,Environmental Health Specialist,0.9118,typo_edit_distance,False,auto_mapping
+Job title,Project Developer,Product Developer,0.8824,typo_edit_distance,False,auto_mapping
+Job title,Junior Business Analyst,Senior Business Analyst,0.913,typo_edit_distance,False,auto_mapping
+Job title,Senior technical product manager,Senior Product Manager - Technical,0.98,token_reorder,False,auto_mapping
+Job title,Wsib specialist,Web Specialist,0.8667,typo_edit_distance,False,auto_mapping
+Job title,account assistant,Accounting Assistant,0.85,typo_edit_distance,False,auto_mapping
+Job title,IT Operations Manager,Operations Manager,0.8571,typo_edit_distance,False,auto_mapping
+Job title,Regulatory Affairs Specialist II,Regulatory Affairs Specialist,0.9062,typo_edit_distance,False,auto_mapping
+Job title,Manager - Analytics,Analytics Manager,0.98,token_reorder,False,auto_mapping
+Job title,HR Compliance Manager,Compliance Manager,0.8571,typo_edit_distance,False,auto_mapping
+Job title,Associate Architect,Associate Archivist,0.8421,typo_edit_distance,False,auto_mapping
+Job title,Research Administration,Research Administrator,0.913,typo_edit_distance,False,auto_mapping
+Job title,Medical Secretary II,Medical secretary,0.85,typo_edit_distance,False,auto_mapping
+Job title,Metadata Specialist II,Metadata Specialist,0.8636,typo_edit_distance,False,auto_mapping
+Job title,Research Assistant I,Research Assistant,0.9,typo_edit_distance,False,auto_mapping
+Job title,Principle Chemist,Principal Chemist,0.8824,typo_edit_distance,False,auto_mapping
+Job title,Career Adviser,Career Advisor,0.9286,typo_edit_distance,False,auto_mapping
+Job title,Editor-Technical Writer,Senior Technical Writer,0.8696,typo_edit_distance,False,auto_mapping
+Job title,Editor/Technical writer,Senior Technical Writer,0.8696,typo_edit_distance,False,auto_mapping
+Job title,Municipal Engineer,Principal Engineer,0.8333,typo_edit_distance,False,auto_mapping
+Job title,Career Navigator,Care Navigator,0.875,typo_edit_distance,False,auto_mapping
+Job title,Librarian- Cataloging,Cataloging Librarian,0.98,token_reorder,False,auto_mapping
+Job title,IT Compliance Analyst,Compliance Analyst,0.8571,typo_edit_distance,False,auto_mapping
+Job title,Manager Financial Reporting,Financial Reporting Manager,0.98,token_reorder,False,auto_mapping
+Job title,BIM Manager,Bid Manager,0.9091,typo_edit_distance,False,auto_mapping
+Job title,ICT Project Manager,IT Project Manager,0.9474,typo_edit_distance,False,auto_mapping
+Job title,RN Patient care coordinator,Patient Care Coordinator,0.8889,typo_edit_distance,False,auto_mapping
+Job title,DOD Analyst,Bond Analyst,0.8333,typo_edit_distance,False,auto_mapping
+Job title,Senior QC analyst,Senior GIS Analyst,0.8333,typo_edit_distance,False,auto_mapping
+Job title,Manager People Operations,People Operations Manager,0.98,token_reorder,False,auto_mapping
+Job title,Program Specialist IV,Program Specialist III,0.9091,typo_edit_distance,False,auto_mapping
+Job title,International Programs Manager,International program manager,0.9667,typo_edit_distance,False,auto_mapping
+Job title,Environmental Scientist II,Environmental Scientist,0.8846,typo_edit_distance,False,auto_mapping
+Job title,E-learning Specialist,Learning Specialist,0.9048,typo_edit_distance,False,auto_mapping
+Job title,Import Operations Specialist,Support Operations Specialist,0.8966,typo_edit_distance,False,auto_mapping
+Job title,Regional Safety Manager,Regional Sales Manager,0.8696,typo_edit_distance,False,auto_mapping
+Job title,VP assistant general counsel,Assistant General Counsel,0.8929,typo_edit_distance,False,auto_mapping
+Job title,Solution Engineer,Solutions Engineer,0.9444,typo_edit_distance,False,auto_mapping
+Job title,construction coordinator,Conservation Coordinator,0.875,typo_edit_distance,False,auto_mapping
+Job title,Clerical assistant,Medical assistant,0.8333,typo_edit_distance,False,auto_mapping
+Job title,Behavior Analyst,Behavior Analysis,0.8824,typo_edit_distance,False,auto_mapping
+Job title,Research IT specialist,Research Data Specialist,0.875,typo_edit_distance,False,auto_mapping
+Job title,Program Specialist Senior,Senior Program Specialist,0.98,token_reorder,False,auto_mapping
+Job title,Applications Developer,Application Developer,0.9545,typo_edit_distance,False,auto_mapping
+Job title,Sr. Human Resources Generalist,Sr. Human Resources Generalisr,0.9655,typo_edit_distance,False,auto_mapping
+Job title,Administrative Assistant/HR,Administrative Assistant,0.8889,typo_edit_distance,False,auto_mapping
+Job title,Administrative Assistant - HR,Administrative Assistant,0.8889,typo_edit_distance,False,auto_mapping
+Job title,Office Managet,Office Manager,0.9286,typo_edit_distance,False,auto_mapping
+Job title,Website coordinator,Rebate Coordinator,0.8421,typo_edit_distance,False,auto_mapping
+Job title,Policy Adviser,Policy Advisor,0.9286,typo_edit_distance,False,auto_mapping
+Job title,Director of Resource Services,Director of Research Services,0.8966,typo_edit_distance,False,auto_mapping
+Job title,Research and Development Engineer I,Research and Development Engineer,0.9429,typo_edit_distance,False,auto_mapping
+Job title,Customer Success Manger,Customer Success Manager,0.9583,typo_edit_distance,False,auto_mapping
+Job title,Admissions Specialist,Admission Specialist,0.9524,typo_edit_distance,False,auto_mapping
+Job title,Implementation Consultant II,Implementation Consultant,0.8929,typo_edit_distance,False,auto_mapping
+Job title,IT Portfolio manager,AVP portfolio manager,0.8571,typo_edit_distance,False,auto_mapping
+Job title,Counsellor,Counselor,0.9,typo_edit_distance,False,auto_mapping
+Job title,Communication Director,Communications Director,0.9565,typo_edit_distance,False,auto_mapping
+Job title,Customer Success Manager II,Customer Success Manager,0.8889,typo_edit_distance,False,auto_mapping
+Job title,Senior Demand Manager,Senior Brand Manager,0.8571,typo_edit_distance,False,auto_mapping
+Job title,Assistant City Attorney I,Assistant city attorney,0.92,typo_edit_distance,False,auto_mapping
+Job title,Client Services Associate,Client Service Associate,0.96,typo_edit_distance,False,auto_mapping
+Job title,It business consultant,Business Consultant,0.8636,typo_edit_distance,False,auto_mapping
+Job title,Application Developer Senior,Senior Application Developer,0.98,token_reorder,False,auto_mapping
+Job title,Medicaid Coordinator,Media coordinator,0.85,typo_edit_distance,False,auto_mapping
+Job title,Pharmacist manager,Pharmacy Manager,0.8333,typo_edit_distance,False,auto_mapping
+Job title,Pharmacist Manager,Pharmacy Manager,0.8333,typo_edit_distance,False,auto_mapping
+Job title,Quality Assurance Specialist II,Quality Assurance Specialist,0.9032,typo_edit_distance,False,auto_mapping
+Job title,Repository Manager,Depositary Manager,0.8889,typo_edit_distance,False,auto_mapping
+Job title,Associate (Consulting),Associate Consultant,0.9,typo_edit_distance,False,auto_mapping
+Job title,Digital Marketing QA Analyst,Digital Marketing Analyst,0.8929,typo_edit_distance,False,auto_mapping
+Job title,Copywritier,Copywriter,0.9091,typo_edit_distance,False,auto_mapping
+Job title,Attorney Recruitment Coordinator,Attorney recruiting coordinator,0.9062,typo_edit_distance,False,auto_mapping
+Job title,Sr. Infrastructure Engineer,Infrastructure Engineer,0.8846,typo_edit_distance,False,auto_mapping
+Job title,File coordinator,Office Coordinator,0.8333,typo_edit_distance,False,auto_mapping
+Job title,Correction officer,Collections Officer,0.8421,typo_edit_distance,False,auto_mapping
+Job title,Finance manger,Finance Manager,0.9333,typo_edit_distance,False,auto_mapping
+Job title,Production Engineer II,Production Engineer,0.8636,typo_edit_distance,False,auto_mapping
+Job title,Account Receivable Specialist,Accounts Receivable Specialist,0.9667,typo_edit_distance,False,auto_mapping
+Job title,Marketing Content Specialist,Content Marketing Specialist,0.98,token_reorder,False,auto_mapping
+Job title,Project Manager III,Project Manager II,0.9474,typo_edit_distance,False,auto_mapping
+Job title,Contracts Officer,Contracting Officer,0.8421,typo_edit_distance,False,auto_mapping
+Job title,Customer service advocate,Customer Service Associate,0.8846,typo_edit_distance,False,auto_mapping
+Job title,help desk analyst,Helpdesk Analyst,0.9412,typo_edit_distance,False,auto_mapping
+Job title,Ticketing Manager,Marketing Manager,0.8235,typo_edit_distance,False,auto_mapping
+Job title,Admissions,Admission,0.9,typo_edit_distance,False,auto_mapping
+Job title,Product Architect,Project Architect,0.8824,typo_edit_distance,False,auto_mapping
+Job title,Projekt Manager,Project Manager,0.9333,typo_edit_distance,False,auto_mapping
+Job title,waiter,Writer,0.8333,typo_edit_distance,False,auto_mapping
+Job title,IT Category Manager,Category Manager,0.8421,typo_edit_distance,False,auto_mapping
+Job title,Associate Managing Editor,Associate Magazine Editor,0.88,typo_edit_distance,False,auto_mapping
+Job title,Social media and digital manager,Social & Digital Media Manager,0.98,token_reorder,False,auto_mapping
+Job title,Vice President of Human Resources,Vice President - Human Resources,0.9091,typo_edit_distance,False,auto_mapping
+Job title,senior wifi engineer,Senior Web Engineer,0.85,typo_edit_distance,False,auto_mapping
+Job title,Histotechnologist,Cytotechnologist,0.8235,typo_edit_distance,False,auto_mapping
+Job title,Supports Coordinator,Support Coordinator,0.95,typo_edit_distance,False,auto_mapping
+Job title,Control Management Specialist,Contract Management Specialist,0.9,typo_edit_distance,False,auto_mapping
+Job title,Senior Tech Lead,Senior Team Lead,0.875,typo_edit_distance,False,auto_mapping
+Job title,chief executive official,Chief Executive Officer,0.875,typo_edit_distance,False,auto_mapping
+Job title,Training and Development Coordinator,Learning and Development Coordinator,0.9167,typo_edit_distance,False,auto_mapping
+Job title,Propulsion engineer,Production Engineer,0.8421,typo_edit_distance,False,auto_mapping
+Job title,Project Management Associate I,Project Management Associate,0.9333,typo_edit_distance,False,auto_mapping
+Job title,Community Managet,Community Manager,0.9412,typo_edit_distance,False,auto_mapping
+Job title,Clubs manager,Club manager,0.9231,typo_edit_distance,False,auto_mapping
+Job title,Sr Corporate Recruiter,Corporate Recruiter,0.8636,typo_edit_distance,False,auto_mapping
+Job title,Sr. Corporate Recruiter,Corporate Recruiter,0.8636,typo_edit_distance,False,auto_mapping
+Job title,Operations Intern,Ooperations intern,0.9444,typo_edit_distance,False,auto_mapping
+Job title,DEI Program Manager,Sr. Program Manager,0.8421,typo_edit_distance,False,auto_mapping
+Job title,Research Technician I,Research Technician,0.9048,typo_edit_distance,False,auto_mapping
+Job title,Software Engineer Intern,Software Engineer in Test,0.88,typo_edit_distance,False,auto_mapping
+Job title,Regional operations manager,National operations manager,0.8889,typo_edit_distance,False,auto_mapping
+Job title,Product researcher,Prospect Researcher,0.8421,typo_edit_distance,False,auto_mapping
+Job title,Sr Marketing Manager,Marketing Manager,0.85,typo_edit_distance,False,auto_mapping
+Job title,Sr Marketing manager,Marketing Manager,0.85,typo_edit_distance,False,auto_mapping
+Job title,Sr. Marketing Manager,Marketing Manager,0.85,typo_edit_distance,False,auto_mapping
+Job title,Assoicate Library Director,Associate Library Director,0.9615,typo_edit_distance,False,auto_mapping
+Job title,Sr. Sales Compensation Analyst,Sales compensation analyst,0.8966,typo_edit_distance,False,auto_mapping
+Job title,Leasing Administrator,Lease Administrator,0.8571,typo_edit_distance,False,auto_mapping
+Job title,Senior IT Program Manager,Senior Program Manager,0.88,typo_edit_distance,False,auto_mapping
+Job title,Medical director,Media Director,0.875,typo_edit_distance,False,auto_mapping
+Job title,Medical Director,Media Director,0.875,typo_edit_distance,False,auto_mapping
+Job title,Financial Reporting Associate,Associate - Financial Reporting,0.98,token_reorder,False,auto_mapping
+Job title,Copy Writer,Copywriter,0.9091,typo_edit_distance,False,auto_mapping
+Job title,Sales Administration,Sales Administrator,0.9,typo_edit_distance,False,auto_mapping
+Job title,EHR Business Analyst,Lead Business Analyst,0.8571,typo_edit_distance,False,auto_mapping
+Job title,Sr Portfolio Analyst,Portfolio Analyst,0.85,typo_edit_distance,False,auto_mapping
+Job title,It security consultant,Security Consultant,0.8636,typo_edit_distance,False,auto_mapping
+Job title,IT Security consultant,Security Consultant,0.8636,typo_edit_distance,False,auto_mapping
+Job title,Financial Analyst Senior,Senior Financial Analyst,0.98,token_reorder,False,auto_mapping
+Job title,financial analyst senior,Senior Financial Analyst,0.98,token_reorder,False,auto_mapping
+Job title,Senior Copyeditor,Senior Copywriter,0.8235,typo_edit_distance,False,auto_mapping
+Job title,Junior Analyst,Senior Analyst,0.8571,typo_edit_distance,False,auto_mapping
+Job title,junior analyst,Senior Analyst,0.8571,typo_edit_distance,False,auto_mapping
+Job title,Technical Support Specialist II,Technical Support Specialist,0.9032,typo_edit_distance,False,auto_mapping
+Job title,Senior Fullstack Engineer,senior full-stack engineer,0.9615,typo_edit_distance,False,auto_mapping
+Job title,NOC Engineer,Mac Engineer,0.8333,typo_edit_distance,False,auto_mapping
+Job title,Full Stack Software Engineer II,Full Stack Software Engineer,0.9032,typo_edit_distance,False,auto_mapping
+Job title,Post-Doctoral researcher,Postdoctoral Researcher,0.9583,typo_edit_distance,False,auto_mapping
+Job title,Mechanical engineer I,Mechanical Engineer III,0.913,typo_edit_distance,False,auto_mapping
+Job title,Software Testing Engineer,Software Test Engineer,0.88,typo_edit_distance,False,auto_mapping
+Job title,Print Production Assistant,Post Production Assistant,0.8846,typo_edit_distance,False,auto_mapping
+Job title,Lead Instructional Desinger,Lead Instructional Designer,0.963,typo_edit_distance,False,auto_mapping
+Job title,Senior SQL Developer,Senior Web Developer,0.85,typo_edit_distance,False,auto_mapping
+Job title,Clinical Lab Scientist II,Clinical Lab Scientist,0.88,typo_edit_distance,False,auto_mapping
+Job title,IT Security Manager,Security Manager,0.8421,typo_edit_distance,False,auto_mapping
+Job title,Assistant staff,Staff Assistant,0.98,token_reorder,False,auto_mapping
+Job title,Associate Director Development,Associate Development Director,0.98,token_reorder,False,auto_mapping
+Job title,Director Media,Media Director,0.98,token_reorder,False,auto_mapping
+Job title,Sr. Operations Engineer,Operations Engineer,0.8636,typo_edit_distance,False,auto_mapping
+Job title,Data Analytics Consultant,Consultant- Data Analytics,0.98,token_reorder,False,auto_mapping
+Job title,Web applications developer,Web Application Developer,0.9615,typo_edit_distance,False,auto_mapping
+Job title,Assistant to Library Director,Assistant Library Director,0.8966,typo_edit_distance,False,auto_mapping
+Job title,Sr Software Architect,Software Architect,0.8571,typo_edit_distance,False,auto_mapping
+Job title,Deputy District Attorney IV,Deputy District Attorney,0.8889,typo_edit_distance,False,auto_mapping
+Job title,Office Manger,Office Manager,0.9286,typo_edit_distance,False,auto_mapping
+Job title,Account Payable Specialist,Accounts Payable Specialist,0.963,typo_edit_distance,False,auto_mapping
+Job title,Senior Manager Quality Assurance,Senior manager of quality assurance,0.9143,typo_edit_distance,False,auto_mapping
+Job title,CAD designer,Lead Designer,0.8462,typo_edit_distance,False,auto_mapping
+Job title,Assistant auditor,Assistant Editor,0.8824,typo_edit_distance,False,auto_mapping
+Job title,Assistant Auditor,Assistant Editor,0.8824,typo_edit_distance,False,auto_mapping
+Job title,Teacher ELA,ELA Teacher,0.98,token_reorder,False,auto_mapping
+Job title,Licenses mental health counselor,Licensed Mental Health Counselor,0.9688,typo_edit_distance,False,auto_mapping
+Job title,Associate Consultand,Associate Consultant,0.95,typo_edit_distance,False,auto_mapping
+Job title,Digital Communications Officer,Digital communication officer,0.9667,typo_edit_distance,False,auto_mapping
+Job title,Sr Contracts Manager,Contracts Manager,0.85,typo_edit_distance,False,auto_mapping
+Job title,Senior Analyst Programmer,Programmer Analyst senior,0.98,token_reorder,False,auto_mapping
+Job title,Web Coordinator,Lab Coordinator,0.8667,typo_edit_distance,False,auto_mapping
+Job title,OSP Engineer II,MSP Engineer II,0.9333,typo_edit_distance,False,auto_mapping
+Job title,Police Officer,Policy Officer,0.9286,typo_edit_distance,False,auto_mapping
+Job title,Communications Manager I,Communications Manager,0.9167,typo_edit_distance,False,auto_mapping
+Job title,Business Intelligence Analyst II,Business Intelligence Analyst,0.9062,typo_edit_distance,False,auto_mapping
+Job title,Operations Managet,Operations Manager,0.9444,typo_edit_distance,False,auto_mapping
+Job title,Pipeline Operations,Airline Operations,0.8421,typo_edit_distance,False,auto_mapping
+Job title,Zookeeper,Bookkeeper,0.8,typo_edit_distance,False,auto_mapping
+Job title,Clerical Supervisor,Clinical Supervisor,0.8947,typo_edit_distance,False,auto_mapping
+Job title,Jr Frontend Engineer,Frontend Engineer,0.85,typo_edit_distance,False,auto_mapping
+Job title,Sr. Programmer Analyst,Programmer Analyst,0.8571,typo_edit_distance,False,auto_mapping
+Job title,Election Technology Manager,Education Technology Manager,0.8929,typo_edit_distance,False,auto_mapping
+Job title,Field Services Technician,Field Service Technician,0.96,typo_edit_distance,False,auto_mapping
+Job title,Trustee Officer,Trust Officer,0.8667,typo_edit_distance,False,auto_mapping
+Job title,Sr. Network Engineer,Network Engineer,0.8421,typo_edit_distance,False,auto_mapping
+Job title,Business Analyst I,Business Analyst,0.8889,typo_edit_distance,False,auto_mapping
+Job title,Digital Content Writer,Digital Content Editor,0.8636,typo_edit_distance,False,auto_mapping
+Job title,"Director, Business Development",Business Development Director,0.98,token_reorder,False,auto_mapping
+Job title,Director Business Development,Business Development Director,0.98,token_reorder,False,auto_mapping
+Job title,Filing manager,Billing Manager,0.8667,typo_edit_distance,False,auto_mapping
+Job title,Analyst programmer,Programmer Analyst,0.98,token_reorder,False,auto_mapping
+Job title,Frontend Designer,Content Designer,0.8235,typo_edit_distance,False,auto_mapping
+Job title,Technical Support Specialist I,Technical Support Specialist,0.9333,typo_edit_distance,False,auto_mapping
+Job title,Speech-Language Pathology Clinical Fellow,Speech-Language Pathologist Clinical Fellow,0.9302,typo_edit_distance,False,auto_mapping
+Job title,Solutions Analyst,Resolution Analyst,0.8333,typo_edit_distance,False,auto_mapping
+Job title,Customer service lead,Customer Service Rep,0.8571,typo_edit_distance,False,auto_mapping
+Job title,Optical Engineer II,Optical Engineer,0.8421,typo_edit_distance,False,auto_mapping
+Job title,Director of digital strategy,Director of Digital Strategies,0.9,typo_edit_distance,False,auto_mapping
+Job title,Event Marketing Manager,Events Marketing Manager,0.9583,typo_edit_distance,False,auto_mapping
+Job title,VP-Marketing Director,Marketing Director,0.8571,typo_edit_distance,False,auto_mapping
+Job title,Instructional Designer II,Instructional Designer,0.88,typo_edit_distance,False,auto_mapping
+Job title,Sr Mechanical Engineer,Mechanical Engineer,0.8636,typo_edit_distance,False,auto_mapping
+Job title,Sr mechanical engineer,Mechanical Engineer,0.8636,typo_edit_distance,False,auto_mapping
+Job title,Senior Communication Specialist,Senior Communications Specialist,0.9688,typo_edit_distance,False,auto_mapping
+Job title,OSP Engineer,DSP Engineer,0.9167,typo_edit_distance,False,auto_mapping
+Job title,Toxicologist I,Toxicologist,0.8571,typo_edit_distance,False,auto_mapping
+Job title,Se Implementation consultant,Implementation Consultant,0.8929,typo_edit_distance,False,auto_mapping
+Job title,Prospect Research,Prospect Researcher,0.8947,typo_edit_distance,False,auto_mapping
+Job title,Mechanical specialist,Technical specialist,0.9048,typo_edit_distance,False,auto_mapping
+Job title,Accounting and Finance Manager,Finance & Accounting Manager,0.98,token_reorder,False,auto_mapping
+Job title,Supervisory Librarian,Librarian (Supervisory),0.98,token_reorder,False,auto_mapping
+Job title,High School Band Teacher,High School Math Teacher,0.875,typo_edit_distance,False,auto_mapping
+Job title,HR supervisor,A. R supervisor,0.8571,typo_edit_distance,False,auto_mapping
+Job title,911 Dispatcher,911 Dispatch,0.8571,typo_edit_distance,False,auto_mapping
+Job title,Grants Coordinator B,Grants Coordinator,0.9,typo_edit_distance,False,auto_mapping
+Job title,Principal Software Enginner,Principal Software Engineer,0.963,typo_edit_distance,False,auto_mapping
+Job title,Senior User Experience (UX) Designer,Senior User Experience Designer,0.9118,typo_edit_distance,False,auto_mapping
+Job title,Internal audit,Internal Auditor,0.875,typo_edit_distance,False,auto_mapping
+Job title,Branch Library Manager,Library Branch Manager,0.98,token_reorder,False,auto_mapping
+Job title,Sales & Marketing Assistant,Marketing and Sales Assistant,0.98,token_reorder,False,auto_mapping
+Job title,Junior Technical Writer,Senior Technical Writer,0.913,typo_edit_distance,False,auto_mapping
+Job title,Part Handler,art handler,0.9167,typo_edit_distance,False,auto_mapping
+Job title,Medical Coordinator,Media coordinator,0.8947,typo_edit_distance,False,auto_mapping
+Job title,Content marketeer,Content Marketer,0.9412,typo_edit_distance,False,auto_mapping
+Job title,Services Sales Manager,Service Sales Manager,0.9545,typo_edit_distance,False,auto_mapping
+Job title,Director - Data Science,Director of Data Science,0.875,typo_edit_distance,False,auto_mapping
+Job title,Assistant Director-Residence Life,Assistant Director of Residence Life,0.9167,typo_edit_distance,False,auto_mapping
+Job title,Senior IT Administrator,Senior Administrator,0.8696,typo_edit_distance,False,auto_mapping
+Job title,Hardware Engineer I,Hardware Engineer,0.8947,typo_edit_distance,False,auto_mapping
+Job title,Frontend developer,Front end developer,0.9474,typo_edit_distance,False,auto_mapping
+Job title,Frontend Developer,Front end developer,0.9474,typo_edit_distance,False,auto_mapping
+Job title,Senior Manager events,Senior Events Manager,0.98,token_reorder,False,auto_mapping
+Job title,Document Controller,Document Control,0.8421,typo_edit_distance,False,auto_mapping
+Job title,Social Work,Social Worker,0.8462,typo_edit_distance,False,auto_mapping
+Job title,Outreach and Education Coordinator,Education and Outreach Coordinator,0.98,token_reorder,False,auto_mapping
+Job title,Events Officer,Event Officer,0.9286,typo_edit_distance,False,auto_mapping
+Job title,Senior Edotor,Senior Editor,0.9231,typo_edit_distance,False,auto_mapping
+Job title,Senior php-developer,Senior Web Developer,0.85,typo_edit_distance,False,auto_mapping
+Job title,Commodity Manager,Community Manager,0.8824,typo_edit_distance,False,auto_mapping
+Job title,Senior Technical Editor,Senior Technical Writer,0.8696,typo_edit_distance,False,auto_mapping
+Job title,Vendor compliance specialist,Senior Complisnce Specialist,0.8929,typo_edit_distance,False,auto_mapping
+Job title,Educational Technology Manager,Education Technology Manager,0.9333,typo_edit_distance,False,auto_mapping
+Job title,HR Business Analyst,Business Analyst,0.8421,typo_edit_distance,False,auto_mapping
+Job title,Sr Quality Supervisor,Quality Supervisor,0.8571,typo_edit_distance,False,auto_mapping
+Job title,Academic Advisor IV,Academic Advisor,0.8421,typo_edit_distance,False,auto_mapping
+Job title,Technical Writer Lead,Lead Technical Writer,0.98,token_reorder,False,auto_mapping
+Job title,Accounts Payable Lead,Accounts Payable Clerk,0.8636,typo_edit_distance,False,auto_mapping
+Job title,Original Programming Coordinator,Digital Programming Coordinator,0.9062,typo_edit_distance,False,auto_mapping
+Job title,Account Executive II,Account Executive,0.85,typo_edit_distance,False,auto_mapping
+Job title,Sr Research coordinator,Research Coordinator,0.8696,typo_edit_distance,False,auto_mapping
+Job title,Sr. Digital Marketing Manager,Digital Marketing Manager,0.8929,typo_edit_distance,False,auto_mapping
+Job title,Asisstant Professor,Assistant Professor,0.9474,typo_edit_distance,False,auto_mapping
+Job title,Case assistant,Care assistant,0.9286,typo_edit_distance,False,auto_mapping
+Job title,Department lead,Department Head,0.9333,typo_edit_distance,False,auto_mapping
+Job title,Crime Analyst,CRM Analyst,0.8462,typo_edit_distance,False,auto_mapping
+Job title,Assistant Bank Manager,Assistant Branch Manager,0.875,typo_edit_distance,False,auto_mapping
+Job title,Guest Services Manager,Guest Service Manager,0.9545,typo_edit_distance,False,auto_mapping
+Job title,Learning Coordinator,E-learning coordinator,0.9091,typo_edit_distance,False,auto_mapping
+Job title,Educational Program Coordinator,Education Program Coordinator,0.9355,typo_edit_distance,False,auto_mapping
+Job title,Sr. Director of Compliance,Director of Compliance,0.88,typo_edit_distance,False,auto_mapping
+Job title,Senior Lead Accountant,Senior Fund Accountant,0.8636,typo_edit_distance,False,auto_mapping
+Job title,R&D Scientist II,R&D Scientist,0.85,typo_edit_distance,False,auto_mapping
+Job title,Field Technician II,Field technician,0.8421,typo_edit_distance,False,auto_mapping
+Job title,Director of Enrollment,Director of Enablement,0.8636,typo_edit_distance,False,auto_mapping
+Job title,Sr. Information Security Officer,Information Security Officer,0.9032,typo_edit_distance,False,auto_mapping
+Job title,Training Consultant,Sr. Training Consultant,0.8636,typo_edit_distance,False,auto_mapping
+Job title,Import Manager,Export manager,0.8571,typo_edit_distance,False,auto_mapping
+Job title,Farm Manager,CRM Manager,0.8333,typo_edit_distance,False,auto_mapping
+Job title,RN - Nurse Supervisor,Nurse Supervisor,0.8421,typo_edit_distance,False,auto_mapping
+Job title,Product Team Lead,Production Team Lead,0.85,typo_edit_distance,False,auto_mapping
+Job title,Human Resouces Business Partner,Human Resources Business Partner,0.9688,typo_edit_distance,False,auto_mapping
+Job title,Software Engineer III (VP),Software Engineer III,0.875,typo_edit_distance,False,auto_mapping
+Job title,PMO Manager,SEO Manager,0.8182,typo_edit_distance,False,auto_mapping
+Job title,PMO manager,SEO Manager,0.8182,typo_edit_distance,False,auto_mapping
+Job title,Junior buyer,Senior Buyer,0.8333,typo_edit_distance,False,auto_mapping
+Job title,Patalegal,Paralegal,0.8889,typo_edit_distance,False,auto_mapping
+Job title,Helpdesk Manager,Help desk Manager,0.9412,typo_edit_distance,False,auto_mapping
+Job title,Senior Systems Administrator,Senior System Administrator,0.9643,typo_edit_distance,False,auto_mapping
+Job title,Senior Dat Scientist,Senior Data Scientist,0.9524,typo_edit_distance,False,auto_mapping
+Job title,Senior Training Specialist,Senior IT Training Specialist,0.8966,typo_edit_distance,False,auto_mapping
+Job title,Post Doc,Postdoc,0.875,typo_edit_distance,False,auto_mapping
+Job title,Post doc,Postdoc,0.875,typo_edit_distance,False,auto_mapping
+Job title,SeniorActuary,Senior Actuary,0.9286,typo_edit_distance,False,auto_mapping
+Job title,Financial analysts,Financial Analyst,0.9444,typo_edit_distance,False,auto_mapping
+Job title,departmental specialist,Department Specialist,0.913,typo_edit_distance,False,auto_mapping
+Job title,Director of Development & Marketing,Director of Marketing & Development,0.98,token_reorder,False,auto_mapping
+Job title,QA Engineering Lead,Engineering Lead,0.8421,typo_edit_distance,False,auto_mapping
+Job title,Mechanical Engineering,Mechanical Engineer III,0.8696,typo_edit_distance,False,auto_mapping
+Job title,UX research director,Research Director,0.85,typo_edit_distance,False,auto_mapping
+Job title,Recruitment Coordinator,Recruiting Coordinator,0.8696,typo_edit_distance,False,auto_mapping
+Job title,Search Coordinator,Research Coordinator,0.9,typo_edit_distance,False,auto_mapping
+Job title,Youth Programs Coordinator,Youth Program Coordinator,0.9615,typo_edit_distance,False,auto_mapping
+Job title,Systems Support Analyst,System Support Analyst,0.9565,typo_edit_distance,False,auto_mapping
+Job title,Senior BI Developer,Senior Web Developer,0.85,typo_edit_distance,False,auto_mapping
+Job title,Circulation Specialist,Formulation Specialist,0.8636,typo_edit_distance,False,auto_mapping
+Job title,Senior Academic Advisor II,Senior Academic Advisor,0.8846,typo_edit_distance,False,auto_mapping
+Job title,EHS analyst,GIS Analyst,0.8182,typo_edit_distance,False,auto_mapping
+Job title,Graphic Desinger,Graphic Designer,0.9375,typo_edit_distance,False,auto_mapping
+Job title,Archival assistant,Archives Assistant,0.8889,typo_edit_distance,False,auto_mapping
+Job title,Senior Associate - Audit,Audit Senior Associate,0.98,token_reorder,False,auto_mapping
+Job title,Full Professor,Professor (full),0.98,token_reorder,False,auto_mapping
+Job title,User Services Librarian,Teen Services Librarian,0.8696,typo_edit_distance,False,auto_mapping
+Job title,Director of Administration and Finance,Director of Finance and Administration,0.98,token_reorder,False,auto_mapping
+Job title,Document Specialist,Docket Specialist,0.8421,typo_edit_distance,False,auto_mapping
+Job title,Sr Engineering Manager,Engineering Manager,0.8636,typo_edit_distance,False,auto_mapping
+Job title,Engineering Associate II,Engineering Associate,0.875,typo_edit_distance,False,auto_mapping
+Job title,Sr Database Administrator,Database Administrator,0.88,typo_edit_distance,False,auto_mapping
+Job title,Branding Director,Planning Director,0.8235,typo_edit_distance,False,auto_mapping
+Job title,Principle Research Scientist,Principal Research Scientist,0.9286,typo_edit_distance,False,auto_mapping
+Job title,Application Engineer,Applications Engineer,0.9524,typo_edit_distance,False,auto_mapping
+Job title,Associate Scientist IV,Associate Scientist III,0.913,typo_edit_distance,False,auto_mapping
+Job title,Research Specialist Associate,Associate research specialist,0.98,token_reorder,False,auto_mapping
+Job title,Workshop Coordinator,Workflow Coordinator,0.85,typo_edit_distance,False,auto_mapping
+Job title,Principal IT consultant,Principal Consultant,0.8696,typo_edit_distance,False,auto_mapping
+Job title,Human Resource Business Partner,Human Resources Business Partner,0.9688,typo_edit_distance,False,auto_mapping
+Job title,Head of User Services,Head of Teen Services,0.8571,typo_edit_distance,False,auto_mapping
+Job title,Operations Leader,Operations Lead,0.8824,typo_edit_distance,False,auto_mapping
+Job title,Communications and Marketing Director,Marketing and Communications Director,0.98,token_reorder,False,auto_mapping
+Job title,Communications & Marketing Director,Marketing and Communications Director,0.98,token_reorder,False,auto_mapping
+Job title,Compliance Senior Analyst,Senior Compliance Analyst,0.98,token_reorder,False,auto_mapping
+Job title,Assistant county attorney,Assistant city attorney,0.88,typo_edit_distance,False,auto_mapping
+Job title,Unit Supervisor,IT Supervisor,0.8667,typo_edit_distance,False,auto_mapping
+Job title,IT project coordinator,Project Coordinator,0.8636,typo_edit_distance,False,auto_mapping
+Job title,Production Editor II,Production Editor,0.85,typo_edit_distance,False,auto_mapping
+Job title,Special Event Coordinator,Special Events Coordinator,0.9615,typo_edit_distance,False,auto_mapping
+Job title,Bar Director,Sr. Director,0.8333,typo_edit_distance,False,auto_mapping
+Job title,Test Consultant,Tech Consultant,0.8667,typo_edit_distance,False,auto_mapping
+Job title,Director of Academic Affairs,Director Academic Affairs,0.8929,typo_edit_distance,False,auto_mapping
+Job title,Senior Monitoring and Evaluation Advisor,Senior monitoring & evaluation adviser,0.975,typo_edit_distance,False,auto_mapping
+Job title,Adminitrative Assistant,Administrative Assistant,0.9583,typo_edit_distance,False,auto_mapping
+Job title,Vice President of Client Services,Vice President Client Services,0.9091,typo_edit_distance,False,auto_mapping
+Job title,Ecommerce Specialist,E-commerce Specialist,0.9524,typo_edit_distance,False,auto_mapping
+Job title,ECommerce specialist,E-commerce Specialist,0.9524,typo_edit_distance,False,auto_mapping
+Job title,Senior corporate councel,Senior Corporate Counsel,0.9583,typo_edit_distance,False,auto_mapping
+Job title,Analysts,Analyst,0.875,typo_edit_distance,False,auto_mapping
+Job title,CRM Administrator,Firm Administrator,0.8889,typo_edit_distance,False,auto_mapping
+Job title,HSE Manager,Case Manager,0.8333,typo_edit_distance,False,auto_mapping
+Job title,Frontend Software Engineer,Front End Software Engineer,0.963,typo_edit_distance,False,auto_mapping
+Job title,Sr. Controls Engineer,Controls Engineer,0.85,typo_edit_distance,False,auto_mapping
+Job title,Research Assisstant,Research Assistant,0.9474,typo_edit_distance,False,auto_mapping
+Job title,Senior Developer - Front End,Senior Front End Developer,0.98,token_reorder,False,auto_mapping
+Job title,Library Specialist II,Library Specialist,0.8571,typo_edit_distance,False,auto_mapping
+Job title,Grant Management Specialist,Grants Management Specialist,0.9643,typo_edit_distance,False,auto_mapping
+Job title,Senior Web Strategist,Senior SEO Strategist,0.9048,typo_edit_distance,False,auto_mapping
+Job title,Administrative Assistant I,Administrative Assistant,0.9231,typo_edit_distance,False,auto_mapping
+Job title,VP of Marketing,AVP of Marketing,0.9375,typo_edit_distance,False,auto_mapping
+Job title,Admin Assistant III,Admin Assistant II,0.9474,typo_edit_distance,False,auto_mapping
+Job title,Literary Assistant,Library Assistant,0.8889,typo_edit_distance,False,auto_mapping
+Job title,Senior Library Assistant,Senior Library Assisstant,0.96,typo_edit_distance,False,auto_mapping
+Job title,Operations Assistant I,Operations Assistant,0.9091,typo_edit_distance,False,auto_mapping
+Job title,Academic Advisor II,Academic Advisor,0.8421,typo_edit_distance,False,auto_mapping
+Job title,Senior Product Engineer,Senior Project Engineer,0.913,typo_edit_distance,False,auto_mapping
+Job title,Task Manager,Risk Manager,0.8333,typo_edit_distance,False,auto_mapping
+Job title,Strategic consultant,Strategy Consultant,0.9,typo_edit_distance,False,auto_mapping
+Job title,Senior Product Designer (UX),Senior Product Designer,0.8846,typo_edit_distance,False,auto_mapping
+Job title,Assistant District Attornry,Assistant District Attorney,0.963,typo_edit_distance,False,auto_mapping
+Job title,Tax Supervisor,Lab Supervisor,0.8571,typo_edit_distance,False,auto_mapping
+Job title,Program Leader,Program Lead,0.8571,typo_edit_distance,False,auto_mapping
+Job title,Sr Communications Specialist,Communications Specialist,0.8929,typo_edit_distance,False,auto_mapping
+Job title,Sr. Communications Specialist,Communications Specialist,0.8929,typo_edit_distance,False,auto_mapping
+Job title,Senior Consultant I,Senior Consultant,0.8947,typo_edit_distance,False,auto_mapping
+Job title,Assistant Curator,Assistant Curate,0.8824,typo_edit_distance,False,auto_mapping
+Job title,Accounts Executive,Account Executive,0.9444,typo_edit_distance,False,auto_mapping
+Job title,Gift Analyst,GIS Analyst,0.8333,typo_edit_distance,False,auto_mapping
+Job title,Field Support Specialist,Child Support Specialist,0.875,typo_edit_distance,False,auto_mapping
+Job title,Property Administrator,Project Administrator,0.8636,typo_edit_distance,False,auto_mapping
+Job title,Sr Employee Experience Specialist,Employee experience specialist,0.9091,typo_edit_distance,False,auto_mapping
+Job title,Tech Support,Support Tech,0.98,token_reorder,False,auto_mapping
+Job title,Programs Associate,Program Associate,0.9444,typo_edit_distance,False,auto_mapping
+Job title,Senior HR Manager,HR Senior Manager,0.98,token_reorder,False,auto_mapping
+Job title,Vice President of Marketing,Vice President Marketing,0.8889,typo_edit_distance,False,auto_mapping
+Job title,Senior Cataloguing Librarian,Senior Cataloging Librarian,0.9643,typo_edit_distance,False,auto_mapping
+Job title,Sr Software Test Engineer,Software Test Engineer,0.88,typo_edit_distance,False,auto_mapping
+Job title,Administrator (Director),Administrative Director,0.8696,typo_edit_distance,False,auto_mapping
+Job title,Sr Staff Software Engineer,Staff Software Engineer,0.8846,typo_edit_distance,False,auto_mapping
+Job title,Associate Director of Communications,Associate Director of Communication,0.9722,typo_edit_distance,False,auto_mapping
+Job title,Administrator IV,Administrator III,0.8824,typo_edit_distance,False,auto_mapping
+Job title,Sr. Development Coordinator,Development Coordinator,0.8846,typo_edit_distance,False,auto_mapping
+Job title,Accounting Specialist IV,Accounting Specialist,0.875,typo_edit_distance,False,auto_mapping
+Job title,Application Specialist II,Application Specialist,0.88,typo_edit_distance,False,auto_mapping
+Job title,Accounting Clerk I,Accounting Clerk,0.8889,typo_edit_distance,False,auto_mapping
+Job title,Senior EHS Analyst,Senior GIS Analyst,0.8889,typo_edit_distance,False,auto_mapping
+Job title,Teacher (Elementary School),Elementary School Teacher,0.98,token_reorder,False,auto_mapping
+Job title,"Teacher, elementary school",Elementary School Teacher,0.98,token_reorder,False,auto_mapping
+Job title,QAQC Coordinator,QA Coordinator,0.875,typo_edit_distance,False,auto_mapping
+Job title,senior education coordinator,Senior Donation Coordinator,0.8929,typo_edit_distance,False,auto_mapping
+Job title,Director of Senior Services,Director of Donor Services,0.8889,typo_edit_distance,False,auto_mapping
+Job title,Contest Marketing Specialist,Content Marketing Specialist,0.9643,typo_edit_distance,False,auto_mapping
+Job title,Broadcast Producer,Podcast Producer,0.8333,typo_edit_distance,False,auto_mapping
+Job title,Business Systems Analyst II,Business Systems Analyst III,0.9643,typo_edit_distance,False,auto_mapping
+Job title,Account Services Representative,Account Service Representative,0.9677,typo_edit_distance,False,auto_mapping
+Job title,Business Analust,Business Analyst,0.9375,typo_edit_distance,False,auto_mapping
+Job title,Grant Director,Grants Director,0.9333,typo_edit_distance,False,auto_mapping
+Job title,EDI Analyst,BI Analyst,0.8182,typo_edit_distance,False,auto_mapping
+Job title,Sr. Content Designer,Content Designer,0.8421,typo_edit_distance,False,auto_mapping
+Job title,Grant Coordinator,Event Coordinator,0.8235,typo_edit_distance,False,auto_mapping
+Job title,Grant coordinator,Event Coordinator,0.8235,typo_edit_distance,False,auto_mapping
+Job title,Office Administrator/Bookkeeper,Bookkeeper/Office Administrator,0.98,token_reorder,False,auto_mapping
+Job title,Controllers,Controller,0.9091,typo_edit_distance,False,auto_mapping
+Job title,Benefit Administrator,Benefits Administrator,0.9545,typo_edit_distance,False,auto_mapping
+Job title,Senior project editor,Senior Project Advisor,0.8636,typo_edit_distance,False,auto_mapping
+Job title,Cybersecurity Engineer,Cyber Security Engineer,0.9565,typo_edit_distance,False,auto_mapping
+Job title,Senior Accounting Director,Senior Account Director,0.8846,typo_edit_distance,False,auto_mapping
+Job title,Ecologist,Geologist,0.7778,typo_edit_distance,False,auto_mapping
+Job title,Bookkkeeper,Bookkeeper,0.9091,typo_edit_distance,False,auto_mapping
+Job title,Assistant Product Manager,Assistant Project Manager,0.92,typo_edit_distance,False,auto_mapping
+Job title,Sr. Technical Specialist,Technical specialist,0.8696,typo_edit_distance,False,auto_mapping
+Job title,Software Engineer (Front End),Front End Software Engineer,0.98,token_reorder,False,auto_mapping
+Job title,HR Benefits Analyst,Benefits Analyst,0.8421,typo_edit_distance,False,auto_mapping
+Job title,Laboratory Analyst III,Laboratory Analyst II,0.9545,typo_edit_distance,False,auto_mapping
+Job title,customer support specialist I,Customer Support Specialist,0.931,typo_edit_distance,False,auto_mapping
+Job title,Reporting Analyst II,Reporting Analyst,0.85,typo_edit_distance,False,auto_mapping
+Job title,Controls System Engineer,Control systems engineer,0.9167,typo_edit_distance,False,auto_mapping
+Job title,IT Program Director,Program Director,0.8421,typo_edit_distance,False,auto_mapping
+Job title,Sr. Director of Marketing,Director of Marketing,0.875,typo_edit_distance,False,auto_mapping
+Job title,Accounts Manager,Account Manager,0.9375,typo_edit_distance,False,auto_mapping
+Job title,Accounts manager,Account Manager,0.9375,typo_edit_distance,False,auto_mapping
+Job title,Sr. Document Control Specialist,Document Control Specialist,0.9,typo_edit_distance,False,auto_mapping
+Job title,Regional sales director,Director regional sales,0.98,token_reorder,False,auto_mapping
+Job title,Senior IT Software Developer,Senior Software Developer,0.8929,typo_edit_distance,False,auto_mapping
+Job title,Senior Medical Writer I,Senior Medical Writer,0.913,typo_edit_distance,False,auto_mapping
+Job title,Post Doctorate Researcher,Postdoctoral Researcher,0.88,typo_edit_distance,False,auto_mapping
+Job title,Senior Tax Manager,Senior Manager - Tax,0.98,token_reorder,False,auto_mapping
+Job title,Pre-School teacher,Preschool Teacher,0.9444,typo_edit_distance,False,auto_mapping
+Job title,Registered Behavioral Technician,Registered behavior technician,0.9375,typo_edit_distance,False,auto_mapping
+Job title,Senior System Engineer,Senior Systems Engineer,0.9565,typo_edit_distance,False,auto_mapping
+Job title,Senior UI developer,Senior Web Developer,0.85,typo_edit_distance,False,auto_mapping
+Job title,Statistical Programmer II,Statistical Programmer,0.88,typo_edit_distance,False,auto_mapping
+Job title,Financial associate,Finance Associate,0.8421,typo_edit_distance,False,auto_mapping
+Job title,Strategy Adviser,Strategic Advisor,0.8235,typo_edit_distance,False,auto_mapping
+Job title,Client Service Advocate,Client Service Associate,0.875,typo_edit_distance,False,auto_mapping
+Job title,Region Vice President,Senior Vice President,0.8571,typo_edit_distance,False,auto_mapping
+Job title,Solutions Specialist,Solution Specialist,0.95,typo_edit_distance,False,auto_mapping
+Job title,Junior Graphic Designer,Senior Graphic Designer,0.913,typo_edit_distance,False,auto_mapping
+Job title,Senior Project Specialist,Senior Product Specialist,0.92,typo_edit_distance,False,auto_mapping
+Job title,principle product marketing manager,Principal Product Marketing Manager,0.9429,typo_edit_distance,False,auto_mapping
+Job title,Land Analyst,Bond Analyst,0.8333,typo_edit_distance,False,auto_mapping
+Job title,Sr Analytic Consultant,Analytic Consultant,0.8636,typo_edit_distance,False,auto_mapping
+Job title,Network Managet,Network Manager,0.9333,typo_edit_distance,False,auto_mapping
+Job title,Sr. Environmental Manager,Environmental Manager,0.875,typo_edit_distance,False,auto_mapping
+Job title,Sr development Manager,Development Manager,0.8636,typo_edit_distance,False,auto_mapping
+Job title,IT Specialist I,IT Specialist,0.8667,typo_edit_distance,False,auto_mapping
+Job title,City Research Scientist II,City Research Scientist,0.8846,typo_edit_distance,False,auto_mapping
+Job title,Senior IRB Analyst,Senior GIS Analyst,0.8333,typo_edit_distance,False,auto_mapping
+Job title,Production Co-ordinator,Production Coordinator,0.9565,typo_edit_distance,False,auto_mapping
+Job title,Senior Device Engineer,Senior design engineer,0.8636,typo_edit_distance,False,auto_mapping
+Job title,Paralegal / Legal Assistant,Legal Assistant/Paralegal,0.98,token_reorder,False,auto_mapping
+Job title,Clinical Research Assistant II,Clinical Research Assistant,0.9,typo_edit_distance,False,auto_mapping
+Job title,RIM Manager,Bid Manager,0.8182,typo_edit_distance,False,auto_mapping
+Job title,IRB Specialist,IT Specialist,0.8571,typo_edit_distance,False,auto_mapping
+Job title,Utilities Engineer,Facilities Engineer,0.8421,typo_edit_distance,False,auto_mapping
+Job title,Senior Associate Attorney,Associate attorney (senior),0.98,token_reorder,False,auto_mapping
+Job title,HRIS Support Technician,IT Support Technician,0.8696,typo_edit_distance,False,auto_mapping
+Job title,Electrical Engineer I,Electrical Engineer,0.9048,typo_edit_distance,False,auto_mapping
+Job title,Software Engineer Team Lead,Software Engineering Team Lead,0.9,typo_edit_distance,False,auto_mapping
+Job title,Inside Sales Representative,Outside Sales Representative,0.8929,typo_edit_distance,False,auto_mapping
+Job title,UX Specialist,Tax Specialist,0.8571,typo_edit_distance,False,auto_mapping
+Job title,HR Project Associate,Project Associate,0.85,typo_edit_distance,False,auto_mapping
+Job title,Sr. Database Analyst,Database Analyst,0.8421,typo_edit_distance,False,auto_mapping
+Job title,Teacher 4th Grade,4th grade teacher,0.98,token_reorder,False,auto_mapping
+Job title,Sr. Project Coordinator,Project Coordinator,0.8636,typo_edit_distance,False,auto_mapping
+Job title,Realty Specialist,Quality Specialist,0.8333,typo_edit_distance,False,auto_mapping
+Job title,VP of Communications,VP of Communication,0.95,typo_edit_distance,False,auto_mapping
+Job title,Sr Executive Administrator,Executive Administrator,0.8846,typo_edit_distance,False,auto_mapping
+Job title,Political Analyst,Clinical analyst,0.8235,typo_edit_distance,False,auto_mapping
+Job title,Vice President of Programs,Vice President of Program,0.9615,typo_edit_distance,False,auto_mapping
+Job title,Human Resources Sr. Manager,Human Resources Manager,0.8846,typo_edit_distance,False,auto_mapping
+Job title,Sr. In house counsel,In-House Counsel,0.8421,typo_edit_distance,False,auto_mapping
+Job title,Investigator I,Investigator,0.8571,typo_edit_distance,False,auto_mapping
+Job title,Grants Accountant Sr.,Grants Accountant,0.85,typo_edit_distance,False,auto_mapping
+Job title,post doctoral fellow,Postdoctoral Fellow,0.95,typo_edit_distance,False,auto_mapping
+Job title,Post doctoral fellow,Postdoctoral Fellow,0.95,typo_edit_distance,False,auto_mapping
+Job title,Post-doctoral fellow,Postdoctoral Fellow,0.95,typo_edit_distance,False,auto_mapping
+Job title,Assistant Project Manafer,Assistant Project Manager,0.96,typo_edit_distance,False,auto_mapping
+Job title,Director of Prospect Development,Director of Product Development,0.9062,typo_edit_distance,False,auto_mapping
+Job title,Application Trainer Advanved,Application Trainer Advanced,0.9643,typo_edit_distance,False,auto_mapping
+Job title,Sr. eDiscovery Project Manager,eDiscovery Project Manager,0.8966,typo_edit_distance,False,auto_mapping
+Job title,Operatons Director,Operations Director,0.9474,typo_edit_distance,False,auto_mapping
+Job title,Media Assistant,Medical assistant,0.8824,typo_edit_distance,False,auto_mapping
+Job title,lawyer (Associate),Associate Lawyer,0.98,token_reorder,False,auto_mapping
+Job title,Associate Attorneu,Associate Attorney,0.9444,typo_edit_distance,False,auto_mapping
+Job title,Account Supervisor- PR,Account Supervisor,0.8571,typo_edit_distance,False,auto_mapping
+Job title,Civil Engineer II,Civil Engineer (EIT),0.8889,typo_edit_distance,False,auto_mapping
+Job title,Educational Support Professional,Education Support Professional,0.9375,typo_edit_distance,False,auto_mapping
+Job title,External communications specialist,Internal Communications Specialist,0.9412,typo_edit_distance,False,auto_mapping
+Job title,Business Analytics Manager,Business Analysis Manager,0.9231,typo_edit_distance,False,auto_mapping
+Job title,Financial specialist,Finance Specialist,0.85,typo_edit_distance,False,auto_mapping
+Job title,Financial Specialist,Finance Specialist,0.85,typo_edit_distance,False,auto_mapping
+Job title,Benefits Administror,Benefits Administrator,0.9091,typo_edit_distance,False,auto_mapping
+Job title,Supervisor Engineering,Engineering Supervisor,0.98,token_reorder,False,auto_mapping
+Job title,Archive Assistant,Archives Assistant,0.9444,typo_edit_distance,False,auto_mapping
+Job title,Writer and researcher,Researcher and Writer,0.98,token_reorder,False,auto_mapping
+Job title,Director Client Services,Client Services Director,0.98,token_reorder,False,auto_mapping
+Job title,Sr. Software Developer,Software Developer,0.8571,typo_edit_distance,False,auto_mapping
+Job title,Payroll & HR Coordinator,HR Coordinator & Payroll,0.98,token_reorder,False,auto_mapping
+Job title,Sr. Implementation manager,Implementation Manager,0.88,typo_edit_distance,False,auto_mapping
+Job title,Communities Manager,Community Manager,0.8421,typo_edit_distance,False,auto_mapping
+Job title,Se jot consultant,Senior Consultant,0.8235,typo_edit_distance,False,auto_mapping
+Job title,Senior Aditor,Senior Editor,0.9231,typo_edit_distance,False,auto_mapping
+Job title,Library Assistant II,Library Assistant III,0.9524,typo_edit_distance,False,auto_mapping
+Job title,Junior Consultant,Senior Consultant,0.8824,typo_edit_distance,False,auto_mapping
+Job title,Marketing Coordinator II,Marketing Coordinator,0.875,typo_edit_distance,False,auto_mapping
+Job title,Assistant Dir. of Admissions,Assistant Dean of Admissions,0.8929,typo_edit_distance,False,auto_mapping
+Job title,County Librarian,Community Librarian,0.8421,typo_edit_distance,False,auto_mapping
+Job title,Geriatrician,Pediatrician,0.8333,typo_edit_distance,False,auto_mapping
+Job title,Teacher elementary,Elementary Teacher,0.98,token_reorder,False,auto_mapping
+Job title,Operation research analyst,Operations Research Analyst,0.963,typo_edit_distance,False,auto_mapping
+Job title,Strategy Project Manager,Strategic Projects Manager,0.8846,typo_edit_distance,False,auto_mapping
+Job title,Associate Director of Marketing and Communications,Associate Director of Communications and Marketing,0.98,token_reorder,False,auto_mapping
+Job title,Senior IT Business Analyst,Senior Business Analyst,0.8846,typo_edit_distance,False,auto_mapping
+Job title,Communication Officer,Communications Officer,0.9545,typo_edit_distance,False,auto_mapping
+Job title,Duty Manager,Deputy Manager,0.8571,typo_edit_distance,False,auto_mapping
+Job title,Senior programmer analyst,Programmer Analyst senior,0.98,token_reorder,False,auto_mapping
+Job title,Officemanager,Office Manager,0.9286,typo_edit_distance,False,auto_mapping
+Job title,Resident doctor,Doctor- Resident,0.98,token_reorder,False,auto_mapping
+Job title,Data Analysis Manager,Data Analytics Manager,0.9091,typo_edit_distance,False,auto_mapping
+Job title,Estates Operations Manager,Sales Operations Manager,0.8846,typo_edit_distance,False,auto_mapping
+Job title,Business Anayst,Business Analyst,0.9375,typo_edit_distance,False,auto_mapping
+Job title,Quality Coordinator,Equity Coordinator,0.8421,typo_edit_distance,False,auto_mapping
+Job title,Appliance specialist,Compliance Specialist,0.8571,typo_edit_distance,False,auto_mapping
+Job title,Talent operations associate,Sales Operations Associate,0.8889,typo_edit_distance,False,auto_mapping
+Job title,Advosor,Advisor,0.8571,typo_edit_distance,False,auto_mapping
+Job title,Director of Enginneering,Director of Engineering,0.9583,typo_edit_distance,False,auto_mapping
+Job title,IT Business Intelligence Analyst,Business Intelligence Analyst,0.9062,typo_edit_distance,False,auto_mapping
+Job title,Senior Events Planner,Senior Event Planner,0.9524,typo_edit_distance,False,auto_mapping
+Job title,Occupational Therapy,Occupational Therapist,0.8636,typo_edit_distance,False,auto_mapping
+Job title,Quality and training manager,Manager - Training and Quality,0.98,token_reorder,False,auto_mapping
+Job title,"Director, Finance",Finance Director,0.98,token_reorder,False,auto_mapping
+Job title,Director Finance,Finance Director,0.98,token_reorder,False,auto_mapping
+Job title,Sr. Key Account Manager,Key Account Manager,0.8636,typo_edit_distance,False,auto_mapping
+Job title,Group Leader,Group Lead,0.8333,typo_edit_distance,False,auto_mapping
+Job title,Co-Director,SEO Director,0.8333,typo_edit_distance,False,auto_mapping
+Job title,Senior Biostatistcian,Senior Biostatistician,0.9545,typo_edit_distance,False,auto_mapping
+Job title,Director of Ticketing,Director of Marketing,0.8571,typo_edit_distance,False,auto_mapping
+Job title,Sr. Software QA Analyst,Software QA Analyst,0.8636,typo_edit_distance,False,auto_mapping
+Job title,Senor software engineer,Senior Software Engineer,0.9583,typo_edit_distance,False,auto_mapping
+Job title,QA Assistant Manager,Assistant Manager,0.85,typo_edit_distance,False,auto_mapping
+Job title,Director Accounting,Director of Accounting,0.8636,typo_edit_distance,False,auto_mapping
+Job title,Data Analyst III,Data Analyst II,0.9375,typo_edit_distance,False,auto_mapping
+Job title,Counsel (in house),In-House Counsel,0.98,token_reorder,False,auto_mapping
+Job title,Senior Policy Analist,Senior Policy Analyst,0.9524,typo_edit_distance,False,auto_mapping
+Job title,General Ledger Accountant,General Ledger Account,0.88,typo_edit_distance,False,auto_mapping
+Job title,Desktop Supporg,Desktop Support,0.9333,typo_edit_distance,False,auto_mapping
+Job title,Multi-Media Specialist,Multimedia Specialist,0.9545,typo_edit_distance,False,auto_mapping
+Job title,Senior Engineer A,Senior Engineer,0.8824,typo_edit_distance,False,auto_mapping
+Job title,Informationmanager,Information Manager,0.9474,typo_edit_distance,False,auto_mapping
+Job title,Study Coordinator,Studio Coordinator,0.8889,typo_edit_distance,False,auto_mapping
+Job title,Senior Product Manager - Digital,Senior Digital Product Manager,0.98,token_reorder,False,auto_mapping
+Job title,Seior Writer,Senior Writer,0.9231,typo_edit_distance,False,auto_mapping
+Job title,Principle Software Engineer,Principal Software Engineer,0.9259,typo_edit_distance,False,auto_mapping
+Job title,Cataloguer,Cataloger,0.9,typo_edit_distance,False,auto_mapping
+Job title,Senior Risk Manager,Junior Risk Manager,0.8947,typo_edit_distance,False,auto_mapping
+Job title,Senior Financial Editor,senior financial advisor,0.875,typo_edit_distance,False,auto_mapping
+Job title,Legal Administrator,Lease Administrator,0.8421,typo_edit_distance,False,auto_mapping
+Job title,Technical Designer,Mechanical Designer,0.8947,typo_edit_distance,False,auto_mapping
+Job title,Editorial Content Manager,Editorial Client Manager,0.88,typo_edit_distance,False,auto_mapping
+Job title,Sr. Outreach Specialist,Outreach Specialist,0.8636,typo_edit_distance,False,auto_mapping
+Job title,Training & development specialist,Learning and Development Specialist,0.9143,typo_edit_distance,False,auto_mapping
+Job title,Lead Counsel,Legal Counsel,0.8462,typo_edit_distance,False,auto_mapping
+Job title,Lead QA Engineer,Lead Data Engineer,0.8333,typo_edit_distance,False,auto_mapping
+Job title,Data curator,Data curation,0.8462,typo_edit_distance,False,auto_mapping
+Job title,School Psychology,School Psychologist,0.8421,typo_edit_distance,False,auto_mapping
+Job title,Enterprise Architect II,Enterprise Architect,0.8696,typo_edit_distance,False,auto_mapping
+Job title,BSA Manager,QA Manager,0.8182,typo_edit_distance,False,auto_mapping
+Job title,Senior Research Specialist,Research Specialist Senior,0.98,token_reorder,False,auto_mapping
+Job title,Accounting Director,Account Director,0.8421,typo_edit_distance,False,auto_mapping
+Job title,Software Developer I,Software Developer III,0.9091,typo_edit_distance,False,auto_mapping
+Job title,Director of Membership,Director of Leadership,0.8636,typo_edit_distance,False,auto_mapping
+Job title,Junior Application Developer,Senior Application Developer,0.9286,typo_edit_distance,False,auto_mapping
+Job title,Accounts Receivable/Accounts Payable,Accounts Payable/Accounts Receivable,0.98,token_reorder,False,auto_mapping
+Job title,Senior BSA Analyst,Senior Data Analyst,0.8421,typo_edit_distance,False,auto_mapping
+Job title,Deal Desk Analyst,Helpdesk Analyst,0.8235,typo_edit_distance,False,auto_mapping
+Job title,Research Technician II,Research Technician,0.8636,typo_edit_distance,False,auto_mapping
+Job title,Applications analyst,Application Analyst,0.95,typo_edit_distance,False,auto_mapping
+Job title,Search Analyst,Research Analyst,0.875,typo_edit_distance,False,auto_mapping
+Job title,Solution Analyst,Resolution Analyst,0.8889,typo_edit_distance,False,auto_mapping
+Job title,Senior Applications Engineer,Senior Application Engineer,0.9643,typo_edit_distance,False,auto_mapping
+Job title,Technical Consultant,IT Technical Consultant,0.8696,typo_edit_distance,False,auto_mapping
+Job title,Senior Administrative Officer,Senior Administration Officer,0.931,typo_edit_distance,False,auto_mapping
+Job title,Marketing Manaager,Marketing Manager,0.9444,typo_edit_distance,False,auto_mapping
+Job title,Banker Associate,Associate Banker,0.98,token_reorder,False,auto_mapping
+Job title,Junior Associate,Senior Associate,0.875,typo_edit_distance,False,auto_mapping
+Job title,Customer Experience (CX) Associate,Customer Experience Associate,0.9062,typo_edit_distance,False,auto_mapping
+Job title,Sr. Research Manager,Research Manager,0.8421,typo_edit_distance,False,auto_mapping
+Job title,sr electrical engineer,Electrical Engineer,0.8636,typo_edit_distance,False,auto_mapping
+Job title,Patron Services Associate,patient services associate,0.8846,typo_edit_distance,False,auto_mapping
+Job title,Senior Assurance Associate,Assurance Senior Associate,0.98,token_reorder,False,auto_mapping
+Job title,Bookleeper,Bookkeeper,0.9,typo_edit_distance,False,auto_mapping
+Job title,Cloud Systems Engineer,Lead Systems Engineer,0.8636,typo_edit_distance,False,auto_mapping
+Job title,Statistical Analyst II,Statistical Analyst,0.8636,typo_edit_distance,False,auto_mapping
+Job title,Senior Physicist,Senior Publicist,0.8125,typo_edit_distance,False,auto_mapping
+Job title,Import Coordinator,Support Coordinator,0.8421,typo_edit_distance,False,auto_mapping
+Job title,Budtender,Bartender,0.7778,typo_edit_distance,False,auto_mapping
+Job title,Business Controls Analyst,Business Control Analyst,0.96,typo_edit_distance,False,auto_mapping
+Job title,Compliance Speciaist,Compliance Specialist,0.9524,typo_edit_distance,False,auto_mapping
+Job title,Assistant SEO Manager,Assistant Store Manager,0.8696,typo_edit_distance,False,auto_mapping
+Job title,Senior subeditor,Senior sub-editor,0.9412,typo_edit_distance,False,auto_mapping
+Job title,Senior examiner (claims),Senior Claims Examiner,0.98,token_reorder,False,auto_mapping
+Job title,Commercial Banker,Commercial Manager,0.8333,typo_edit_distance,False,auto_mapping
+Job title,Communications Senior Manager,Senior Communications Manager,0.98,token_reorder,False,auto_mapping
+Job title,Director of a Program,Director of Programs,0.8571,typo_edit_distance,False,auto_mapping
+Job title,Research Scientist II,Research Scientist,0.8571,typo_edit_distance,False,auto_mapping
+Job title,AR Administrative Assistant,Administrative Assistant,0.8889,typo_edit_distance,False,auto_mapping
+Job title,Careers Adviser,Career Advisor,0.8667,typo_edit_distance,False,auto_mapping
+Job title,Office Manager / Bookkeeper,Bookkeeper/Office Manager,0.98,token_reorder,False,auto_mapping
+Job title,Centre Director,Center Director,0.9333,typo_edit_distance,False,auto_mapping
+Job title,File Clerk,E-File Clerk,0.8333,typo_edit_distance,False,auto_mapping
+Job title,Sr Account Executive,Account Executive,0.85,typo_edit_distance,False,auto_mapping
+Job title,Accountant III,Accountant II,0.9286,typo_edit_distance,False,auto_mapping
+Job title,Medical scientist,Biomedical Scientist,0.85,typo_edit_distance,False,auto_mapping
+Job title,SAP Support Specialist,Sales Support Specialist,0.875,typo_edit_distance,False,auto_mapping
+Job title,Sales Operatins Manager,Sales Operations Manager,0.9583,typo_edit_distance,False,auto_mapping
+Job title,Level 1 helpdesk,Helpdesk Level 1,0.98,token_reorder,False,auto_mapping
+Job title,Permit Specialist,Credit Specialist,0.8235,typo_edit_distance,False,auto_mapping
+Job title,Archives & Records Manager,Archivist and Records Manager,0.931,typo_edit_distance,False,auto_mapping
+Job title,assocaite,Associate,0.8889,typo_edit_distance,False,auto_mapping
+Job title,Sr Programming Manager,Programming Manager,0.8636,typo_edit_distance,False,auto_mapping
+Job title,Senior System Analyst,Senior Systems Analyst,0.9545,typo_edit_distance,False,auto_mapping
+Job title,Departmental Manager,Department Manager,0.9,typo_edit_distance,False,auto_mapping
+Job title,Executive Assistant III,Executive Assiatant II,0.913,typo_edit_distance,False,auto_mapping
+Job title,Innovation manager,Information Manager,0.8421,typo_edit_distance,False,auto_mapping
+Job title,medical assistent,Medical assistant,0.9412,typo_edit_distance,False,auto_mapping
+Job title,Bioinformaticist,Bioinformatician,0.875,typo_edit_distance,False,auto_mapping
+Job title,SLT Administrator,IT Administrator,0.8824,typo_edit_distance,False,auto_mapping
+Job title,Instructional Design,Instructional Designer,0.9091,typo_edit_distance,False,auto_mapping
+Job title,consultant engineer,Consulting Engineer,0.8947,typo_edit_distance,False,auto_mapping
+Job title,Training assistant,Planning Assistant,0.8333,typo_edit_distance,False,auto_mapping
+Job title,Emergency Management Planner II,Emergency Management Planner,0.9032,typo_edit_distance,False,auto_mapping
+Job title,Operations Support Specialist,Support Operations Specialist,0.98,token_reorder,False,auto_mapping
+Job title,Sr. Digital Designer,Digital Designer,0.8421,typo_edit_distance,False,auto_mapping
+Job title,President/CEO,CEO/President,0.98,token_reorder,False,auto_mapping
+Job title,Teacher Assistant,Teaching Assistant,0.8333,typo_edit_distance,False,auto_mapping
+Job title,Projects Officer,Project Officer,0.9375,typo_edit_distance,False,auto_mapping
+Job title,Comminications specialist,Communications Specialist,0.96,typo_edit_distance,False,auto_mapping
+Job title,Senior HR Coordinator,Senior Coordinator,0.8571,typo_edit_distance,False,auto_mapping
+Job title,Business Analyst (Operations),Business operations analyst,0.98,token_reorder,False,auto_mapping
+Job title,Physicist,Physician,0.7778,typo_edit_distance,False,auto_mapping
+Job title,Associate Director of Analytics,Associate Director Analytics,0.9032,typo_edit_distance,False,auto_mapping
+Job title,ILS Specialist,GIS Specialist,0.8571,typo_edit_distance,False,auto_mapping
+Job title,Elearning designer,Learning Designer,0.9444,typo_edit_distance,False,auto_mapping
+Job title,Deparement Manager,Department Manager,0.9444,typo_edit_distance,False,auto_mapping
+Job title,Manager (Fundraising),Fundraising Manager,0.98,token_reorder,False,auto_mapping
+Job title,PA to CEO/Office Manager,Office Manager/PA to CEO,0.98,token_reorder,False,auto_mapping
+Job title,Senior ecologist,Senior Biologist,0.875,typo_edit_distance,False,auto_mapping
+Job title,Communication Associate,Communications Associate,0.9583,typo_edit_distance,False,auto_mapping
+Job title,Sr. Compliance Analyst,Compliance Analyst,0.8571,typo_edit_distance,False,auto_mapping
+Job title,Executive Assistant II,Executive Assiatant II,0.9545,typo_edit_distance,False,auto_mapping
+Job title,Chief Programs Officer,Chief Program Officer,0.9545,typo_edit_distance,False,auto_mapping
+Job title,Engineering Manager I,Engineering Manager,0.9048,typo_edit_distance,False,auto_mapping
+Job title,Section Relationship Manager,Senior Relationship Manager,0.8929,typo_edit_distance,False,auto_mapping
+Job title,rofessor,Professor,0.8889,typo_edit_distance,False,auto_mapping
+Job title,Physical Therapy,Physical Therapist,0.8333,typo_edit_distance,False,auto_mapping
+Job title,Data Scientist III,Data Scientist II,0.9444,typo_edit_distance,False,auto_mapping
+Job title,Academic Advisor I,Academic Advisor,0.8889,typo_edit_distance,False,auto_mapping
+Job title,Head data scientist,Lead Data Scientist,0.9474,typo_edit_distance,False,auto_mapping
+Job title,Sr Salesforce Administrator,Salesforce Administrator,0.8889,typo_edit_distance,False,auto_mapping
+Job title,Technical Program Manager II,Technical Program Manager,0.8929,typo_edit_distance,False,auto_mapping
+Job title,Paralegal / Legal Secretary,Legal Secretary/Paralegal,0.98,token_reorder,False,auto_mapping
+Job title,Corporate Manager,Corporate Banker,0.8235,typo_edit_distance,False,auto_mapping
+Job title,Product Scientist,Project Scientist,0.8824,typo_edit_distance,False,auto_mapping
+Job title,Software Test Lead,Software Team Lead,0.8889,typo_edit_distance,False,auto_mapping
+Job title,Marketing assisstant,Marketing Assistant,0.95,typo_edit_distance,False,auto_mapping
+Job title,eSales Representative,Sales Representative,0.9524,typo_edit_distance,False,auto_mapping
+Job title,Chemical Technician II,Chemical Technician,0.8636,typo_edit_distance,False,auto_mapping
+Job title,Sr. Contracts Specialist,Contracts Specialist,0.8696,typo_edit_distance,False,auto_mapping
+Job title,Graduate Student TA,Graduate Student,0.8421,typo_edit_distance,False,auto_mapping
+Job title,IT Technical Support Analyst,Technical Support Analyst,0.8929,typo_edit_distance,False,auto_mapping
+Job title,Quality data analyst,Data Quality Analyst,0.98,token_reorder,False,auto_mapping
+Job title,Medical Executive,Media executive,0.8824,typo_edit_distance,False,auto_mapping
+Job title,LecturerF,Lecturer,0.8889,typo_edit_distance,False,auto_mapping
+Job title,Senior Production Designer,Senior Product Designer,0.8846,typo_edit_distance,False,auto_mapping
+Job title,Sr. Business Manager,Business Manager,0.8421,typo_edit_distance,False,auto_mapping
+Job title,Vocational Counselor,Vocational Counsellor,0.9524,typo_edit_distance,False,auto_mapping
+Job title,Director of Partnerships,Director New Partnerships,0.88,typo_edit_distance,False,auto_mapping
+Job title,Seniors software developer,Senior Software Developer,0.9615,typo_edit_distance,False,auto_mapping
+Job title,Sr. Project Administrator,Project Administrator,0.875,typo_edit_distance,False,auto_mapping
+Job title,ux research,UX Researcher,0.8462,typo_edit_distance,False,auto_mapping
+Job title,Special Project Coordinator,Special Projects Coordinator,0.9643,typo_edit_distance,False,auto_mapping
+Job title,IT Help Desk Manager,Help desk Manager,0.85,typo_edit_distance,False,auto_mapping
+Job title,Scanning Coordinator,Training Coordinator,0.85,typo_edit_distance,False,auto_mapping
+Job title,Branch Managwr,Branch Manager,0.9286,typo_edit_distance,False,auto_mapping
+Job title,Lead Product Manager,Lead Project Manager,0.9,typo_edit_distance,False,auto_mapping
+Job title,Director of Engagement,Director of Enablement,0.8636,typo_edit_distance,False,auto_mapping
+Job title,Library Assistant IV,Library Assistant III,0.9048,typo_edit_distance,False,auto_mapping
+Job title,Major Gift Officer,Major Gifts Officer,0.9474,typo_edit_distance,False,auto_mapping
+Job title,postdoctoral scholar,Post-doctoral scholar,0.9524,typo_edit_distance,False,auto_mapping
+Job title,Sr. Campaign Manager,Campaign Manager,0.8421,typo_edit_distance,False,auto_mapping
+Job title,Client Services Coordinator,Client Service Coordinator,0.963,typo_edit_distance,False,auto_mapping
+Job title,Payroll Administration,Payroll Administrator,0.9091,typo_edit_distance,False,auto_mapping
+Job title,Senior digital project manager,Senior Digital Product Manager,0.9333,typo_edit_distance,False,auto_mapping
+Job title,Payment service officer,Payment Services Officer,0.9583,typo_edit_distance,False,auto_mapping
+Job title,Scientific Writer,Scientific Editor,0.8235,typo_edit_distance,False,auto_mapping
+Job title,Audit leader,Audit Lead,0.8333,typo_edit_distance,False,auto_mapping
+Job title,Engineering Manager II,Engineering Manager,0.8636,typo_edit_distance,False,auto_mapping
+Job title,Sr. Business Process Manager,Business Process Manager,0.8889,typo_edit_distance,False,auto_mapping
+Job title,PreK teacher,Pre-K Teacher,0.9231,typo_edit_distance,False,auto_mapping
+Job title,Senior Engineer I,Senior Engineer,0.8824,typo_edit_distance,False,auto_mapping
+What country do you work in?,United State,United States,0.9231,typo_edit_distance,False,auto_mapping
+What country do you work in?,Unites States,United States,0.9231,typo_edit_distance,False,auto_mapping
+What country do you work in?,Unites states,United States,0.9231,typo_edit_distance,False,auto_mapping
+What country do you work in?,United Stated,United States,0.9231,typo_edit_distance,False,auto_mapping
+What country do you work in?,united stated,United States,0.9231,typo_edit_distance,False,auto_mapping
+What country do you work in?,United Sates,United States,0.9231,typo_edit_distance,False,auto_mapping
+What country do you work in?,United State of America,United States of America,0.9583,typo_edit_distance,False,auto_mapping
+What country do you work in?,UnitedStates,United States,0.9231,typo_edit_distance,False,auto_mapping
+What country do you work in?,United Stares,United States,0.9231,typo_edit_distance,False,auto_mapping
+What country do you work in?,United Statea,United States,0.9231,typo_edit_distance,False,auto_mapping
+What country do you work in?,United States of American,United States of America,0.96,typo_edit_distance,False,auto_mapping
+What country do you work in?,Unite States,United States,0.9231,typo_edit_distance,False,auto_mapping
+What country do you work in?,United Sates of America,United States of America,0.9583,typo_edit_distance,False,auto_mapping
+What country do you work in?,United Status,United States,0.9231,typo_edit_distance,False,auto_mapping
+What country do you work in?,Unitied States,United States,0.9286,typo_edit_distance,False,auto_mapping
+What country do you work in?,United Sttes,United States,0.9231,typo_edit_distance,False,auto_mapping
+What country do you work in?,Unites kingdom,United Kingdom,0.9286,typo_edit_distance,False,auto_mapping
+What country do you work in?,Uniter Statez,United States,0.8462,typo_edit_distance,False,auto_mapping
+What country do you work in?,Brasil,Brazil,0.8333,typo_edit_distance,False,auto_mapping
+What country do you work in?,United Stateds,United States,0.9286,typo_edit_distance,False,auto_mapping
+What country do you work in?,United Statees,United States,0.9286,typo_edit_distance,False,auto_mapping
+What country do you work in?,Luxemburg,Luxembourg,0.9,typo_edit_distance,False,auto_mapping
+What country do you work in?,United Statss,United States,0.9231,typo_edit_distance,False,auto_mapping
+What country do you work in?,hong konh,Hong Kong,0.8889,typo_edit_distance,False,auto_mapping
+What country do you work in?,Unitef Stated,United States,0.8462,typo_edit_distance,False,auto_mapping
+What country do you work in?,Australian,Australia,0.9,typo_edit_distance,False,auto_mapping
+What country do you work in?,Canadw,Canada,0.8333,typo_edit_distance,False,auto_mapping
+What country do you work in?,Uniteed States,United States,0.9286,typo_edit_distance,False,auto_mapping
+What country do you work in?,New Zealand Aotearoa,Aotearoa New Zealand,0.98,token_reorder,False,auto_mapping
+What country do you work in?,Csnada,Canada,0.8333,typo_edit_distance,False,auto_mapping
+What country do you work in?,Uniited States,United States,0.9286,typo_edit_distance,False,auto_mapping
+What country do you work in?,Uniyed states,United States,0.9231,typo_edit_distance,False,auto_mapping
+What country do you work in?,Uniyes States,United States,0.8462,typo_edit_distance,False,auto_mapping
+What country do you work in?,United States of Americas,United States of America,0.96,typo_edit_distance,False,auto_mapping
+What country do you work in?,United Stattes,United States,0.9286,typo_edit_distance,False,auto_mapping
+What country do you work in?,United Statesp,United States,0.9286,typo_edit_distance,False,auto_mapping
+What country do you work in?,Unted States,United States,0.9231,typo_edit_distance,False,auto_mapping
+What country do you work in?,United Kindom,United Kingdom,0.9286,typo_edit_distance,False,auto_mapping
+What country do you work in?,UK (Northern Ireland),Northern Ireland,0.8421,typo_edit_distance,False,auto_mapping
+What country do you work in?,Englang,England,0.8571,typo_edit_distance,False,auto_mapping
+What country do you work in?,Danmark,Denmark,0.8571,typo_edit_distance,False,auto_mapping
+What country do you work in?,United statew,United States,0.9231,typo_edit_distance,False,auto_mapping
+What country do you work in?,United Statues,United States,0.9286,typo_edit_distance,False,auto_mapping
+What country do you work in?,Untied States,United States,0.9231,typo_edit_distance,False,auto_mapping
+What country do you work in?,Wales (United Kingdom),Wales (UK),0.9719,semantic+lexical,False,auto_mapping
+What country do you work in?,United Statws,United States,0.9231,typo_edit_distance,False,auto_mapping
+What country do you work in?,United Kingdomk,United Kingdom,0.9333,typo_edit_distance,False,auto_mapping
+What country do you work in?,Australi,Australia,0.8889,typo_edit_distance,False,auto_mapping
+"If you're in the U.S., what state do you work in?",South Carolina,North Carolina,0.8571,typo_edit_distance,False,auto_mapping
+"If you're in the U.S., what state do you work in?",South Dakota,North Dakota,0.8333,typo_edit_distance,False,auto_mapping
+What city do you work in?,Burlington,Arlington,0.8,typo_edit_distance,False,auto_mapping
+What city do you work in?,Wilmington,Wellington,0.8,typo_edit_distance,False,auto_mapping
+What city do you work in?,wilmington,Wellington,0.8,typo_edit_distance,False,auto_mapping
+What city do you work in?,Asheville,Nashville,0.7778,typo_edit_distance,False,auto_mapping
+What city do you work in?,Southampton,Northampton,0.8182,typo_edit_distance,False,auto_mapping
+What city do you work in?,Irving,Irvine,0.8333,typo_edit_distance,False,auto_mapping
+What city do you work in?,Renton,Reston,0.8333,typo_edit_distance,False,auto_mapping
+What city do you work in?,renton,Reston,0.8333,typo_edit_distance,False,auto_mapping
+What city do you work in?,Redding,Reading,0.8571,typo_edit_distance,False,auto_mapping
+What city do you work in?,Bedford,Medford,0.8571,typo_edit_distance,False,auto_mapping
+What city do you work in?,Stafford,Stamford,0.875,typo_edit_distance,False,auto_mapping
+What city do you work in?,Harrisonburg,Harrisburg,0.8333,typo_edit_distance,False,auto_mapping
+What city do you work in?,Northfield,Southfield,0.8,typo_edit_distance,False,auto_mapping
+What city do you work in?,Roseville,Rockville,0.7778,typo_edit_distance,False,auto_mapping
+What city do you work in?,Normal,Norman,0.8333,typo_edit_distance,False,auto_mapping
+What city do you work in?,Frankfort,Frankfurt,0.8889,typo_edit_distance,False,auto_mapping
+What city do you work in?,Tustin,Austin,0.8333,typo_edit_distance,False,auto_mapping
+What city do you work in?,Westchester,West Chester,0.9167,typo_edit_distance,False,auto_mapping
+What city do you work in?,Salinas,Salina,0.8571,typo_edit_distance,False,auto_mapping
+What city do you work in?,Silverdale,Riverdale,0.8,typo_edit_distance,False,auto_mapping
+What city do you work in?,Waterville,Naperville,0.8,typo_edit_distance,False,auto_mapping
+What city do you work in?,Brookfield,Broomfield,0.9,typo_edit_distance,False,auto_mapping
+What city do you work in?,New Castle,Newcastle,0.9,typo_edit_distance,False,auto_mapping
+What city do you work in?,Brockville,Rockville,0.9,typo_edit_distance,False,auto_mapping
+What city do you work in?,Stanford,Sanford,0.875,typo_edit_distance,False,auto_mapping
+What city do you work in?,Middleton,Middletown,0.9,typo_edit_distance,False,auto_mapping
+What city do you work in?,Pittsburg,Pittsburgh,0.9,typo_edit_distance,False,auto_mapping
+What city do you work in?,Farmington,Arlington,0.8,typo_edit_distance,False,auto_mapping
+What city do you work in?,Camarillo,Amarillo,0.8889,typo_edit_distance,False,auto_mapping
+What city do you work in?,Winchester,Manchester,0.8,typo_edit_distance,False,auto_mapping
+What city do you work in?,Houston area,Boston area,0.8333,typo_edit_distance,False,auto_mapping
+What city do you work in?,Houston Area,Boston area,0.8333,typo_edit_distance,False,auto_mapping
+What city do you work in?,Plattsburgh,Pittsburgh,0.8182,typo_edit_distance,False,auto_mapping
+What city do you work in?,Layton,Lawton,0.8333,typo_edit_distance,False,auto_mapping
+What city do you work in?,Huntingdon,Huntington,0.9,typo_edit_distance,False,auto_mapping
+What city do you work in?,Bloomfield,Broomfield,0.9,typo_edit_distance,False,auto_mapping
+What city do you work in?,Branford,Bradford,0.875,typo_edit_distance,False,auto_mapping
+What city do you work in?,Conroe,Monroe,0.8333,typo_edit_distance,False,auto_mapping
+What city do you work in?,Sidney,Sydney,0.8333,typo_edit_distance,False,auto_mapping
+What city do you work in?,Preston,Reston,0.8571,typo_edit_distance,False,auto_mapping
+What city do you work in?,Philadelphia suburb,Philadelphia suburbs,0.95,typo_edit_distance,False,auto_mapping
+What city do you work in?,Barrington,Arlington,0.8,typo_edit_distance,False,auto_mapping
+What city do you work in?,West Hartford,East Hartford,0.8462,typo_edit_distance,False,auto_mapping
+What city do you work in?,Johnstown,Johnston,0.8889,typo_edit_distance,False,auto_mapping
+What city do you work in?,Haverford,Waterford,0.7778,typo_edit_distance,False,auto_mapping
+What city do you work in?,Maryville,Marysville,0.9,typo_edit_distance,False,auto_mapping
+What city do you work in?,O'Fallon,Fallon,0.8571,typo_edit_distance,False,auto_mapping
+What city do you work in?,Saline,Salina,0.8333,typo_edit_distance,False,auto_mapping
+What city do you work in?,Rosemont,Rosemount,0.8889,typo_edit_distance,False,auto_mapping
+What city do you work in?,Clarksburg,Blacksburg,0.8,typo_edit_distance,False,auto_mapping
+What city do you work in?,Hamden,Camden,0.8333,typo_edit_distance,False,auto_mapping
+What city do you work in?,Romeoville,Somerville,0.8,typo_edit_distance,False,auto_mapping
+What city do you work in?,Newtown,Newton,0.8571,typo_edit_distance,False,auto_mapping
+What city do you work in?,Brattleboro,Attleboro,0.8182,typo_edit_distance,False,auto_mapping
+What city do you work in?,Huntersville,Huntsville,0.8333,typo_edit_distance,False,auto_mapping
+What city do you work in?,San Fransisco,San Francisco,0.9231,typo_edit_distance,False,auto_mapping
+What city do you work in?,Detroit Metro,Metro Detroit,0.98,token_reorder,False,auto_mapping
+What city do you work in?,Detroit metro,Metro Detroit,0.98,token_reorder,False,auto_mapping
+What city do you work in?,Lewisville,Louisville,0.8,typo_edit_distance,False,auto_mapping
+What city do you work in?,lewisville,Louisville,0.8,typo_edit_distance,False,auto_mapping
+What city do you work in?,Boston suburbs,Boston Suburb,0.9286,typo_edit_distance,False,auto_mapping
+What city do you work in?,Metro Boston,Boston Metro,0.98,token_reorder,False,auto_mapping
+What city do you work in?,Suburb of Chicago,Suburban Chicago,0.8235,typo_edit_distance,False,auto_mapping
+What city do you work in?,Kirtland,Kirkland,0.875,typo_edit_distance,False,auto_mapping
+What city do you work in?,Small City,A small city,0.8333,typo_edit_distance,False,auto_mapping
+What city do you work in?,Small city,A small city,0.8333,typo_edit_distance,False,auto_mapping
+What city do you work in?,Ft Lauderdale,Fort Lauderdale,0.8667,typo_edit_distance,False,auto_mapping
+What city do you work in?,Ft lauderdale,Fort Lauderdale,0.8667,typo_edit_distance,False,auto_mapping
+What city do you work in?,Ft. Lauderdale,Fort Lauderdale,0.8667,typo_edit_distance,False,auto_mapping
+What city do you work in?,Benton,Denton,0.8333,typo_edit_distance,False,auto_mapping
+What city do you work in?,Flemington,Lexington,0.8,typo_edit_distance,False,auto_mapping
+What city do you work in?,Dalton,Dayton,0.8333,typo_edit_distance,False,auto_mapping
+What city do you work in?,Portland metro area,Orlando Metro Area,0.8421,typo_edit_distance,False,auto_mapping
+What city do you work in?,Portland Metro area,Orlando Metro Area,0.8421,typo_edit_distance,False,auto_mapping
+What city do you work in?,Billingham,Bellingham,0.9,typo_edit_distance,False,auto_mapping
+What city do you work in?,Midlands,Midland,0.875,typo_edit_distance,False,auto_mapping
+What city do you work in?,Wasington,Washington,0.9,typo_edit_distance,False,auto_mapping
+What city do you work in?,Platte City,Plant City,0.8182,typo_edit_distance,False,auto_mapping
+What city do you work in?,Silver Spriung,Silver Spring,0.9286,typo_edit_distance,False,auto_mapping
+What city do you work in?,Lanham,Lamham,0.8333,typo_edit_distance,False,auto_mapping
+What city do you work in?,Remote/London,London / Remote,0.98,token_reorder,False,auto_mapping
+What city do you work in?,McClean,McLean,0.8571,typo_edit_distance,False,auto_mapping
+What city do you work in?,Mccomb,Macomb,0.8333,typo_edit_distance,False,auto_mapping
+What city do you work in?,Harrodsburg,Harrisburg,0.8182,typo_edit_distance,False,auto_mapping
+What city do you work in?,New York Buty,New York City,0.8462,typo_edit_distance,False,auto_mapping
+What city do you work in?,Williamston,Williston,0.8182,typo_edit_distance,False,auto_mapping
+What city do you work in?,St Loui,St. Louis,0.875,typo_edit_distance,False,auto_mapping
+What city do you work in?,Bristow,Bristol,0.8571,typo_edit_distance,False,auto_mapping
+What city do you work in?,Bangot,Bangor,0.8333,typo_edit_distance,False,auto_mapping
+What city do you work in?,Remote/ home,Home/remote,0.98,token_reorder,False,auto_mapping
+What city do you work in?,San antoni,San Antonio,0.9091,typo_edit_distance,False,auto_mapping
+What city do you work in?,Luxemburg,Luxembourg,0.9,typo_edit_distance,False,auto_mapping
+What city do you work in?,Mansfield,Marshfield,0.8,typo_edit_distance,False,auto_mapping
+What city do you work in?,Boston Metro area,Austin Metro Area,0.8235,typo_edit_distance,False,auto_mapping
+What city do you work in?,Boston Metro Area,Austin Metro Area,0.8235,typo_edit_distance,False,auto_mapping
+What city do you work in?,Remote (Chicago),Chicago (remote),0.98,token_reorder,False,auto_mapping
+What city do you work in?,San Fransico,San Francisco,0.8462,typo_edit_distance,False,auto_mapping
+What city do you work in?,Crownsville,Crossville,0.8182,typo_edit_distance,False,auto_mapping
+What city do you work in?,Charlestown,Charleston,0.9091,typo_edit_distance,False,auto_mapping
+What city do you work in?,Kansa City,Kansas City,0.9091,typo_edit_distance,False,auto_mapping
+What city do you work in?,LagunaHills,Laguna Hills,0.9167,typo_edit_distance,False,auto_mapping
+What city do you work in?,Chicacgo,Chicago,0.875,typo_edit_distance,False,auto_mapping
+What city do you work in?,Edinburg,Edinburgh,0.8889,typo_edit_distance,False,auto_mapping
+What city do you work in?,Dunnville,Duncanville,0.8182,typo_edit_distance,False,auto_mapping
+What city do you work in?,Minnespolis,Minneapolis,0.9091,typo_edit_distance,False,auto_mapping
+What city do you work in?,Baltimore suburbs,Baltimore suburb,0.9412,typo_edit_distance,False,auto_mapping
+What city do you work in?,Meadville,Leadville,0.8889,typo_edit_distance,False,auto_mapping
+What city do you work in?,Minneapilis,Minneapolis,0.9091,typo_edit_distance,False,auto_mapping
+What city do you work in?,Hartforz,Hartford,0.875,typo_edit_distance,False,auto_mapping
+What city do you work in?,Philadlephia,Philadelphia,0.9167,typo_edit_distance,False,auto_mapping
+What city do you work in?,barxelona,Barcelona,0.8889,typo_edit_distance,False,auto_mapping
+What city do you work in?,Lake Elsinore,Lake Elsinor,0.9231,typo_edit_distance,False,auto_mapping
+What city do you work in?,Mountainview,Mountain View,0.9231,typo_edit_distance,False,auto_mapping
+What city do you work in?,Oakbrook,Oak Brook,0.8889,typo_edit_distance,False,auto_mapping
+What city do you work in?,NYC metro area,DC Metro Area,0.8571,typo_edit_distance,False,auto_mapping
+What city do you work in?,Sumnyvale,Sunnyvale,0.8889,typo_edit_distance,False,auto_mapping
+What city do you work in?,Phialdelphia,Philadelphia,0.9167,typo_edit_distance,False,auto_mapping
+What city do you work in?,New Yor,New York,0.875,typo_edit_distance,False,auto_mapping
+What city do you work in?,NYC (remotely),NYC (remote),0.8333,typo_edit_distance,False,auto_mapping
+What city do you work in?,Mason city,Carson City,0.8182,typo_edit_distance,False,auto_mapping
+What city do you work in?,canyon,Canton,0.8333,typo_edit_distance,False,auto_mapping
+What city do you work in?,Rootstown,Pottstown,0.7778,typo_edit_distance,False,auto_mapping
+What city do you work in?,I work from home,Work from home,0.875,typo_edit_distance,False,auto_mapping
+What city do you work in?,Howell,Lowell,0.8333,typo_edit_distance,False,auto_mapping
+What city do you work in?,Northwest,North East,0.8,typo_edit_distance,False,auto_mapping
+What city do you work in?,Pinebrook,Pine Brook,0.9,typo_edit_distance,False,auto_mapping
+What city do you work in?,Mebourne,Melbourne,0.8889,typo_edit_distance,False,auto_mapping
+What city do you work in?,Port Washington,Fort Washington,0.9333,typo_edit_distance,False,auto_mapping
+What city do you work in?,Port washington,Fort Washington,0.9333,typo_edit_distance,False,auto_mapping
+What city do you work in?,Los Altos,Los Alamos,0.8,typo_edit_distance,False,auto_mapping
+What city do you work in?,Centreville,Centerville,0.9091,typo_edit_distance,False,auto_mapping
+What city do you work in?,Glen Ellyn,Glen Allen,0.8,typo_edit_distance,False,auto_mapping
+What city do you work in?,Latham,Lamham,0.8333,typo_edit_distance,False,auto_mapping
+What city do you work in?,Philiadelpia,Philadelphia,0.8333,typo_edit_distance,False,auto_mapping
+What city do you work in?,Lillington,Wellington,0.8,typo_edit_distance,False,auto_mapping
+What city do you work in?,Passau,Nassau,0.8333,typo_edit_distance,False,auto_mapping
+What city do you work in?,Cardington,Arlington,0.8,typo_edit_distance,False,auto_mapping
+What city do you work in?,New YorknCity,New York City,0.9231,typo_edit_distance,False,auto_mapping
+What city do you work in?,North West,North East,0.8,typo_edit_distance,False,auto_mapping
+What city do you work in?,Louisburg,Lewisburg,0.7778,typo_edit_distance,False,auto_mapping
+What city do you work in?,Betavia,Batavia,0.8571,typo_edit_distance,False,auto_mapping
+What city do you work in?,Safford,Sanford,0.8571,typo_edit_distance,False,auto_mapping
+What city do you work in?,West Metro,Metro west,0.98,token_reorder,False,auto_mapping
+What city do you work in?,NYC Suburb,NY Suburb,0.9,typo_edit_distance,False,auto_mapping
+What city do you work in?,Victorua,Victoria,0.875,typo_edit_distance,False,auto_mapping
+What city do you work in?,Singaporw,Singapore,0.8889,typo_edit_distance,False,auto_mapping
+What city do you work in?,Falls Churcv,Falls Church,0.9167,typo_edit_distance,False,auto_mapping
+What city do you work in?,Duesseldorf,Düsseldorf,0.9091,typo_edit_distance,False,auto_mapping
+What city do you work in?,Hambrug,Hamburg,0.8571,typo_edit_distance,False,auto_mapping
+What city do you work in?,hazlet,Hamlet,0.8333,typo_edit_distance,False,auto_mapping
+What city do you work in?,Sun Valley,Hunt Valley,0.8182,typo_edit_distance,False,auto_mapping
+What city do you work in?,Gardner,Gardiner,0.875,typo_edit_distance,False,auto_mapping
+What city do you work in?,saddlebrook,Saddle Brook,0.9167,typo_edit_distance,False,auto_mapping
+What city do you work in?,Freemont,Fremont,0.875,typo_edit_distance,False,auto_mapping
+What city do you work in?,Coeur d Alene,Coeur d'Alene,0.9231,typo_edit_distance,False,auto_mapping
+What city do you work in?,Bensenville,Bentonville,0.8182,typo_edit_distance,False,auto_mapping
+What city do you work in?,Creston,Reston,0.8571,typo_edit_distance,False,auto_mapping
+What city do you work in?,Tell city,Hill City,0.7778,typo_edit_distance,False,auto_mapping
+What city do you work in?,Tallahssee,Tallahassee,0.9091,typo_edit_distance,False,auto_mapping
+What city do you work in?,Philadephia,Philadelphia,0.9167,typo_edit_distance,False,auto_mapping
+What city do you work in?,Minneapollis,Minneapolis,0.9167,typo_edit_distance,False,auto_mapping
+What city do you work in?,Sam Francisco,San Francisco,0.9231,typo_edit_distance,False,auto_mapping
+What city do you work in?,Norristowb,Morristown,0.8,typo_edit_distance,False,auto_mapping
+What city do you work in?,South Charleston,North Charleston,0.875,typo_edit_distance,False,auto_mapping
+What city do you work in?,Sarnia,Narnia,0.8333,typo_edit_distance,False,auto_mapping
+What city do you work in?,Foxborough,Boxborough,0.9,typo_edit_distance,False,auto_mapping
+What city do you work in?,Douglassville,Douglasville,0.9231,typo_edit_distance,False,auto_mapping
+What city do you work in?,Kansas Citt,Kansas City,0.9091,typo_edit_distance,False,auto_mapping
+What city do you work in?,Portlanf,Portland,0.875,typo_edit_distance,False,auto_mapping
+What city do you work in?,Hunterville,Huntsville,0.8182,typo_edit_distance,False,auto_mapping
+What city do you work in?,Brookville,Brooksville,0.9091,typo_edit_distance,False,auto_mapping
+What city do you work in?,Pawtucket,Nantucket,0.7778,typo_edit_distance,False,auto_mapping
+What city do you work in?,Pittaburgh,Pittsburgh,0.9,typo_edit_distance,False,auto_mapping
+What city do you work in?,Wheatfield,Westfield,0.8,typo_edit_distance,False,auto_mapping
+What city do you work in?,Westerville,Weaverville,0.8182,typo_edit_distance,False,auto_mapping
+What city do you work in?,Brownsville,Brooksville,0.8182,typo_edit_distance,False,auto_mapping
+What city do you work in?,Worthington,Southington,0.8182,typo_edit_distance,False,auto_mapping
+What city do you work in?,Central Qld,Central IL,0.8182,typo_edit_distance,False,auto_mapping
+What city do you work in?,Manchesyer,Manchester,0.9,typo_edit_distance,False,auto_mapping
+What city do you work in?,Alexandrira,Alexandria,0.9091,typo_edit_distance,False,auto_mapping
+What city do you work in?,Guilford,Guildford,0.8889,typo_edit_distance,False,auto_mapping
+What city do you work in?,nr. London,New London,0.8,typo_edit_distance,False,auto_mapping
+What city do you work in?,Monterrey,Monterey,0.8889,typo_edit_distance,False,auto_mapping
+What city do you work in?,Amsterdsm,Amsterdam,0.8889,typo_edit_distance,False,auto_mapping
+What city do you work in?,Cortland,Portland,0.875,typo_edit_distance,False,auto_mapping
+What city do you work in?,Greensburg,Greensboro,0.8,typo_edit_distance,False,auto_mapping
+What city do you work in?,Nueremberg,Nuremberg,0.9,typo_edit_distance,False,auto_mapping
+What city do you work in?,Rockport,Lockport,0.875,typo_edit_distance,False,auto_mapping
+What city do you work in?,Brussel,Brussels,0.875,typo_edit_distance,False,auto_mapping
+What city do you work in?,West Sussex,East Sussex,0.8182,typo_edit_distance,False,auto_mapping
+What city do you work in?,Gaitherburg,Gaithersburg,0.9167,typo_edit_distance,False,auto_mapping
+What city do you work in?,Charles Town,Charleston,0.8333,typo_edit_distance,False,auto_mapping
+What city do you work in?,Hannover,Hanover,0.875,typo_edit_distance,False,auto_mapping
+What city do you work in?,Easthampton,East Hampton,0.9167,typo_edit_distance,False,auto_mapping
+What city do you work in?,Tornto,Toronto,0.8571,typo_edit_distance,False,auto_mapping
+What city do you work in?,Remote work,Remote worker,0.8462,typo_edit_distance,False,auto_mapping
+What city do you work in?,remove,Remote,0.8333,typo_edit_distance,False,auto_mapping
+What city do you work in?,Summerville,Somerville,0.8182,typo_edit_distance,False,auto_mapping
+What city do you work in?,Philadelphiai,Philadelphia,0.9231,typo_edit_distance,False,auto_mapping
+What city do you work in?,Houston metro area,Austin Metro Area,0.8333,typo_edit_distance,False,auto_mapping
+What city do you work in?,Hersey,Hershey,0.8571,typo_edit_distance,False,auto_mapping
+What city do you work in?,Bedminster,Leominster,0.8,typo_edit_distance,False,auto_mapping
+What city do you work in?,Edmond,Redmond,0.8571,typo_edit_distance,False,auto_mapping
+What city do you work in?,Bathesda,Bethesda,0.875,typo_edit_distance,False,auto_mapping
+What city do you work in?,Mellbourne,Melbourne,0.9,typo_edit_distance,False,auto_mapping
+What city do you work in?,Clifton,Clinton,0.8571,typo_edit_distance,False,auto_mapping
+What city do you work in?,Pearisburg,Perrysburg,0.8,typo_edit_distance,False,auto_mapping
+What city do you work in?,Santa Clarita,Santa Clara,0.8462,typo_edit_distance,False,auto_mapping
+What city do you work in?,Honolilu,Honolulu,0.875,typo_edit_distance,False,auto_mapping
+What city do you work in?,Bartlesville,Batesville,0.8333,typo_edit_distance,False,auto_mapping
+What city do you work in?,Greeneville,Greenville,0.9091,typo_edit_distance,False,auto_mapping
+What city do you work in?,Los Angles,Los Angeles,0.9091,typo_edit_distance,False,auto_mapping
+What city do you work in?,Jasper,Casper,0.8333,typo_edit_distance,False,auto_mapping
+What city do you work in?,Bolton,Boston,0.8333,typo_edit_distance,False,auto_mapping
+What city do you work in?,Pittsfiel,Pittsfield,0.9,typo_edit_distance,False,auto_mapping
+What city do you work in?,Metro Detroit area,Detroit Metro Area,0.98,token_reorder,False,auto_mapping
+What city do you work in?,Hawley,Hadley,0.8333,typo_edit_distance,False,auto_mapping
+What city do you work in?,Rural Iowa,Rural town,0.8,typo_edit_distance,False,auto_mapping
+What city do you work in?,Gaston,Easton,0.8333,typo_edit_distance,False,auto_mapping
+What city do you work in?,Anchoragr,Anchorage,0.8889,typo_edit_distance,False,auto_mapping
+What city do you work in?,Doncaster,Lancaster,0.7778,typo_edit_distance,False,auto_mapping
+What city do you work in?,Marseille,Marysville,0.8,typo_edit_distance,False,auto_mapping
+What city do you work in?,Lindon,Linden,0.8333,typo_edit_distance,False,auto_mapping
+What city do you work in?,Taunton,Staunton,0.875,typo_edit_distance,False,auto_mapping
+What city do you work in?,Gatesville,Batesville,0.9,typo_edit_distance,False,auto_mapping
+What city do you work in?,Kannapolis,Annapolis,0.9,typo_edit_distance,False,auto_mapping
+What city do you work in?,Virgina Beach,Virginia Beach,0.9286,typo_edit_distance,False,auto_mapping
+What city do you work in?,Suburb of Philadelphia,Suburbs of Philadelphia,0.9565,typo_edit_distance,False,auto_mapping
+What city do you work in?,Beltsville,Belleville,0.8,typo_edit_distance,False,auto_mapping
+What city do you work in?,White Marsh,White Earth,0.8182,typo_edit_distance,False,auto_mapping
+What city do you work in?,Berkley,Berkeley,0.875,typo_edit_distance,False,auto_mapping
+What city do you work in?,Daytona,Dayton,0.8571,typo_edit_distance,False,auto_mapping
+What city do you work in?,Northville,Fortville,0.8,typo_edit_distance,False,auto_mapping
+What city do you work in?,Centralia,Central IL,0.8,typo_edit_distance,False,auto_mapping
+What city do you work in?,Near Albany,New Albany,0.8182,typo_edit_distance,False,auto_mapping
+What city do you work in?,Irvington,Arlington,0.7778,typo_edit_distance,False,auto_mapping
+What city do you work in?,Muskegon,Muskego,0.875,typo_edit_distance,False,auto_mapping
+What city do you work in?,North Jersey,South Jersey,0.8333,typo_edit_distance,False,auto_mapping
+What city do you work in?,Atlanta Metro,Metro Atlanta,0.98,token_reorder,False,auto_mapping
+What city do you work in?,Braine,Blaine,0.8333,typo_edit_distance,False,auto_mapping
+What city do you work in?,New Bruswick,New Brunswick,0.9231,typo_edit_distance,False,auto_mapping
+What city do you work in?,Rocky Hill,Rock Hill,0.9,typo_edit_distance,False,auto_mapping
+What city do you work in?,San Dieg,San Diego,0.8889,typo_edit_distance,False,auto_mapping
+What city do you work in?,Cincinatti,Cincinnati,0.8,typo_edit_distance,False,auto_mapping
+What city do you work in?,Wellsboro,Hillsboro,0.7778,typo_edit_distance,False,auto_mapping
+What city do you work in?,Lyndon,London,0.8333,typo_edit_distance,False,auto_mapping
+What city do you work in?,Wake Forest,Lake Forest,0.9091,typo_edit_distance,False,auto_mapping
+What city do you work in?,Northern California,Southern California,0.8947,typo_edit_distance,False,auto_mapping
+What city do you work in?,Witchita,Wichita,0.875,typo_edit_distance,False,auto_mapping
+What city do you work in?,DMV Metro Area,DC Metro Area,0.8571,typo_edit_distance,False,auto_mapping
+What city do you work in?,West Palm Beaxh,West Palm Beach,0.9333,typo_edit_distance,False,auto_mapping
+What city do you work in?,longbeach,Long Beach,0.9,typo_edit_distance,False,auto_mapping
+What city do you work in?,Granbury,Cranbury,0.875,typo_edit_distance,False,auto_mapping
+What city do you work in?,North Coast,North East,0.8182,typo_edit_distance,False,auto_mapping
+What city do you work in?,Glennville,Greenville,0.8,typo_edit_distance,False,auto_mapping
+What city do you work in?,San Deigo,San Diego,0.8889,typo_edit_distance,False,auto_mapping
+What city do you work in?,Mooresville,Morrisville,0.8182,typo_edit_distance,False,auto_mapping
+What city do you work in?,Seatlle,Seattle,0.8571,typo_edit_distance,False,auto_mapping
+What city do you work in?,Philedelphia,Philadelphia,0.9167,typo_edit_distance,False,auto_mapping
+What city do you work in?,Thornwood,Shorewood,0.7778,typo_edit_distance,False,auto_mapping
+What city do you work in?,Albuquerqur,Albuquerque,0.9091,typo_edit_distance,False,auto_mapping
+What city do you work in?,Midsized city,Mid-size city,0.8462,typo_edit_distance,False,auto_mapping
+What city do you work in?,Crowley,Crawley,0.8571,typo_edit_distance,False,auto_mapping
+What city do you work in?,Watham,Waltham,0.8571,typo_edit_distance,False,auto_mapping
+What city do you work in?,Plattsville,Platteville,0.9091,typo_edit_distance,False,auto_mapping
+What city do you work in?,Nyc metro,Metro NYC,0.98,token_reorder,False,auto_mapping
+What city do you work in?,Tilton,Tifton,0.8333,typo_edit_distance,False,auto_mapping
+What city do you work in?,Lomdon,London,0.8333,typo_edit_distance,False,auto_mapping
+What city do you work in?,Declined,Decline,0.875,typo_edit_distance,False,auto_mapping
+What city do you work in?,Hartsville,Huntsville,0.8,typo_edit_distance,False,auto_mapping
+What city do you work in?,Janesville,Gainesville,0.8182,typo_edit_distance,False,auto_mapping
+What city do you work in?,Merrit Island,Merritt Island,0.9286,typo_edit_distance,False,auto_mapping
+What city do you work in?,Potland,Portland,0.875,typo_edit_distance,False,auto_mapping
+What city do you work in?,Tooeka,Topeka,0.8333,typo_edit_distance,False,auto_mapping
+What city do you work in?,Montpellier,Montpelier,0.9091,typo_edit_distance,False,auto_mapping
+What city do you work in?,Western MA,Eastern MA,0.8,typo_edit_distance,False,auto_mapping
+What city do you work in?,Torontoo,Toronto,0.875,typo_edit_distance,False,auto_mapping
+What city do you work in?,Keyser,Keiser,0.8333,typo_edit_distance,False,auto_mapping
+What city do you work in?,Cambridge/Boston,Boston/Cambridge,0.98,token_reorder,False,auto_mapping
+What city do you work in?,Nrlson,Nelson,0.8333,typo_edit_distance,False,auto_mapping
+What city do you work in?,Kelown,Kelowna,0.8571,typo_edit_distance,False,auto_mapping
+What city do you work in?,Madiso,Madison,0.8571,typo_edit_distance,False,auto_mapping
+What city do you work in?,Sam Mateo,San Mateo,0.8889,typo_edit_distance,False,auto_mapping
+What city do you work in?,Minnepolis,Minneapolis,0.9091,typo_edit_distance,False,auto_mapping
+What city do you work in?,Las begas,Las Vegas,0.8889,typo_edit_distance,False,auto_mapping
+What city do you work in?,San Carlos,San Marcos,0.8,typo_edit_distance,False,auto_mapping
+What city do you work in?,Virgnia Beach,Virginia Beach,0.9286,typo_edit_distance,False,auto_mapping
+What city do you work in?,Eastern WA,Eastern Iowa,0.8333,typo_edit_distance,False,auto_mapping
+What industry do you work in?,Book Publishing,Publishing,0.8879,semantic,True,llm_declined
+What industry do you work in?,Management Consulting,Consulting,0.8778,semantic,True,llm_declined
+What industry do you work in?,Organized Labor,Labor Union,0.8869,semantic,True,llm_declined
+What industry do you work in?,Purchasing,Procurement,0.8958,semantic,True,llm_declined
+What industry do you work in?,Research Institute,Research,0.8406,semantic,True,llm_declined
+What industry do you work in?,Academic Press Production,Academic publishing,0.8533,semantic,True,llm_declined
+What industry do you work in?,Administration (food service),Food service,0.8498,semantic,True,llm_declined
+What industry do you work in?,Aerospace Manufacturing,Aerospace and Defense Manufacturing,0.8723,semantic,True,llm_declined
+What industry do you work in?,Animal Caretaker,Animal Care,0.8716,semantic,True,llm_declined
+What industry do you work in?,Animal Health Product Manufacturing,Animal Health,0.8476,semantic,True,llm_declined
+What industry do you work in?,Behavioral Health,Mental Health,0.8705,semantic,True,llm_mapping
+What industry do you work in?,Charity,Philanthropy,0.8613,semantic,True,llm_declined
+What industry do you work in?,Contract research organisation,Contract Research,0.8542,semantic,True,llm_declined
+What industry do you work in?,Data Analytics,Analytics,0.8616,semantic,True,llm_mapping
+What industry do you work in?,Diagnostic Medical Devices,Medical Devices,0.9099,semantic,True,llm_declined
+What industry do you work in?,Ecommerce - Technology,E-commerce,0.8539,semantic,True,llm_declined
+What industry do you work in?,Energy Sector: Oil & Gas,Energy (Oil & Gas),0.8994,semantic,True,llm_declined
+What industry do you work in?,Environment - Oil and Gas,Oil & Gas,0.8428,semantic,True,llm_declined
+What industry do you work in?,Environmental health and safety compliance,Environmental health and safety,0.9172,semantic,True,llm_declined
+What industry do you work in?,Food & Beverage production,Food & Beverage,0.9099,semantic,True,llm_declined
+What industry do you work in?,Food & Nutrition,Food and Drink,0.8747,semantic,True,llm_declined
+What industry do you work in?,Food processing and packaging,Food Processing,0.8818,semantic,True,llm_declined
+What industry do you work in?,Gaming (Gambling),Gambling,0.8646,semantic,True,llm_declined
+What industry do you work in?,Grocery delivery,Grocery Distribution,0.8832,semantic,True,llm_declined
+What industry do you work in?,Health and Safety,Environmental health and safety,0.8505,semantic,True,llm_declined
+What industry do you work in?,Horticulture (Admin),Horticulture,0.8834,semantic,True,llm_declined
+What industry do you work in?,International development (multilateral donor),International development,0.8431,semantic,True,llm_declined
+What industry do you work in?,International organization (UN),International organisations,0.8449,semantic,True,llm_mapping
+What industry do you work in?,Libraries and Archives (Academic),Libraries and Archives,0.9121,semantic,True,llm_declined
+What industry do you work in?,Lobbying and consulting,Lobbying,0.893,semantic,True,llm_declined
+What industry do you work in?,Medical Library,Libraries (Medical),0.8718,semantic,True,llm_mapping
+What industry do you work in?,Pharmaceutical research (chemist),Pharmaceutical research,0.8665,semantic,True,llm_declined
+What industry do you work in?,Professional Association in Finance,Professional Association,0.8665,semantic,True,llm_declined
+What industry do you work in?,Real Estate Investment Support,Real Estate Investment,0.9007,semantic,True,llm_declined
+What industry do you work in?,Renewable Energy Development,Renewable Energy,0.9172,semantic,True,llm_declined
+What industry do you work in?,Research & Development (Physical Sciences),Research & Development,0.8774,semantic,True,llm_declined
+What industry do you work in?,Research at a National Laboratory,National laboratory,0.8613,semantic,True,llm_declined
+What industry do you work in?,Science and reasearch,Science research,0.865,semantic,True,llm_declined
+What industry do you work in?,Staffing Industrry,Staffing Firm,0.875,semantic,True,llm_declined
+What industry do you work in?,Supply Chain Distribution,Supply Chain,0.9031,semantic,True,llm_declined
+What industry do you work in?,Supply Chain Operations,Supply Chain,0.9104,semantic,True,llm_declined
+What industry do you work in?,Synthetic Chemical Manufacturing,Chemical Manufacturing,0.8679,semantic,True,llm_declined
+What industry do you work in?,Tabletop Gaming,Tabletop Games Publishing,0.9241,semantic,True,llm_declined
+What industry do you work in?,Tourism,Travel,0.8574,semantic,True,llm_declined
+What industry do you work in?,University administration,Large University Administration,0.8954,semantic,True,llm_mapping
+What industry do you work in?,Veterinary m&a,Veterinary,0.8796,semantic,True,llm_declined
+What industry do you work in?,Video Game Industry,Video Games,0.8877,semantic,True,llm_declined
+What industry do you work in?,Waste Management,Waste and recycling,0.8697,semantic,True,llm_declined
+What country do you work in?,The Netherlands,Netherlands,0.8971,semantic,True,llm_mapping
+What country do you work in?,Lithuania,Latvia,0.8444,semantic,True,llm_declined
+What country do you work in?,Britain,Great Britain,0.8632,semantic,True,llm_mapping
+What country do you work in?,Nederland,Netherlands,0.8624,semantic,True,llm_declined
+What country do you work in?,Slovakia,Slovenia,0.8404,semantic,True,llm_declined
+What country do you work in?,United Arab Emirates,UAE,0.8447,semantic,True,llm_mapping
+What country do you work in?,United States- Puerto Rico,Puerto Rico,0.8561,semantic,True,llm_declined
+What city do you work in?,Largo,Fargo,0.8,lexical_fuzzy,True,llm_declined
+What city do you work in?,Ghent,Gent,0.8889,lexical_fuzzy,True,llm_declined
+What city do you work in?,Derry,Derby,0.8,lexical_fuzzy,True,llm_declined
+What city do you work in?,Essen,Essex,0.8,lexical_fuzzy,True,llm_declined
+What city do you work in?,Lyons,Lyon,0.8889,lexical_fuzzy,True,llm_declined
+What city do you work in?,Mainz,Maine,0.8,lexical_fuzzy,True,llm_declined
+What city do you work in?,Nampa,Napa,0.8889,lexical_fuzzy,True,llm_declined
+What city do you work in?,Olean,Ocean,0.8,lexical_fuzzy,True,llm_declined
+What city do you work in?,Onaha,Omaha,0.8,lexical_fuzzy,True,llm_declined
+What city do you work in?,Parid,Paris,0.8,lexical_fuzzy,True,llm_declined
+What city do you work in?,Romeo,Rome,0.8889,lexical_fuzzy,True,llm_declined
+What city do you work in?,Stoke,Stowe,0.8,lexical_fuzzy,True,llm_declined
+What city do you work in?,Tamp,Tampa,0.8889,lexical_fuzzy,True,llm_declined
+What is your gender?,Prefer not to answer,Other or prefer not to answer,0.8794,semantic,True,llm_declined
+What industry do you work in?,Pharmaceutical company,Pharmaceutical,0.8807,semantic_low,True,llm_declined
+What industry do you work in?,Telecommunications (GPS),Telecommunications,0.8403,semantic_low,True,llm_declined
+What industry do you work in?,Veterinary services,Veterinary,0.8929,semantic_low,True,llm_declined
+Job title,Banker,Baker,0.8333,typo_edit_distance,True,llm_declined
+Job title,Devops,Devop,0.8333,typo_edit_distance,True,llm_declined
+Job title,SVP HR,VP HR,0.8333,typo_edit_distance,True,llm_declined
+What country do you work in?,Canda,Canada,0.8333,typo_edit_distance,True,llm_declined
+What country do you work in?,Canad,Canada,0.8333,typo_edit_distance,True,llm_declined
+What country do you work in?,USAB,USaa,0.75,typo_edit_distance,True,llm_declined
+What country do you work in?,Usat,USaa,0.75,typo_edit_distance,True,llm_declined
+What city do you work in?,Cork,York,0.75,typo_edit_distance,True,llm_declined
+What city do you work in?,Rome,Home,0.75,typo_edit_distance,True,llm_declined
+What city do you work in?,Medina,Media,0.8333,typo_edit_distance,True,llm_declined
+What city do you work in?,EDINA,Medina,0.8333,typo_edit_distance,True,llm_declined
+What city do you work in?,Gent,Kent,0.75,typo_edit_distance,True,llm_declined
+What city do you work in?,Ammon,Amman,0.8,typo_edit_distance,True,llm_declined
+What city do you work in?,aston,Easton,0.8333,typo_edit_distance,True,llm_declined
+What city do you work in?,Berne,Herne,0.8,typo_edit_distance,True,llm_declined
+What city do you work in?,Boerne,Berne,0.8333,typo_edit_distance,True,llm_declined
+What city do you work in?,Dubli,Dublin,0.8333,typo_edit_distance,True,llm_declined
+What city do you work in?,Edson,Edison,0.8333,typo_edit_distance,True,llm_declined
+What city do you work in?,Enon,Anon,0.75,typo_edit_distance,True,llm_declined
+What city do you work in?,Ethel,Bethel,0.8333,typo_edit_distance,True,llm_declined
+What city do you work in?,Lenox,Lennox,0.8333,typo_edit_distance,True,llm_mapping
+What city do you work in?,L'Islet,Lisle,0.8333,typo_edit_distance,True,llm_declined
+What city do you work in?,NoVA,Novi,0.75,typo_edit_distance,True,llm_declined
+What city do you work in?,Orang,Orange,0.8333,typo_edit_distance,True,llm_declined
+What industry do you work in?,Religious (synagogue),Religious (church),0.8918,semantic_low,True,llm_declined

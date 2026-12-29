@@ -1,0 +1,7 @@
+column,kind,normalize,coerce,coerce_threshold,force_coerce,resolve_entities,use_embeddings,reason,decided_by,profiler_role,n_rows,null_rate,n_nonnull,n_unique,unique_ratio,n_unique_keys,cells_changed
+Ranking,numeric,False,,1.0,False,False,False,native numeric dtype - untouched,value_analysis,annual_compensation,610,0.0,,,,,0
+District,identifier,True,,1.0,False,False,False,"semantic profile (representation=categorical_string, scale=nominal, role=identifier): excluded role - cleanup only, never merged",semantic_profile,categorical_attribute,610,0.0,610.0,604.0,0.9902,,0
+State,categorical,True,,1.0,False,True,True,"semantic profile (representation=categorical_string, scale=nominal, role=feature): 35 distinct values",semantic_profile,categorical_attribute,610,0.0,610.0,35.0,0.0574,35.0,0
+Population,identifier,True,,1.0,False,False,False,"semantic profile (representation=categorical_string, scale=nominal, role=identifier): excluded role - cleanup only, never merged",semantic_profile,categorical_attribute,610,0.0,610.0,610.0,1.0,,0
+Growth,identifier,True,,1.0,False,False,False,"semantic profile (representation=categorical_string, scale=nominal, role=feature): 90% of rows are distinct",semantic_profile,categorical_attribute,610,0.0,610.0,552.0,0.9049,,0
+Sex-Ratio,numeric,False,,1.0,False,False,False,native numeric dtype - untouched,value_analysis,numeric,610,0.0,,,,,0

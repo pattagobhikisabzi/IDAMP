@@ -1,0 +1,2 @@
+stage,column,operation,original_value,new_value,occurrences,confidence,method,detail
+target_guard,Literacy,target_protection_guard,ALL_VALUES,UNTOUCHED,610,1.0,verified_equal,

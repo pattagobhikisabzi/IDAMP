@@ -1,0 +1,3 @@
+column,unique_values,candidate_pairs,auto_mappings,llm_mappings,status
+Country,193,6,2,0,embeddings_and_lexical
+Status,2,0,0,0,closed_vocabulary_case_spacing_only

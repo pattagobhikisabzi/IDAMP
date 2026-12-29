@@ -1,0 +1,25 @@
+{
+  "n_rows": 300153,
+  "n_columns": 12,
+  "target_columns": [
+    "price"
+  ],
+  "profiling_status": "provided by caller",
+  "embedding_status": "majentik/harrier-oss-v1-0.6b-MLX-4bit: 1567 new texts embedded, 0 served from cache",
+  "columns_by_kind": {
+    "categorical": 7,
+    "numeric": 3,
+    "datetime_string": 1
+  },
+  "columns_changed": 0,
+  "cells_changed": 0,
+  "audit_rows": 2,
+  "pending_reviews": 0,
+  "auto_resolve_policy": null,
+  "mlx_memory_after_run": {
+    "active_gb": 0.48,
+    "peak_gb": 1.72
+  },
+  "llm_reviewed": 0,
+  "llm_verdicts": {}
+}

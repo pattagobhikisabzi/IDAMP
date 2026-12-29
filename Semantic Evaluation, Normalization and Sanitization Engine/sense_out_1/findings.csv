@@ -1,0 +1,8 @@
+severity,column,type,message,evidence
+action,Country,merges_need_review,6 possible merges were NOT applied automatically (see review queue).,"{""examples"": [[""Ethiopia"", ""Eritrea"", 0.8419], [""Lithuania"", ""Latvia"", 0.8444], [""Mauritius"", ""Mauritania"", 0.8664], [""Republic of Korea"", ""Democratic People's Republic of Korea"", 0.8866], [""Sudan"", ""South Sudan"", 0.8574]]}"
+warning,Country,possible_off_topic_values,1 rare values are semantically far from the rest of the column (possible wrong-column or junk entries).,"{""values"": [[""Cabo Verde"", 16, -4.2]]}"
+info,,llm_review,LLM reviewed 6 queued merges: {'keep_separate': 6}.,
+info,Country,entity_resolution,193 -> 191 distinct values; 32 rows (1.1%) rewritten.,"{""top_clusters"": [[""Gambia"", 1], [""Iceland"", 1]]}"
+info,Country,similar_values_kept_separate,"2 similar-looking value pairs were deliberately NOT merged (frequent categories, close siblings, or non-typo spellings).","{""examples"": [[""Barbados"", ""Antigua and Barbuda"", ""ambiguous_siblings"", 16], [""Slovenia"", ""Slovakia"", ""ambiguous_siblings"", 16]]}"
+info,Country,semantic_groups,Distinct values that sit close together in meaning (NOT merged; useful for grouping / hierarchical encoding).,"{""groups"": [[""Qatar"", ""Bahrain"", ""Kuwait""], [""Rwanda"", ""Uganda"", ""Burundi""], [""Myanmar"", ""Thailand"", ""Cambodia""], [""Solomon Islands"", ""Cook Islands"", ""Marshall Islands""], [""Fiji"", ""Niue"", ""Tuvalu""]]}"
+info,Status,closed_vocabulary,"2 values, each >= 1% of rows: treated as real categories, only case/spacing/punctuation variants merged.","{""values"": [""developing"", ""developed""]}"

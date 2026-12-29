@@ -1,0 +1,685 @@
+feature,importance
+Income composition of resources,0.0953426
+Country_Botswana,0.08219158
+Country_Kiribati,0.07020616
+Schooling___SENSE_MISSING_VALUE__,0.041910067
+Adult Mortality,0.041460074
+Country_Democratic Republic of the Congo,0.032587297
+Country_Lesotho,0.032290526
+Status_Developing,0.023376105
+Country_Guyana,0.02248228
+infant deaths,0.020920672
+Status_Developed,0.018207299
+ thinness 5-9 years,0.01618065
+Country_Russian Federation,0.015997091
+Country_United Republic of Tanzania,0.015940983
+Country_Sao Tome and Principe,0.015456081
+Diphtheria ,0.015305351
+Country_Solomon Islands,0.015008075
+Country_Mozambique,0.014688136
+under-five deaths _4,0.013243606
+Country_Syrian Arab Republic,0.013198636
+Country_Croatia,0.01258849
+under-five deaths _0,0.0117414715
+Hepatitis B___SENSE_MISSING_VALUE__,0.011476544
+Country_Nigeria,0.01079481
+Polio,0.009182745
+Country_Gambia,0.008728871
+Country_Swaziland,0.008627086
+Country_Micronesia (Federated States of),0.008421603
+Country_Cambodia,0.007782766
+Country_South Africa,0.0075625237
+ thinness  1-19 years,0.0074248468
+Country_Belarus,0.007250584
+under-five deaths _1,0.007103993
+Country_Sierra Leone,0.0068480326
+Country_Fiji,0.006298001
+Country_Equatorial Guinea,0.0058509493
+Country_Argentina,0.0058227214
+Country_Brunei Darussalam,0.005770806
+Country_Angola,0.005571147
+under-five deaths _6,0.0055298554
+Country_Kazakhstan,0.004667569
+Country_Cuba,0.004506974
+Country_Gabon,0.004486097
+Country_Eritrea,0.0044674804
+Country_Iraq,0.004193944
+Country_Denmark,0.00400484
+Alcohol,0.0038560769
+Country_Malawi,0.0037622047
+Country_Bangladesh,0.003704011
+Country_Madagascar,0.0036970787
+Schooling_11.8,0.0032750925
+Country_France,0.003201639
+Country_Sudan,0.00314654
+Schooling_10.4,0.0028752638
+Country_Jordan,0.0028696754
+Country_Costa Rica,0.002766931
+Country_Nicaragua,0.0026678783
+Country_Kuwait,0.0025521542
+Country_Democratic People's Republic of Korea,0.002485438
+under-five deaths _2,0.0023097438
+Country_Guatemala,0.0022532518
+Country_Turkmenistan,0.0022303897
+Country_China,0.0022296666
+Country_Bhutan,0.0022267038
+Country_Singapore,0.0021848888
+Country_Indonesia,0.0021591822
+Year,0.0020640516
+Country_South Sudan,0.001954766
+Hepatitis B_8.0,0.0018951228
+Schooling_16.5,0.0018880832
+under-five deaths _5,0.0018628484
+Country_Belize,0.0018327823
+Country_Israel,0.0018153549
+percentage expenditure,0.0016930016
+under-five deaths _3,0.0016436339
+Country_Bulgaria,0.0016148586
+Country_Mongolia,0.0016061234
+Country_Algeria,0.0015359768
+Country_Azerbaijan,0.001525062
+Total expenditure,0.0014666944
+Country_Ethiopia,0.0014544133
+Country_Central African Republic,0.0014395094
+Country_Côte d'Ivoire,0.0014133815
+Hepatitis B_96.0,0.0014057297
+Country_Tonga,0.0013949143
+Schooling_15.9,0.0013317458
+under-five deaths _15,0.0013304971
+Country_Slovakia,0.0013111185
+Country_Benin,0.0012711035
+under-five deaths _12,0.0012131146
+Country_Mexico,0.0011650745
+Country_Belgium,0.0011650348
+Schooling_17.0,0.0011560592
+Country_Timor-Leste,0.0011293371
+Schooling_13.1,0.0011248012
+Country_Mali,0.0011138871
+Country_Sri Lanka,0.0010940405
+under-five deaths _8,0.0010643747
+under-five deaths _50,0.0010516074
+Country_Rwanda,0.0010384008
+Country_Austria,0.0010141582
+Hepatitis B_99.0,0.0009874507
+Country_Tajikistan,0.0009827758
+under-five deaths _45,0.0009803815
+Country_Papua New Guinea,0.00097188813
+Country_Niger,0.0009518008
+Schooling_12.6,0.0009405624
+Schooling_9.5,0.00094044604
+Country_Bosnia and Herzegovina,0.00091773656
+Country_Tunisia,0.00082568894
+Country_Congo,0.00082438596
+under-five deaths _39,0.00082285015
+Schooling_16.1,0.00081061287
+Hepatitis B_93.0,0.0008028586
+Country_Philippines,0.0007746646
+Country_Republic of Korea,0.0007554784
+Country_Grenada,0.00075059885
+Country_Lithuania,0.00074033946
+Hepatitis B_86.0,0.0007399129
+Country_Samoa,0.0007367656
+Country_Saint Lucia,0.0007270343
+Country_Iran (Islamic Republic of),0.0007181973
+Schooling_5.3,0.0007102528
+Hepatitis B_9.0,0.0006980024
+Country_United Kingdom of Great Britain and Northern Ireland,0.00069370307
+Country_Guinea-Bissau,0.0006787804
+Country_Hungary,0.00067741383
+Country_Netherlands,0.0006589489
+Hepatitis B_14.0,0.0006496129
+Hepatitis B_7.0,0.0006413657
+Schooling_12.7,0.00063718105
+Schooling_15.8,0.0006245236
+Country_Suriname,0.0006144382
+under-five deaths _14,0.00061415584
+Country_Egypt,0.00061365304
+Hepatitis B_94.0,0.00060902047
+Schooling_11.6,0.00060158403
+Hepatitis B_47.0,0.0005924314
+Country_Switzerland,0.0005917904
+Country_Nepal,0.000590651
+Country_Portugal,0.0005899306
+Country_Thailand,0.0005854334
+Country_Turkey,0.00057714916
+Schooling_8.2,0.00057264493
+Schooling_12.8,0.00057145837
+under-five deaths _41,0.0005626926
+Schooling_7.1,0.00054963265
+Hepatitis B_95.0,0.0005415826
+Schooling_13.3,0.0005395441
+under-five deaths _84,0.0005349586
+Country_Oman,0.0005343008
+Hepatitis B_98.0,0.0005263497
+Hepatitis B_81.0,0.00051936985
+Hepatitis B_75.0,0.00051590905
+Country_Cyprus,0.0005133596
+Country_El Salvador,0.00051085994
+Schooling_10.7,0.00051026646
+Schooling_12.9,0.0005080623
+Country_Peru,0.00050558115
+Country_Spain,0.0005054229
+Country_Antigua and Barbuda,0.000505284
+Schooling_10.8,0.00050316803
+Country_Somalia,0.000502962
+Country_Saint Vincent and the Grenadines,0.00049978733
+Schooling_7.2,0.00049765897
+Country_Panama,0.00049500726
+Schooling_10.3,0.0004946971
+Schooling_14.8,0.0004935081
+Schooling_16.3,0.000488784
+Country_Uzbekistan,0.00048686934
+Country_Haiti,0.0004841844
+Hepatitis B_88.0,0.00047902728
+under-five deaths _58,0.0004725405
+under-five deaths _35,0.00047228372
+Country_Togo,0.000470113
+Country_Iceland,0.0004613059
+Schooling_16.2,0.00046091052
+Country_Libya,0.00045576828
+Hepatitis B_68.0,0.0004545967
+Country_Republic of Moldova,0.0004521173
+Country_Bahamas,0.00045181072
+Schooling_14.6,0.0004503113
+Schooling_12.5,0.0004502454
+Country_Chile,0.0004487434
+under-five deaths _89,0.00044826692
+Country_Dominican Republic,0.0004401593
+Schooling_14.4,0.00043087717
+Country_Qatar,0.00042786167
+Country_Trinidad and Tobago,0.00042593738
+Country_Estonia,0.00042514413
+Hepatitis B_82.0,0.00042301108
+Schooling_16.4,0.00041709334
+Country_Liberia,0.00041625754
+Hepatitis B_71.0,0.00041578303
+Country_Bolivia (Plurinational State of),0.00041005606
+Country_Italy,0.00040928114
+Schooling_13.7,0.0004084305
+Country_Mauritania,0.00040731725
+Schooling_8.9,0.00040618863
+Schooling_16.8,0.00040276902
+Schooling_16.6,0.0004011274
+Country_Zimbabwe,0.00039984484
+Country_Namibia,0.0003997137
+Schooling_15.2,0.00039106127
+Country_Slovenia,0.000382698
+Country_Honduras,0.00037902713
+Country_Uganda,0.0003782678
+Hepatitis B_83.0,0.00037700398
+Country_Saudi Arabia,0.00037644766
+Country_Guinea,0.0003734611
+Schooling_15.0,0.00037263893
+Country_Latvia,0.0003616163
+Hepatitis B_89.0,0.00036059137
+Schooling_5.5,0.0003463167
+Country_Maldives,0.00034447224
+Country_Armenia,0.00034152798
+Hepatitis B_92.0,0.00034093723
+under-five deaths _26,0.00034064354
+Schooling_10.9,0.00033919825
+Schooling_9.1,0.00033836332
+Schooling_8.6,0.00033761156
+Hepatitis B_73.0,0.0003347056
+Schooling_15.7,0.0003346375
+Hepatitis B_97.0,0.00032484214
+Schooling_10.6,0.00032424688
+Schooling_16.0,0.0003221238
+under-five deaths _10,0.00031912545
+Schooling_10.0,0.00031806715
+under-five deaths _25,0.00031547638
+Country_Senegal,0.00031543116
+Country_Czechia,0.0003111008
+Country_Yemen,0.0003094393
+Hepatitis B_65.0,0.0003077857
+under-five deaths _54,0.00030716593
+Country_Kyrgyzstan,0.0002997093
+Hepatitis B_56.0,0.0002919539
+Schooling_14.3,0.0002902717
+Country_Ghana,0.00028143227
+Country_Albania,0.00027990583
+Schooling_15.5,0.00027408954
+Country_Luxembourg,0.00027193292
+Country_Canada,0.00026572455
+Country_Finland,0.00026412733
+under-five deaths _24,0.00026346304
+Country_Germany,0.00026299307
+Country_Lao People's Democratic Republic,0.00026237956
+Country_Uruguay,0.0002622787
+Country_Norway,0.0002554435
+Country_Australia,0.00025028127
+under-five deaths _7,0.00024864127
+Schooling_7.7,0.0002482706
+Schooling_9.8,0.00024668107
+Hepatitis B_79.0,0.00024641355
+under-five deaths _46,0.00024209196
+Schooling_0.0,0.00024183621
+Schooling_8.1,0.00023861874
+Schooling_9.6,0.00023823844
+Country_Ecuador,0.00023630989
+under-five deaths _9,0.00023578388
+Hepatitis B_64.0,0.00023569999
+under-five deaths _11,0.00023075633
+Country_New Zealand,0.00023065074
+Country_Greece,0.00022870932
+Schooling_13.0,0.00022676351
+Country_Malta,0.00022637116
+Schooling_12.4,0.00022522398
+Schooling_13.8,0.00022265474
+Hepatitis B_77.0,0.0002218732
+Country_Vanuatu,0.00022184296
+Schooling_12.3,0.00022126996
+Hepatitis B_74.0,0.00022076503
+Hepatitis B_84.0,0.00022016146
+Country_Sweden,0.0002182204
+Schooling_9.3,0.00021780154
+Country_Pakistan,0.00021713824
+Schooling_14.2,0.00021477195
+Schooling_9.2,0.00021383826
+Hepatitis B_91.0,0.00021244428
+under-five deaths _40,0.00020939155
+Country_Romania,0.00020771536
+Country_Morocco,0.00020402152
+under-five deaths _20,0.00020391552
+Schooling_13.9,0.00020271723
+Schooling_12.0,0.00020189448
+Schooling_11.3,0.00020014709
+Schooling_17.2,0.00019710566
+under-five deaths _21,0.00019040695
+Country_Cabo Verde,0.00018640293
+under-five deaths _49,0.00018574833
+Schooling_9.9,0.00018268054
+Country_Comoros,0.00018209153
+Schooling_11.7,0.00018141812
+Schooling_11.1,0.000181327
+Schooling_10.5,0.00018112738
+under-five deaths _17,0.00018061235
+Country_Burundi,0.0001779412
+Schooling_15.4,0.00017690941
+Hepatitis B_62.0,0.00017494823
+Schooling_5.4,0.00017414732
+under-five deaths _22,0.00017400099
+Hepatitis B_69.0,0.00017318082
+Country_Ukraine,0.00016846515
+Hepatitis B_78.0,0.00016601113
+Hepatitis B_66.0,0.00016127352
+Country_Cameroon,0.00016061377
+Hepatitis B_85.0,0.00015729255
+Hepatitis B_42.0,0.00015492438
+under-five deaths _16,0.00015044175
+Schooling_11.0,0.00014852216
+Country_Colombia,0.00014823387
+Schooling_9.0,0.00014398852
+Hepatitis B_67.0,0.00014269286
+Country_Paraguay,0.00014006591
+Country_Georgia,0.00013997464
+Schooling_7.9,0.00013807617
+Schooling_15.1,0.00013576253
+Schooling_14.0,0.0001346815
+under-five deaths _13,0.00013323409
+Country_Kenya,0.0001300888
+Schooling_11.4,0.00012446342
+Schooling_13.2,0.00012252768
+Schooling_10.1,0.000119019394
+Hepatitis B_52.0,0.00011830601
+Hepatitis B_44.0,0.00011791977
+Hepatitis B_63.0,0.00011787256
+Country_Montenegro,0.00011600996
+Hepatitis B_46.0,0.0001152372
+Country_Djibouti,0.00011467551
+Schooling_8.7,0.00011097863
+Schooling_13.5,0.00011004972
+Country_Chad,0.0001089337
+Schooling_11.9,9.949103e-05
+Schooling_13.6,9.9246936e-05
+Country_Japan,9.494612e-05
+Schooling_6.4,9.3564915e-05
+Schooling_11.2,9.3012764e-05
+Hepatitis B_72.0,9.245568e-05
+Schooling_15.6,8.8915556e-05
+Country_Malaysia,8.886095e-05
+Hepatitis B_76.0,8.731312e-05
+Country_Mauritius,8.557299e-05
+under-five deaths _47,8.527477e-05
+under-five deaths _33,8.4419e-05
+Country_Viet Nam,7.8759775e-05
+under-five deaths _38,7.553987e-05
+Country_Barbados,7.287486e-05
+under-five deaths _63,6.966526e-05
+Schooling_5.2,6.7367706e-05
+under-five deaths _27,6.6931054e-05
+Schooling_8.4,6.69028e-05
+Schooling_5.0,6.51181e-05
+under-five deaths _80,5.795249e-05
+under-five deaths _773,0.0
+under-five deaths _76,0.0
+under-five deaths _77,0.0
+under-five deaths _78,0.0
+under-five deaths _759,0.0
+under-five deaths _79,0.0
+under-five deaths _802,0.0
+Schooling_12.1,0.0
+under-five deaths _928,0.0
+under-five deaths _81,0.0
+under-five deaths _817,0.0
+under-five deaths _94,0.0
+under-five deaths _943,0.0
+under-five deaths _95,0.0
+Schooling_12.2,0.0
+under-five deaths _97,0.0
+under-five deaths _92,0.0
+under-five deaths _98,0.0
+under-five deaths _918,0.0
+under-five deaths _91,0.0
+under-five deaths _99,0.0
+under-five deaths _907,0.0
+Schooling_10.2,0.0
+under-five deaths _90,0.0
+under-five deaths _893,0.0
+under-five deaths _88,0.0
+under-five deaths _879,0.0
+under-five deaths _87,0.0
+under-five deaths _863,0.0
+under-five deaths _86,0.0
+under-five deaths _85,0.0
+under-five deaths _848,0.0
+Schooling_11.5,0.0
+under-five deaths _93,0.0
+Schooling_9.7,0.0
+under-five deaths _832,0.0
+under-five deaths _83,0.0
+under-five deaths _82,0.0
+under-five deaths _96,0.0
+Schooling_6.7,0.0
+Schooling_13.4,0.0
+Schooling_14.1,0.0
+Schooling_7.5,0.0
+Schooling_7.6,0.0
+Schooling_7.8,0.0
+Schooling_8.0,0.0
+Schooling_4.3,0.0
+under-five deaths _747,0.0
+Schooling_8.3,0.0
+Schooling_8.5,0.0
+Schooling_4.2,0.0
+Schooling_4.0,0.0
+Schooling_3.9,0.0
+Schooling_3.8,0.0
+Schooling_3.7,0.0
+Schooling_3.6,0.0
+Schooling_3.5,0.0
+Schooling_3.1,0.0
+Schooling_3.0,0.0
+Schooling_7.4,0.0
+Schooling_7.3,0.0
+Schooling_7.0,0.0
+Schooling_5.6,0.0
+Schooling_6.5,0.0
+Schooling_6.3,0.0
+Schooling_6.2,0.0
+Schooling_6.1,0.0
+Schooling_5.9,0.0
+Schooling_5.8,0.0
+Schooling_5.7,0.0
+Schooling_6.8,0.0
+Schooling_4.4,0.0
+Schooling_6.9,0.0
+Schooling_5.1,0.0
+Schooling_4.9,0.0
+Schooling_4.8,0.0
+Schooling_4.7,0.0
+Schooling_4.6,0.0
+Schooling_4.5,0.0
+Schooling_20.7,0.0
+Schooling_20.5,0.0
+Schooling_20.4,0.0
+Schooling_17.1,0.0
+Schooling_17.9,0.0
+Schooling_17.7,0.0
+Schooling_17.6,0.0
+Schooling_17.5,0.0
+Schooling_17.4,0.0
+Schooling_8.8,0.0
+Schooling_17.3,0.0
+Schooling_16.9,0.0
+Schooling_18.1,0.0
+Schooling_16.7,0.0
+Schooling_9.4,0.0
+Schooling_6.6,0.0
+Schooling_15.3,0.0
+Schooling_14.9,0.0
+Schooling_14.7,0.0
+Schooling_14.5,0.0
+Schooling_18.0,0.0
+Schooling_18.2,0.0
+Schooling_20.3,0.0
+Schooling_19.2,0.0
+Schooling_20.1,0.0
+Schooling_2.9,0.0
+Schooling_2.8,0.0
+Schooling_19.8,0.0
+Schooling_19.7,0.0
+Schooling_19.5,0.0
+Schooling_19.3,0.0
+Schooling_19.1,0.0
+Schooling_18.3,0.0
+Schooling_19.0,0.0
+Schooling_18.9,0.0
+Schooling_18.8,0.0
+Schooling_18.7,0.0
+Schooling_18.6,0.0
+Schooling_18.5,0.0
+Schooling_18.4,0.0
+under-five deaths _75,0.0
+under-five deaths _2400,0.0
+under-five deaths _74,0.0
+Hepatitis B_58.0,0.0
+under-five deaths _119,0.0
+under-five deaths _118,0.0
+under-five deaths _117,0.0
+under-five deaths _116,0.0
+under-five deaths _115,0.0
+under-five deaths _114,0.0
+under-five deaths _113,0.0
+under-five deaths _112,0.0
+under-five deaths _111,0.0
+under-five deaths _1100,0.0
+under-five deaths _110,0.0
+under-five deaths _109,0.0
+under-five deaths _108,0.0
+under-five deaths _106,0.0
+under-five deaths _105,0.0
+under-five deaths _104,0.0
+under-five deaths _103,0.0
+under-five deaths _102,0.0
+under-five deaths _101,0.0
+under-five deaths _100,0.0
+Hepatitis B_87.0,0.0
+Hepatitis B_61.0,0.0
+Hepatitis B_6.0,0.0
+under-five deaths _120,0.0
+under-five deaths _1200,0.0
+under-five deaths _121,0.0
+under-five deaths _137,0.0
+under-five deaths _1500,0.0
+under-five deaths _149,0.0
+under-five deaths _148,0.0
+under-five deaths _145,0.0
+under-five deaths _143,0.0
+under-five deaths _142,0.0
+under-five deaths _141,0.0
+under-five deaths _1400,0.0
+under-five deaths _139,0.0
+under-five deaths _138,0.0
+under-five deaths _136,0.0
+under-five deaths _122,0.0
+under-five deaths _135,0.0
+under-five deaths _133,0.0
+under-five deaths _132,0.0
+under-five deaths _131,0.0
+under-five deaths _1300,0.0
+under-five deaths _130,0.0
+under-five deaths _128,0.0
+under-five deaths _127,0.0
+under-five deaths _126,0.0
+under-five deaths _124,0.0
+Hepatitis B_59.0,0.0
+Hepatitis B_57.0,0.0
+under-five deaths _154,0.0
+Hepatitis B_55.0,0.0
+Hepatitis B_21.0,0.0
+Hepatitis B_2.0,0.0
+Hepatitis B_19.0,0.0
+Hepatitis B_18.0,0.0
+Hepatitis B_17.0,0.0
+Hepatitis B_16.0,0.0
+Hepatitis B_15.0,0.0
+Hepatitis B_12.0,0.0
+Hepatitis B_1.0,0.0
+Country_Venezuela (Bolivarian Republic of),0.0
+Country_United States of America,0.0
+Country_Bahrain,0.0
+Country_United Arab Emirates,0.0
+Country_The former Yugoslav republic of Macedonia,0.0
+Country_Brazil,0.0
+Country_Seychelles,0.0
+Country_Serbia,0.0
+Country_Burkina Faso,0.0
+Country_Poland,0.0
+Country_Myanmar,0.0
+Country_Lebanon,0.0
+Country_Jamaica,0.0
+Country_India,0.0
+Hepatitis B_22.0,0.0
+Hepatitis B_23.0,0.0
+Hepatitis B_24.0,0.0
+Hepatitis B_39.0,0.0
+Hepatitis B_54.0,0.0
+Hepatitis B_53.0,0.0
+Hepatitis B_51.0,0.0
+Hepatitis B_5.0,0.0
+Hepatitis B_49.0,0.0
+Hepatitis B_48.0,0.0
+Hepatitis B_45.0,0.0
+Hepatitis B_43.0,0.0
+Hepatitis B_41.0,0.0
+Hepatitis B_4.0,0.0
+Hepatitis B_38.0,0.0
+Hepatitis B_25.0,0.0
+Hepatitis B_37.0,0.0
+Hepatitis B_36.0,0.0
+Hepatitis B_35.0,0.0
+Hepatitis B_33.0,0.0
+Hepatitis B_32.0,0.0
+Hepatitis B_31.0,0.0
+Hepatitis B_29.0,0.0
+Hepatitis B_28.0,0.0
+Hepatitis B_27.0,0.0
+Hepatitis B_26.0,0.0
+under-five deaths _152,0.0
+under-five deaths _155,0.0
+under-five deaths _73,0.0
+under-five deaths _326,0.0
+under-five deaths _466,0.0
+under-five deaths _461,0.0
+under-five deaths _460,0.0
+under-five deaths _459,0.0
+under-five deaths _458,0.0
+under-five deaths _450,0.0
+under-five deaths _44,0.0
+under-five deaths _433,0.0
+under-five deaths _43,0.0
+under-five deaths _427,0.0
+under-five deaths _42,0.0
+under-five deaths _404,0.0
+under-five deaths _392,0.0
+under-five deaths _377,0.0
+under-five deaths _37,0.0
+under-five deaths _360,0.0
+under-five deaths _36,0.0
+under-five deaths _342,0.0
+under-five deaths _34,0.0
+under-five deaths _332,0.0
+under-five deaths _331,0.0
+under-five deaths _330,0.0
+under-five deaths _329,0.0
+under-five deaths _474,0.0
+under-five deaths _48,0.0
+under-five deaths _483,0.0
+under-five deaths _608,0.0
+under-five deaths _72,0.0
+under-five deaths _71,0.0
+under-five deaths _70,0.0
+under-five deaths _69,0.0
+under-five deaths _68,0.0
+under-five deaths _66,0.0
+under-five deaths _65,0.0
+under-five deaths _64,0.0
+under-five deaths _62,0.0
+under-five deaths _61,0.0
+under-five deaths _60,0.0
+under-five deaths _495,0.0
+Country_Afghanistan,0.0
+under-five deaths _59,0.0
+under-five deaths _57,0.0
+under-five deaths _56,0.0
+under-five deaths _558,0.0
+under-five deaths _55,0.0
+under-five deaths _53,0.0
+under-five deaths _52,0.0
+under-five deaths _511,0.0
+under-five deaths _51,0.0
+under-five deaths _327,0.0
+under-five deaths _323,0.0
+under-five deaths _157,0.0
+under-five deaths _321,0.0
+under-five deaths _229,0.0
+under-five deaths _221,0.0
+under-five deaths _216,0.0
+under-five deaths _215,0.0
+under-five deaths _211,0.0
+under-five deaths _201,0.0
+under-five deaths _2000,0.0
+under-five deaths _198,0.0
+under-five deaths _194,0.0
+under-five deaths _191,0.0
+under-five deaths _19,0.0
+under-five deaths _188,0.0
+under-five deaths _187,0.0
+under-five deaths _183,0.0
+under-five deaths _181,0.0
+under-five deaths _1800,0.0
+under-five deaths _18,0.0
+under-five deaths _174,0.0
+under-five deaths _173,0.0
+under-five deaths _167,0.0
+under-five deaths _164,0.0
+under-five deaths _1600,0.0
+under-five deaths _159,0.0
+under-five deaths _23,0.0
+under-five deaths _2300,0.0
+under-five deaths _231,0.0
+under-five deaths _298,0.0
+under-five deaths _32,0.0
+under-five deaths _319,0.0
+under-five deaths _317,0.0
+under-five deaths _316,0.0
+under-five deaths _314,0.0
+under-five deaths _312,0.0
+under-five deaths _31,0.0
+under-five deaths _308,0.0
+under-five deaths _304,0.0
+under-five deaths _30,0.0
+under-five deaths _29,0.0
+under-five deaths _233,0.0
+under-five deaths _288,0.0
+under-five deaths _286,0.0
+under-five deaths _280,0.0
+under-five deaths _28,0.0
+under-five deaths _270,0.0
+under-five deaths _264,0.0
+under-five deaths _256,0.0
+under-five deaths _2500,0.0
+under-five deaths _243,0.0
+under-five deaths _237,0.0
+under-five deaths _161,0.0

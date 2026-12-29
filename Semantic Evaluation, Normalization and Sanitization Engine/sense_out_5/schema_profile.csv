@@ -1,0 +1,8 @@
+column,dtype,missing_count,missing_percentage,unique_count,unique_percentage
+Ranking,int64,0,0.0,610,100.0
+District,object,0,0.0,604,99.01639344262296
+State,object,0,0.0,35,5.737704918032787
+Population,object,0,0.0,610,100.0
+Growth,object,0,0.0,552,90.49180327868852
+Sex-Ratio,int64,0,0.0,211,34.59016393442623
+Literacy,float64,0,0.0,567,92.95081967213115

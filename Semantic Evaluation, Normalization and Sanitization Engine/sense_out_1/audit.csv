@@ -1,0 +1,4 @@
+stage,column,operation,original_value,new_value,occurrences,confidence,method,detail
+target_guard,Life expectancy ,target_protection_guard,ALL_VALUES,UNTOUCHED,2938,1.0,verified_equal,
+entity_resolution,Country,entity_merge,Zambia,Gambia,16,0.8333,typo_edit_distance,
+entity_resolution,Country,entity_merge,Ireland,Iceland,16,0.8571,typo_edit_distance,

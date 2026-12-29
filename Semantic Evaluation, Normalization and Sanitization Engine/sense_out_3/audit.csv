@@ -1,0 +1,3 @@
+stage,column,operation,original_value,new_value,occurrences,confidence,method,detail
+target_guard,price,target_protection_guard,ALL_VALUES,UNTOUCHED,300153,1.0,verified_equal,
+normalization,arrival_time,dtype_coercion_rejected,dates stored as text,unchanged,300153,0.0,rule,only 0% of values parse as dates (need 80%)

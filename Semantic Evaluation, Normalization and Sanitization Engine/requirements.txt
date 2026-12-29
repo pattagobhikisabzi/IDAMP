@@ -1,0 +1,11 @@
+numpy>=1.26,<2.3
+pandas>=2.2,<3
+scipy>=1.11
+scikit-learn>=1.4,<2
+transformers>=4.45,<5
+accelerate>=0.34
+json-repair>=0.30
+openpyxl>=3.1
+xlrd>=2.0
+bitsandbytes>=0.46.1
+sentence-transformers>=3.0,<6

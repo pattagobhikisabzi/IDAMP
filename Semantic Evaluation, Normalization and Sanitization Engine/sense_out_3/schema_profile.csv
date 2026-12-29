@@ -1,0 +1,13 @@
+column,dtype,missing_count,missing_percentage,unique_count,unique_percentage
+Unnamed: 0,int64,0,0.0,300153,100.0
+airline,object,0,0.0,6,0.0019989805199348335
+flight,object,0,0.0,1561,0.5200680986030458
+source_city,object,0,0.0,6,0.0019989805199348335
+departure_time,object,0,0.0,6,0.0019989805199348335
+stops,object,0,0.0,3,0.0009994902599674167
+arrival_time,object,0,0.0,6,0.0019989805199348335
+destination_city,object,0,0.0,6,0.0019989805199348335
+class,object,0,0.0,2,0.0006663268399782778
+duration,float64,0,0.0,476,0.1585857879148301
+days_left,int64,0,0.0,49,0.016325007579467806
+price,int64,0,0.0,12157,4.050267696807961

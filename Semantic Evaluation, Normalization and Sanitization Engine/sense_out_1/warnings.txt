@@ -1,0 +1,2 @@
+Some categorical/unsupported predictors were preserved outside X_train/X_test: Measles : nominal_cardinality_797_exceeds_onehot_limit_500;  BMI : nominal_cardinality_588_exceeds_onehot_limit_500;  HIV/AIDS: unsupported_representation_or_scale:numeric/unknown; GDP: nominal_cardinality_1995_exceeds_onehot_limit_500; Population: nominal_cardinality_1826_exceeds_onehot_limit_500
+Dropped 10 rows with a missing or unparseable target.

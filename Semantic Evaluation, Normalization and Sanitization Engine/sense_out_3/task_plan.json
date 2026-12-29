@@ -1,0 +1,8 @@
+{
+  "mode": "supervised",
+  "objective": "prediction",
+  "confidence": 0.95,
+  "target_column_candidate": "price",
+  "target_confidence": 0.95,
+  "reasoning": "The task is to predict the price of the flight, which is a known outcome based on labelled examples. The dataset contains a numeric column 'price' with samples like '5953', '5956', '5955'. These samples are used to train a model, and the target column is explicitly 'price'."
+}

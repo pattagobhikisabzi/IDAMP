@@ -1,0 +1,11 @@
+column,action,changed_values
+How many years of professional work experience do you have in your field?,dtype_coercion_rejected,27940
+How many years of professional work experience do you have overall?,dtype_coercion_rejected,27940
+How old are you?,dtype_coercion_rejected,27940
+"If ""Other,"" please indicate the currency here: ",text_normalization,17
+"If your income needs additional context, please provide it here:",text_normalization,632
+"If your job title needs additional context, please clarify here:",text_normalization,1409
+Job title,text_normalization,3474
+What city do you work in?,text_normalization,2788
+What country do you work in?,text_normalization,1695
+What industry do you work in?,text_normalization,301

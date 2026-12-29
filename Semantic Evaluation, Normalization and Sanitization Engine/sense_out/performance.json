@@ -1,0 +1,13 @@
+{
+  "stage_seconds": {
+    "schema_and_statistics_seconds": 0.11906241695396602,
+    "task_and_target_seconds": 8.963386207818985,
+    "semantic_profile_seconds": 261.97114858287387,
+    "consistency_seconds": 15.497171292081475,
+    "preprocessing_seconds": 0.09084779187105596
+  },
+  "total_seconds": 286.64161629159935,
+  "model_calls": 26,
+  "model_call_limit": 64,
+  "quantization": "mlx"
+}

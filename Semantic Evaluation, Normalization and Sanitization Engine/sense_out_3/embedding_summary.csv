@@ -1,0 +1,8 @@
+column,unique_values,candidate_pairs,auto_mappings,llm_mappings,status
+airline,6,0,0,0,closed_vocabulary_case_spacing_only
+flight,1561,0,0,0,embeddings_and_lexical
+source_city,6,0,0,0,closed_vocabulary_case_spacing_only
+departure_time,6,0,0,0,embeddings_and_lexical
+stops,3,0,0,0,closed_vocabulary_case_spacing_only
+destination_city,6,0,0,0,closed_vocabulary_case_spacing_only
+class,2,0,0,0,closed_vocabulary_case_spacing_only

@@ -1,0 +1,22 @@
+column,kind,normalize,coerce,coerce_threshold,force_coerce,resolve_entities,use_embeddings,reason,decided_by,profiler_role,n_rows,null_rate,n_nonnull,n_unique,unique_ratio,n_unique_keys,cells_changed
+Country,name_like,True,,1.0,False,True,True,"semantic profile (representation=categorical_string, scale=nominal, role=feature): 193 distinct values, lexical-first",semantic_profile,country,2938,0.0,2938.0,193.0,0.0657,193.0,32
+Year,numeric,False,,1.0,False,False,False,native numeric dtype - untouched,value_analysis,numeric,2938,0.0,,,,,0
+Status,categorical,True,,1.0,False,True,True,"semantic profile (representation=categorical_string, scale=nominal, role=feature): 2 distinct values",semantic_profile,categorical_attribute,2938,0.0,2938.0,2.0,0.0007,2.0,0
+Adult Mortality,numeric,False,,1.0,False,False,False,native numeric dtype - untouched,value_analysis,adult_mortality,2938,0.0034,,,,,0
+infant deaths,numeric,False,,1.0,False,False,False,native numeric dtype - untouched,value_analysis,infant_deaths,2938,0.0,,,,,0
+Alcohol,numeric,False,,1.0,False,False,False,native numeric dtype - untouched,value_analysis,annual_compensation,2938,0.066,,,,,0
+percentage expenditure,numeric,False,,1.0,False,False,False,native numeric dtype - untouched,value_analysis,annual_compensation,2938,0.0,,,,,0
+Hepatitis B,numeric,False,,1.0,False,False,False,native numeric dtype - untouched,value_analysis,categorical_string,2938,0.1882,,,,,0
+Measles ,numeric,False,,1.0,False,False,False,native numeric dtype - untouched,value_analysis,categorical_string,2938,0.0,,,,,0
+ BMI ,numeric,False,,1.0,False,False,False,native numeric dtype - untouched,value_analysis,categorical_string,2938,0.0116,,,,,0
+under-five deaths ,numeric,False,,1.0,False,False,False,native numeric dtype - untouched,value_analysis,categorical_string,2938,0.0,,,,,0
+Polio,numeric,False,,1.0,False,False,False,native numeric dtype - untouched,value_analysis,life_expectancy,2938,0.0065,,,,,0
+Total expenditure,numeric,False,,1.0,False,False,False,native numeric dtype - untouched,value_analysis,life_expectancy,2938,0.0769,,,,,0
+Diphtheria ,numeric,False,,1.0,False,False,False,native numeric dtype - untouched,value_analysis,life_expectancy,2938,0.0065,,,,,0
+ HIV/AIDS,numeric,False,,1.0,False,False,False,native numeric dtype - untouched,value_analysis,annual_compensation,2938,0.0,,,,,0
+GDP,numeric,False,,1.0,False,False,False,native numeric dtype - untouched,value_analysis,country,2938,0.1525,,,,,0
+Population,numeric,False,,1.0,False,False,False,native numeric dtype - untouched,value_analysis,education_level,2938,0.2219,,,,,0
+ thinness  1-19 years,numeric,False,,1.0,False,False,False,native numeric dtype - untouched,value_analysis,annual_compensation,2938,0.0116,,,,,0
+ thinness 5-9 years,numeric,False,,1.0,False,False,False,native numeric dtype - untouched,value_analysis,annual_compensation,2938,0.0116,,,,,0
+Income composition of resources,numeric,False,,1.0,False,False,False,native numeric dtype - untouched,value_analysis,income_composition,2938,0.0568,,,,,0
+Schooling,numeric,False,,1.0,False,False,False,native numeric dtype - untouched,value_analysis,education_level,2938,0.0555,,,,,0

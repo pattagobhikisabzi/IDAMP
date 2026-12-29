@@ -1,0 +1,10 @@
+column,kind,n_nonnull,n_unique_before,fuzzy_matching,n_embedded,used_embeddings,top1_cosine_p50_p90_p99,n_unique_after,values_merged,rows_changed,pending_reviews,kept_separate_pairs
+What industry do you work in?,categorical,27868,1104,True,955.0,True,"[0.814, 0.91, 0.953]",882,222,365,52,155
+Job title,name_like,27936,13319,True,,False,,10871,2448,4280,3,0
+Please indicate the currency,categorical,27940,11,True,11.0,True,"[0.739, 0.795, 0.807]",11,0,0,0,1
+What country do you work in?,categorical,27939,295,True,220.0,True,"[0.789, 0.907, 0.961]",175,120,2171,11,9
+"If you're in the U.S., what state do you work in?",categorical,22959,128,True,128.0,True,"[0.84, 0.896, 0.929]",126,2,171,0,9
+What city do you work in?,name_like,27810,4147,True,,False,,3442,705,1484,30,0
+What is your highest level of education completed?,categorical,27727,6,False,,False,,6,0,0,0,0
+What is your gender?,categorical,27774,5,True,5.0,True,"[0.751, 0.868, 0.878]",5,0,0,1,1
+What is your race? (Choose all that apply.),categorical,27772,12,True,12.0,True,"[0.908, 0.933, 0.945]",12,0,0,0,0

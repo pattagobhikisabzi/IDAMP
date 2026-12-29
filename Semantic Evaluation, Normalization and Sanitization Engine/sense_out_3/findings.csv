@@ -1,0 +1,10 @@
+severity,column,type,message,evidence
+warning,arrival_time,dtype_coercion_rejected,only 0% of values parse as dates (need 80%),
+info,,shared_vocabulary,Columns 'source_city' and 'destination_city' share 100% of their values; consider giving both the same `reference_values` so they are canonicalised identically.,
+info,airline,closed_vocabulary,"6 values, each >= 1% of rows: treated as real categories, only case/spacing/punctuation variants merged.","{""values"": [""vistara"", ""air india"", ""indigo"", ""go first"", ""airasia"", ""spicejet""]}"
+info,arrival_time,dates_stored_as_text,Dates stored as text (parsed when the profile asks for it or Normalizer(normalize_dates=True)).,
+info,class,closed_vocabulary,"2 values, each >= 1% of rows: treated as real categories, only case/spacing/punctuation variants merged.","{""values"": [""economy"", ""business""]}"
+info,departure_time,similar_values_kept_separate,"4 similar-looking value pairs were deliberately NOT merged (frequent categories, close siblings, or non-typo spellings).","{""examples"": [[""Early_Morning"", ""Morning"", ""both_frequent"", 66790], [""Evening"", ""Morning"", ""both_frequent"", 65102], [""Night"", ""Morning"", ""both_frequent"", 48015], [""Afternoon"", ""Morning"", ""both_frequent"", 47794]]}"
+info,destination_city,closed_vocabulary,"6 values, each >= 1% of rows: treated as real categories, only case/spacing/punctuation variants merged.","{""values"": [""mumbai"", ""delhi"", ""bangalore"", ""kolkata"", ""hyderabad"", ""chennai""]}"
+info,source_city,closed_vocabulary,"6 values, each >= 1% of rows: treated as real categories, only case/spacing/punctuation variants merged.","{""values"": [""delhi"", ""mumbai"", ""bangalore"", ""kolkata"", ""hyderabad"", ""chennai""]}"
+info,stops,closed_vocabulary,"3 values, each >= 1% of rows: treated as real categories, only case/spacing/punctuation variants merged.","{""values"": [""one"", ""zero"", ""two or more""]}"

@@ -1,0 +1,19 @@
+column,dtype,missing_count,missing_percentage,unique_count,unique_percentage
+Timestamp,object,0,0.0,25158,90.04294917680744
+How old are you?,object,0,0.0,7,0.025053686471009307
+What industry do you work in?,object,72,0.25769506084466715,1209,4.327129563350036
+Job title,object,0,0.0,14288,51.138153185397286
+"If your job title needs additional context, please clarify here:",object,20708,74.11596277738009,6971,24.94989262705798
+"What is your annual salary? (You'll indicate the currency in a later question. If you are part-time or hourly, please enter an annualized equivalent -- what you would earn if you worked the job 40 hours a week, 52 weeks a year.)",object,0,0.0,4284,15.332856120257695
+"How much additional monetary compensation do you get, if any (for example, bonuses or overtime in an average year)? Please only include monetary compensation here, not the value of benefits.",float64,7253,25.95919828203293,843,3.017179670722978
+Please indicate the currency,object,0,0.0,11,0.03937007874015748
+"If ""Other,"" please indicate the currency here: ",object,27745,99.30207587687903,113,0.4044380816034359
+"If your income needs additional context, please provide it here:",object,24907,89.1445955619184,2970,10.62992125984252
+What country do you work in?,object,0,0.0,368,1.317108088761632
+"If you're in the U.S., what state do you work in?",object,4981,17.827487473156765,131,0.46886184681460275
+What city do you work in?,object,79,0.28274874731567645,4797,17.168933428775947
+How many years of professional work experience do you have overall?,object,0,0.0,8,0.02863278453829635
+How many years of professional work experience do you have in your field?,object,0,0.0,8,0.02863278453829635
+What is your highest level of education completed?,object,213,0.7623478883321403,6,0.021474588403722263
+What is your gender?,object,166,0.5941302791696492,5,0.017895490336435216
+What is your race? (Choose all that apply.),object,168,0.6012884753042234,48,0.1717967072297781

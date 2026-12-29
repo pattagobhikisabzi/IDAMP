@@ -1,0 +1,7 @@
+severity,column,type,message,evidence
+warning,State,possible_off_topic_values,1 rare values are semantically far from the rest of the column (possible wrong-column or junk entries).,"{""values"": [[""Daman and Diu"", 2, -4.0]]}"
+info,District,identifier_left_alone,"semantic profile (representation=categorical_string, scale=nominal, role=feature): 99% of rows are distinct",
+info,Growth,dtype_coerced,numbers stored as text -> float64,
+info,Population,dtype_coerced,numbers stored as text -> int64,
+info,State,similar_values_kept_separate,"13 similar-looking value pairs were deliberately NOT merged (frequent categories, close siblings, or non-typo spellings).","{""examples"": [[""Bihar"", ""Uttar Pradesh"", ""both_frequent"", 33], [""Rajasthan"", ""Uttar Pradesh"", ""both_frequent"", 33], [""Maharashtra"", ""Uttar Pradesh"", ""both_frequent"", 31], [""Tamil Nadu"", ""Uttar Pradesh"", ""both_frequent"", 31], [""Orissa"", ""Uttar Pradesh"", ""both_frequent"", 30], [""Karnataka"", ""Uttar Pradesh"", ""both_frequent"", 28]]}"
+info,State,semantic_groups,Distinct values that sit close together in meaning (NOT merged; useful for grouping / hierarchical encoding).,"{""groups"": [[""Uttar Pradesh"", ""Madhya Pradesh"", ""Uttarakhand""], [""Jammu and Kashmir"", ""Himachal Pradesh""], [""Arunachal Pradesh"", ""Nagaland""]]}"

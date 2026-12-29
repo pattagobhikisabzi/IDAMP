@@ -1,0 +1,7 @@
+column,kind,normalize,coerce,coerce_threshold,force_coerce,resolve_entities,use_embeddings,reason,decided_by,profiler_role,n_rows,null_rate,n_nonnull,n_unique,unique_ratio,n_unique_keys,cells_changed
+Ranking,numeric,False,,1.0,False,False,False,native numeric dtype - untouched,value_analysis,numeric,610,0.0,,,,,0
+District,identifier,True,,1.0,False,False,False,"semantic profile (representation=categorical_string, scale=nominal, role=feature): 99% of rows are distinct",semantic_profile,categorical_attribute,610,0.0,610.0,604.0,0.9902,,0
+State,categorical,True,,1.0,False,True,True,"semantic profile (representation=categorical_string, scale=nominal, role=feature): 35 distinct values",semantic_profile,categorical_attribute,610,0.0,610.0,35.0,0.0574,35.0,0
+Population,numeric_string,True,numeric,0.8,True,False,False,"semantic profile (representation=formatted_numeric_string, scale=interval, role=feature): numbers stored as text",semantic_profile,numeric,610,0.0,610.0,610.0,1.0,,610
+Growth,numeric_string,True,numeric,0.8,True,False,False,"semantic profile (representation=formatted_numeric_string, scale=ratio, role=feature): numbers stored as text",semantic_profile,quantitative_measure,610,0.0,610.0,552.0,0.9049,,610
+Sex-Ratio,numeric,False,,1.0,False,False,False,native numeric dtype - untouched,value_analysis,numeric,610,0.0,,,,,0

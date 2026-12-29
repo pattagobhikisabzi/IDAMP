@@ -1,0 +1,100 @@
+review_id,column,original_value,candidate_value,occurrences,matcher_method,verdict,decided_by,why
+320,What country do you work in?,The Netherlands,Netherlands,31,semantic,merge,llm,model: same thing (confirmed with swapped order); p(typo)=0.00 p(same)=0.83 p(different)=0.17; swapped: p(typo)=0.00 p(same)=1.00 p(different)=0.00
+1181,What city do you work in?,Cork,York,12,typo_edit_distance,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.00 p(different)=1.00
+11,What industry do you work in?,Book Publishing,Publishing,6,semantic,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.10 p(different)=0.90
+1174,Job title,Banker,Baker,5,typo_edit_distance,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.00 p(different)=1.00
+1182,What city do you work in?,Rome,Home,4,typo_edit_distance,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.00 p(different)=1.00
+478,What city do you work in?,Largo,Fargo,4,lexical_fuzzy,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.01 p(different)=0.99
+1183,What city do you work in?,Medina,Media,3,typo_edit_distance,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.01 p(different)=0.99
+1185,What city do you work in?,Gent,Kent,2,typo_edit_distance,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.02 p(different)=0.98
+1184,What city do you work in?,EDINA,Medina,2,typo_edit_distance,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.25 p(different)=0.75
+1177,What country do you work in?,Canda,Canada,2,typo_edit_distance,keep_separate,llm,first answer SAME but the swapped-order check said DIFFERENT; kept separate to be safe; p(typo)=0.00 p(same)=0.70 p(different)=0.30; swapped: p(typo)=0.12 p(same)=0.04 p(different)=0.84
+565,What city do you work in?,Ghent,Gent,2,lexical_fuzzy,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.47 p(different)=0.53
+49,What industry do you work in?,Management Consulting,Consulting,2,semantic,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.05 p(different)=0.95
+325,What country do you work in?,Lithuania,Latvia,2,semantic,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.01 p(different)=0.99
+55,What industry do you work in?,Research Institute,Research,2,semantic,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.00 p(different)=1.00
+54,What industry do you work in?,Purchasing,Procurement,2,semantic,keep_separate,llm,first answer SAME but the swapped-order check said DIFFERENT; kept separate to be safe; p(typo)=0.00 p(same)=0.64 p(different)=0.36; swapped: p(typo)=0.00 p(same)=0.17 p(different)=0.83
+50,What industry do you work in?,Organized Labor,Labor Union,2,semantic,keep_separate,llm,first answer SAME but the swapped-order check said DIFFERENT; kept separate to be safe; p(typo)=0.00 p(same)=0.54 p(different)=0.46; swapped: p(typo)=0.00 p(same)=0.37 p(different)=0.63
+131,What industry do you work in?,Data Analytics,Analytics,1,semantic,merge,llm,model: same thing (confirmed with swapped order); p(typo)=0.00 p(same)=0.60 p(different)=0.40; swapped: p(typo)=0.00 p(same)=0.91 p(different)=0.09
+1167,What is your gender?,Prefer not to answer,Other or prefer not to answer,1,semantic,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.03 p(different)=0.97
+1176,Job title,SVP HR,VP HR,1,typo_edit_distance,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.04 p(different)=0.96
+1175,Job title,Devops,Devop,1,typo_edit_distance,keep_separate,llm,model: different things; p(typo)=0.02 p(same)=0.01 p(different)=0.98
+75,What industry do you work in?,Animal Caretaker,Animal Care,1,semantic,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.20 p(different)=0.80
+1173,What industry do you work in?,Veterinary services,Veterinary,1,semantic_low,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.01 p(different)=0.99
+1172,What industry do you work in?,Telecommunications (GPS),Telecommunications,1,semantic_low,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.07 p(different)=0.93
+1170,What industry do you work in?,Pharmaceutical company,Pharmaceutical,1,semantic_low,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.01 p(different)=0.99
+1099,What city do you work in?,Tamp,Tampa,1,lexical_fuzzy,keep_separate,llm,first answer SAME but the swapped-order check said DIFFERENT; kept separate to be safe; p(typo)=0.00 p(same)=0.77 p(different)=0.23; swapped: p(typo)=0.03 p(same)=0.03 p(different)=0.95
+1178,What country do you work in?,Canad,Canada,1,typo_edit_distance,keep_separate,llm,first answer SAME but the swapped-order check said DIFFERENT; kept separate to be safe; p(typo)=0.00 p(same)=0.84 p(different)=0.16; swapped: p(typo)=0.07 p(same)=0.02 p(different)=0.92
+1087,What city do you work in?,Stoke,Stowe,1,lexical_fuzzy,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.01 p(different)=0.99
+1038,What city do you work in?,Romeo,Rome,1,lexical_fuzzy,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.01 p(different)=0.99
+985,What city do you work in?,Parid,Paris,1,lexical_fuzzy,keep_separate,llm,model: different things; p(typo)=0.01 p(same)=0.05 p(different)=0.94
+973,What city do you work in?,Onaha,Omaha,1,lexical_fuzzy,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.01 p(different)=0.99
+971,What city do you work in?,Olean,Ocean,1,lexical_fuzzy,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.00 p(different)=1.00
+922,What city do you work in?,Nampa,Napa,1,lexical_fuzzy,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.01 p(different)=0.99
+877,What city do you work in?,Mainz,Maine,1,lexical_fuzzy,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.00 p(different)=1.00
+875,What city do you work in?,Lyons,Lyon,1,lexical_fuzzy,keep_separate,llm,first answer SAME but the swapped-order check said DIFFERENT; kept separate to be safe; p(typo)=0.00 p(same)=0.77 p(different)=0.23; swapped: p(typo)=0.00 p(same)=0.22 p(different)=0.78
+758,What city do you work in?,Essen,Essex,1,lexical_fuzzy,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.00 p(different)=1.00
+74,What industry do you work in?,Aerospace Manufacturing,Aerospace and Defense Manufacturing,1,semantic,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.15 p(different)=0.85
+1180,What country do you work in?,Usat,USaa,1,typo_edit_distance,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.00 p(different)=0.99
+1179,What country do you work in?,USAB,USaa,1,typo_edit_distance,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.15 p(different)=0.85
+1192,What city do you work in?,Enon,Anon,1,typo_edit_distance,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.00 p(different)=1.00
+1225,Job title,LICSW,LCSW,1,typo_edit_distance,keep_separate,llm,first answer SAME but the swapped-order check said DIFFERENT; kept separate to be safe; p(typo)=0.00 p(same)=0.75 p(different)=0.25; swapped: p(typo)=0.00 p(same)=0.03 p(different)=0.97
+1224,What city do you work in?,Howe,Home,1,typo_edit_distance,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.00 p(different)=1.00
+1197,What city do you work in?,Orang,Orange,1,typo_edit_distance,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.09 p(different)=0.91
+1196,What city do you work in?,NoVA,Novi,1,typo_edit_distance,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.03 p(different)=0.97
+1195,What city do you work in?,L'Islet,Lisle,1,typo_edit_distance,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.00 p(different)=1.00
+1194,What city do you work in?,Lenox,Lennox,1,typo_edit_distance,merge,llm,model: same thing (confirmed with swapped order); p(typo)=0.00 p(same)=1.00 p(different)=0.00; swapped: p(typo)=0.00 p(same)=1.00 p(different)=0.00
+1193,What city do you work in?,Ethel,Bethel,1,typo_edit_distance,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.08 p(different)=0.92
+1191,What city do you work in?,Edson,Edison,1,typo_edit_distance,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.03 p(different)=0.97
+133,What industry do you work in?,Diagnostic Medical Devices,Medical Devices,1,semantic,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.07 p(different)=0.93
+1190,What city do you work in?,Dubli,Dublin,1,typo_edit_distance,keep_separate,llm,first answer SAME but the swapped-order check said DIFFERENT; kept separate to be safe; p(typo)=0.00 p(same)=0.82 p(different)=0.18; swapped: p(typo)=0.03 p(same)=0.04 p(different)=0.93
+1189,What city do you work in?,Boerne,Berne,1,typo_edit_distance,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.01 p(different)=0.99
+1188,What city do you work in?,Berne,Herne,1,typo_edit_distance,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.00 p(different)=0.99
+1187,What city do you work in?,aston,Easton,1,typo_edit_distance,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.15 p(different)=0.84
+1186,What city do you work in?,Ammon,Amman,1,typo_edit_distance,keep_separate,llm,first answer SAME but the swapped-order check said DIFFERENT; kept separate to be safe; p(typo)=0.00 p(same)=0.81 p(different)=0.19; swapped: p(typo)=0.00 p(same)=0.01 p(different)=0.99
+63,What industry do you work in?,Academic Press Production,Academic publishing,1,semantic,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.48 p(different)=0.52
+67,What industry do you work in?,Administration (food service),Food service,1,semantic,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.04 p(different)=0.96
+736,What city do you work in?,Derry,Derby,1,lexical_fuzzy,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.02 p(different)=0.98
+78,What industry do you work in?,Animal Health Product Manufacturing,Animal Health,1,semantic,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.01 p(different)=0.99
+87,What industry do you work in?,Behavioral Health,Mental Health,1,semantic,merge,llm,model: same thing (confirmed with swapped order); p(typo)=0.00 p(same)=0.92 p(different)=0.08; swapped: p(typo)=0.00 p(same)=0.72 p(different)=0.28
+178,What industry do you work in?,Health and Safety,Environmental health and safety,1,semantic,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.14 p(different)=0.86
+241,What industry do you work in?,Professional Association in Finance,Professional Association,1,semantic,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.02 p(different)=0.98
+232,What industry do you work in?,Pharmaceutical research (chemist),Pharmaceutical research,1,semantic,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.04 p(different)=0.96
+207,What industry do you work in?,Medical Library,Libraries (Medical),1,semantic,merge,llm,model: same thing (confirmed with swapped order); p(typo)=0.00 p(same)=0.96 p(different)=0.04; swapped: p(typo)=0.00 p(same)=0.98 p(different)=0.02
+201,What industry do you work in?,Lobbying and consulting,Lobbying,1,semantic,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.05 p(different)=0.95
+192,What industry do you work in?,Libraries and Archives (Academic),Libraries and Archives,1,semantic,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.12 p(different)=0.88
+187,What industry do you work in?,International organization (UN),International organisations,1,semantic,merge,llm,model: same thing (confirmed with swapped order); p(typo)=0.00 p(same)=0.60 p(different)=0.40; swapped: p(typo)=0.00 p(same)=0.81 p(different)=0.19
+186,What industry do you work in?,International development (multilateral donor),International development,1,semantic,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.02 p(different)=0.98
+182,What industry do you work in?,Horticulture (Admin),Horticulture,1,semantic,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.40 p(different)=0.60
+177,What industry do you work in?,Grocery delivery,Grocery Distribution,1,semantic,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.15 p(different)=0.85
+343,What country do you work in?,United States- Puerto Rico,Puerto Rico,1,semantic,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.02 p(different)=0.98
+174,What industry do you work in?,Gaming (Gambling),Gambling,1,semantic,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.05 p(different)=0.95
+171,What industry do you work in?,Food processing and packaging,Food Processing,1,semantic,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.02 p(different)=0.98
+168,What industry do you work in?,Food & Nutrition,Food and Drink,1,semantic,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.46 p(different)=0.54
+165,What industry do you work in?,Food & Beverage production,Food & Beverage,1,semantic,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.04 p(different)=0.96
+157,What industry do you work in?,Environmental health and safety compliance,Environmental health and safety,1,semantic,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.23 p(different)=0.77
+154,What industry do you work in?,Environment - Oil and Gas,Oil & Gas,1,semantic,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.07 p(different)=0.93
+148,What industry do you work in?,Energy Sector: Oil & Gas,Energy (Oil & Gas),1,semantic,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.07 p(different)=0.93
+140,What industry do you work in?,Ecommerce - Technology,E-commerce,1,semantic,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.00 p(different)=1.00
+253,What industry do you work in?,Real Estate Investment Support,Real Estate Investment,1,semantic,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.03 p(different)=0.97
+261,What industry do you work in?,Renewable Energy Development,Renewable Energy,1,semantic,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.02 p(different)=0.98
+266,What industry do you work in?,Research & Development (Physical Sciences),Research & Development,1,semantic,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.04 p(different)=0.96
+267,What industry do you work in?,Research at a National Laboratory,National laboratory,1,semantic,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.10 p(different)=0.90
+342,What country do you work in?,United Arab Emirates,UAE,1,semantic,merge,llm,model: same thing (confirmed with swapped order); p(typo)=0.00 p(same)=0.93 p(different)=0.07; swapped: p(typo)=0.00 p(same)=0.56 p(different)=0.44
+339,What country do you work in?,Slovakia,Slovenia,1,semantic,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.00 p(different)=1.00
+337,What country do you work in?,Nederland,Netherlands,1,semantic,keep_separate,llm,first answer SAME but the swapped-order check said DIFFERENT; kept separate to be safe; p(typo)=0.00 p(same)=0.82 p(different)=0.18; swapped: p(typo)=0.00 p(same)=0.11 p(different)=0.89
+330,What country do you work in?,Britain,Great Britain,1,semantic,merge,llm,model: same thing (confirmed with swapped order); p(typo)=0.00 p(same)=0.80 p(different)=0.20; swapped: p(typo)=0.00 p(same)=0.88 p(different)=0.12
+105,What industry do you work in?,Charity,Philanthropy,1,semantic,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.03 p(different)=0.97
+123,What industry do you work in?,Contract research organisation,Contract Research,1,semantic,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.09 p(different)=0.91
+313,What industry do you work in?,Waste Management,Waste and recycling,1,semantic,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.44 p(different)=0.56
+312,What industry do you work in?,Video Game Industry,Video Games,1,semantic,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.01 p(different)=0.99
+310,What industry do you work in?,Veterinary m&a,Veterinary,1,semantic,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.01 p(different)=0.99
+305,What industry do you work in?,University administration,Large University Administration,1,semantic,merge,llm,model: same thing (confirmed with swapped order); p(typo)=0.00 p(same)=0.78 p(different)=0.22; swapped: p(typo)=0.00 p(same)=0.86 p(different)=0.14
+303,What industry do you work in?,Tourism,Travel,1,semantic,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.05 p(different)=0.95
+299,What industry do you work in?,Tabletop Gaming,Tabletop Games Publishing,1,semantic,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.03 p(different)=0.97
+298,What industry do you work in?,Synthetic Chemical Manufacturing,Chemical Manufacturing,1,semantic,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.21 p(different)=0.79
+297,What industry do you work in?,Supply Chain Operations,Supply Chain,1,semantic,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.03 p(different)=0.97
+296,What industry do you work in?,Supply Chain Distribution,Supply Chain,1,semantic,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.03 p(different)=0.97
+293,What industry do you work in?,Staffing Industrry,Staffing Firm,1,semantic,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.09 p(different)=0.91
+275,What industry do you work in?,Science and reasearch,Science research,1,semantic,keep_separate,llm,first answer SAME but the swapped-order check said DIFFERENT; kept separate to be safe; p(typo)=0.00 p(same)=0.52 p(different)=0.48; swapped: p(typo)=0.01 p(same)=0.17 p(different)=0.82
+1226,What industry do you work in?,Religious (synagogue),Religious (church),1,semantic_low,keep_separate,llm,model: different things; p(typo)=0.00 p(same)=0.31 p(different)=0.69

@@ -1,0 +1,9 @@
+column,source,canonical,similarity,method,reviewed_by_llm,decision
+Country,Zambia,Gambia,0.8333,typo_edit_distance,False,auto_mapping
+Country,Ireland,Iceland,0.8571,typo_edit_distance,False,auto_mapping
+Country,Ethiopia,Eritrea,0.8419,semantic_low,True,llm_declined
+Country,Lithuania,Latvia,0.8444,semantic_low,True,llm_declined
+Country,Mauritius,Mauritania,0.8664,semantic_low,True,llm_declined
+Country,Republic of Korea,Democratic People's Republic of Korea,0.8866,semantic_low,True,llm_declined
+Country,Sudan,South Sudan,0.8574,semantic_low,True,llm_declined
+Country,Venezuela (Bolivarian Republic of),Bolivia (Plurinational State of),0.8474,semantic_low,True,llm_declined
